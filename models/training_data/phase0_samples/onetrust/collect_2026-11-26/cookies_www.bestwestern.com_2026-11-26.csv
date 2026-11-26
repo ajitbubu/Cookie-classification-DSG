@@ -1,0 +1,5 @@
+category,categorySource,cmp,name,domain,path,party,expires,declaredDuration,httpOnly,secure,sameSite,partitioned,status,provider,description
+Unclassified,none,,__cflb,www.bestwestern.com,/,First party,1.00 days,,true,true,none,false,Not declared,,
+Unclassified,none,,cf_clearance,.www.bestwestern.com,/,First party,365.00 days,,true,true,none,true,Not declared,,
+Unclassified,none,,__cf_bm,.www.bestwestern.com,/,First party,0.02 days,,true,true,none,true,Not declared,,
+Unclassified,none,,datadome,.bestwestern.com,/,First party,365.00 days,,false,true,lax,false,Not declared,,

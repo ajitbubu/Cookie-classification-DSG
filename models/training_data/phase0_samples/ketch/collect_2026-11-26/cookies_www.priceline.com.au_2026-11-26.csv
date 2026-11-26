@@ -1,0 +1,42 @@
+category,categorySource,cmp,name,domain,path,party,expires,declaredDuration,httpOnly,secure,sameSite,partitioned,status,provider,description
+Essential,banner,Ketch,ROUTE,www.priceline.com.au,/,First party,Session,,true,true,none,false,Declared & set,,
+Essential,banner,Ketch,_swb,.priceline.com.au,/,First party,400.00 days,399 days,false,true,none,false,Declared & set,,Ketch
+Essential,banner,Ketch,cf_clearance,.priceline.com.au,/,First party,365.00 days,364 days,true,true,none,true,Declared & set,,Cloudflare
+Marketing and Secondary Uses ,banner,Ketch,_uetsid,.priceline.com.au,/,First party,1.00 days,,false,false,unspecified,false,Declared & set,,Microsoft Ads
+Marketing and Secondary Uses ,banner,Ketch,_uetvid,.priceline.com.au,/,First party,390.00 days,389 days,false,false,unspecified,false,Declared & set,,Microsoft Ads
+Unclassified,none,,MUID,.bing.com,/,Third party,390.00 days,,false,true,none,false,"Declared, conflicting",,
+Unclassified,none,,MR,.bat.bing.com,/,Third party,7.00 days,,false,true,none,false,"Declared, conflicting",,
+Analytics and Performance ,banner,Ketch,CLID,www.clarity.ms,/,Third party,365.00 days,364 days,true,true,none,false,Declared & set,,Microsoft Clarity
+Essential,banner,Ketch,_ketch_consent_v1_,.priceline.com.au,/,First party,400.00 days,399 days,false,true,none,false,Declared & set,,Ketch
+Analytics and Performance ,banner,Ketch,_clck,.priceline.com.au,/,First party,365.00 days,364 days,false,false,unspecified,false,Declared & set,,Microsoft Clarity
+Essential,banner,Ketch,_swb_consent_,.priceline.com.au,/,First party,7.00 days,6 days,false,true,none,false,Declared & set,,Ketch
+Marketing and Secondary Uses ,banner,Ketch,_gcl_au,.priceline.com.au,/,First party,90.00 days,89 days,false,false,unspecified,false,Declared & set,,Google Ads
+Analytics and Performance ,banner,Ketch,_ga,.priceline.com.au,/,First party,400.00 days,400 days,false,false,unspecified,false,Declared & set,,Google Analytics
+Marketing and Secondary Uses ,banner,Ketch,test_cookie,.doubleclick.net,/,Third party,0.01 days,,false,true,none,false,Declared & set,,Google Ads
+Analytics and Performance ,banner,Ketch,_clsk,.priceline.com.au,/,First party,1.00 days,,false,false,unspecified,false,Declared & set,,Microsoft Clarity
+Unclassified,none,,MR,.c.bing.com,/,Third party,7.00 days,,false,true,none,false,"Declared, conflicting",,
+Marketing and Secondary Uses ,banner,Ketch,SRM_B,.c.bing.com,/,Third party,390.00 days,389 days,false,true,none,false,Declared & set,,Microsoft Ads
+Analytics and Performance ,banner,Ketch,SM,.c.clarity.ms,/,Third party,Session,,false,true,none,false,Declared & set,,Microsoft Clarity
+Unclassified,none,,MUID,.clarity.ms,/,Third party,390.00 days,,false,true,none,false,"Declared, conflicting",,
+Unclassified,none,,MR,.c.clarity.ms,/,Third party,7.00 days,,false,true,none,false,"Declared, conflicting",,
+Marketing and Secondary Uses ,banner,Ketch,ANONCHK,.c.clarity.ms,/,Third party,0.01 days,,false,true,none,false,Declared & set,,Microsoft Ads
+Unclassified,none,,_ga_8GYCLFR130,.priceline.com.au,/,First party,400.00 days,,false,false,unspecified,false,Not declared,,
+Essential,banner,Ketch,__cf_bm,.priceline.com.au,/,First party,0.02 days,,true,true,none,true,Declared & set,,Cloudflare
+Analytics and Performance ,banner,Ketch,FPID,,,,,400 days,,,,,"Declared, not set",,Google Analytics
+Analytics and Performance ,banner,Ketch,FPLC,,,,,,,,,,"Declared, not set",,Google Analytics
+Analytics and Performance ,banner,Ketch,_ga_*,,,,,400 days,,,,,"Declared, not set",,Google Analytics
+Analytics and Performance ,banner,Ketch,_hjSession_*,,,,,,,,,,"Declared, not set",,Hotjar
+Analytics and Performance ,banner,Ketch,_hjSessionUser_*,,,,,364 days,,,,,"Declared, not set",,Hotjar
+Analytics and Performance ,banner,Ketch,_hjTLDTest,,,,,,,,,,"Declared, not set",,Hotjar
+Analytics and Performance ,banner,Ketch,uid,,,,,389 days,,,,,"Declared, not set",,Adform
+Personalisation,banner,Ketch,IDE,,,,,400 days,,,,,"Declared, not set",,Google Ads
+Marketing and Secondary Uses ,banner,Ketch,A3,,,,,365 days,,,,,"Declared, not set",,Yahoo! Ads
+Marketing and Secondary Uses ,banner,Ketch,criteo_write_test,,,,,,,,,,"Declared, not set",,Criteo
+Marketing and Secondary Uses ,banner,Ketch,cto_bundle,,,,,395 days,,,,,"Declared, not set",,Criteo
+Marketing and Secondary Uses ,banner,Ketch,cto_tld_test,,,,,,,,,,"Declared, not set",,Adform
+Marketing and Secondary Uses ,banner,Ketch,_fbp,,,,,90 days,,,,,"Declared, not set",,Facebook Ads
+Marketing and Secondary Uses ,banner,Ketch,IDE,,,,,400 days,,,,,"Declared, not set",,Google Ads
+Marketing and Secondary Uses ,banner,Ketch,_pin_unauth,,,,,364 days,,,,,"Declared, not set",,Pinterest
+Marketing and Secondary Uses ,banner,Ketch,ttcsid.*,,,,,389 days,,,,,"Declared, not set",,Tiktok Ads
+Marketing and Secondary Uses ,banner,Ketch,_tt_enable_cookie,,,,,389 days,,,,,"Declared, not set",,Tiktok Ads
+Marketing and Secondary Uses ,banner,Ketch,_ttp,,,,,390 days,,,,,"Declared, not set",,Tiktok Ads

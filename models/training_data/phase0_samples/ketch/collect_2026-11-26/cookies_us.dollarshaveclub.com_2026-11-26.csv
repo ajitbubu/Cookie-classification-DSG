@@ -1,0 +1,115 @@
+category,categorySource,cmp,name,domain,path,party,expires,declaredDuration,httpOnly,secure,sameSite,partitioned,status,provider,description
+Targeted Advertising,banner,Ketch,X-AB,sc-static.net,/scevent.min.js,Third party,1.00 days,1 days,false,true,none,false,Declared & set,,Snap
+Unclassified,none,,wm_cv,.dollarshaveclub.com,/collections,First party,365.00 days,,false,false,unspecified,false,Not declared,,
+Unclassified,none,,wm_frt,.dollarshaveclub.com,/collections,First party,365.00 days,,false,false,unspecified,false,Not declared,,
+Unclassified,none,,__apex_test__,.dollarshaveclub.com,/collections,First party,Session,,false,false,unspecified,false,Not declared,,
+Unclassified,none,,wm_cv,.dollarshaveclub.com,/products,First party,365.00 days,,false,false,unspecified,false,Not declared,,
+Unclassified,none,,wm_frt,.dollarshaveclub.com,/products,First party,365.00 days,,false,false,unspecified,false,Not declared,,
+Unclassified,none,,__apex_test__,.dollarshaveclub.com,/products,First party,Session,,false,false,unspecified,false,Not declared,,
+Unclassified,none,,_shopify_essential,us.dollarshaveclub.com,/,First party,365.00 days,,true,true,lax,false,Not declared,,
+Analytics,banner,Ketch,_shopify_analytics,us.dollarshaveclub.com,/,First party,365.00 days,365 days,true,true,lax,false,Declared & set,,Shopify
+Targeted Advertising,banner,Ketch,_shopify_marketing,us.dollarshaveclub.com,/,First party,365.00 days,365 days,true,true,lax,false,Declared & set,,Shopify
+Essential Services and First-Party Analytics,banner,Ketch,localization,us.dollarshaveclub.com,/,First party,365.00 days,364 days,false,false,lax,false,Declared & set,,Shopify
+Essential Services and First-Party Analytics,banner,Ketch,cart_currency,us.dollarshaveclub.com,/,First party,14.00 days,90 days,false,false,lax,false,Declared & set,,Shopify
+Essential Services and First-Party Analytics,banner,Ketch,__eventn_id,.us.dollarshaveclub.com,/,First party,400.00 days,400 days,false,true,unspecified,false,Declared & set,,
+Essential Services and First-Party Analytics,banner,Ketch,_shop_app_essential,.shop.app,/,Third party,365.00 days,365 days,true,true,none,false,Declared & set,,Shopify
+Unclassified,none,,__cf_bm,.us.dollarshaveclub.com,/,First party,0.02 days,,true,true,none,true,Not declared,,
+Essential Services and First-Party Analytics,banner,Ketch,shopify_client_id,us.dollarshaveclub.com,/,First party,365.00 days,364 days,false,false,unspecified,false,Declared & set,,Shopify
+Unclassified,none,,wm_cv,.dollarshaveclub.com,/,First party,365.00 days,,false,false,unspecified,false,Not declared,,
+Unclassified,none,,wm_frt,.dollarshaveclub.com,/,First party,365.00 days,,false,false,unspecified,false,Not declared,,
+Essential Services and First-Party Analytics,banner,Ketch,_ga,.dollarshaveclub.com,/,First party,400.00 days,400 days,false,false,unspecified,false,Declared & set,,Google Analytics
+Unclassified,none,,_ttp,.us.dollarshaveclub.com,/,First party,390.00 days,,false,false,unspecified,false,Not declared,,
+Essential Services and First-Party Analytics,banner,Ketch,__kla_id,us.dollarshaveclub.com,/,First party,400.00 days,400 days,false,false,unspecified,false,Declared & set,,Klaviyo
+Targeted Advertising,banner,Ketch,_fbp,.us.dollarshaveclub.com,/,First party,90.00 days,89 days,false,false,unspecified,false,Declared & set,,Facebook Ads
+Unclassified,none,,lux_uid,us.dollarshaveclub.com,/,First party,0.02 days,,false,false,lax,false,Not declared,,
+Essential Services and First-Party Analytics,banner,Ketch,_swb,.dollarshaveclub.com,/,First party,400.00 days,399 days,false,true,none,false,Declared & set,,Ketch
+Targeted Advertising,banner,Ketch,IDE,.doubleclick.net,/,Third party,400.00 days,400 days,true,true,none,false,Declared & set,,Google Ads
+Essential Services and First-Party Analytics,banner,Ketch,_ketch_consent_v1_,.dollarshaveclub.com,/,First party,400.00 days,399 days,false,true,none,false,Declared & set,,Ketch
+Targeted Advertising,banner,Ketch,_scid,.dollarshaveclub.com,/,First party,395.00 days,394 days,false,false,lax,false,Declared & set,,Snap
+Targeted Advertising,banner,Ketch,sc_at,.snapchat.com,/,Third party,390.00 days,390 days,false,true,none,false,Declared & set,,Snap
+Essential Services and First-Party Analytics,banner,Ketch,_swb_consent_,.dollarshaveclub.com,/,First party,7.00 days,6 days,false,true,none,false,Declared & set,,Ketch
+Essential Services and First-Party Analytics,banner,Ketch,usprivacy,.dollarshaveclub.com,/,First party,30.00 days,29 days,false,true,none,false,Declared & set,,IAB Tech Lab
+Essential Services and First-Party Analytics,banner,Ketch,us_privacy,.dollarshaveclub.com,/,First party,30.00 days,29 days,false,true,none,false,Declared & set,,IAB Tech Lab
+Unclassified,none,,TapAd_TS,.tapad.com,/,Third party,60.00 days,,false,true,none,false,Not declared,,
+Unclassified,none,,TapAd_DID,.tapad.com,/,Third party,60.00 days,,false,true,none,false,Not declared,,
+Unclassified,none,,TapAd_3WAY_SYNCS,.tapad.com,/,Third party,60.00 days,,false,true,none,false,Not declared,,
+Targeted Advertising,banner,Ketch,_sctr,.dollarshaveclub.com,/,First party,395.00 days,394 days,false,false,lax,false,Declared & set,,Snap
+Unclassified,none,,TDID,.adsrvr.org,/,Third party,365.00 days,,false,true,none,false,Not declared,,
+Unclassified,none,,bito,.bidr.io,/,Third party,394.79 days,,false,true,none,false,Not declared,,
+Unclassified,none,,bitoIsSecure,.bidr.io,/,Third party,394.79 days,,false,true,none,false,Not declared,,
+Unclassified,none,,_ttp,.tiktok.com,/,Third party,390.00 days,,false,true,none,false,Not declared,,
+Unclassified,none,,rbu,.reddit.com,/,Third party,390.00 days,,true,true,none,false,Not declared,,
+Unclassified,none,,aatSession,.dollarshaveclub.com,/,First party,30.00 days,,false,true,lax,false,Not declared,,
+Unclassified,none,,audit_p,.rubiconproject.com,/,Third party,365.00 days,,false,true,none,true,Not declared,,
+Targeted Advertising,banner,Ketch,khaos,.rubiconproject.com,/,Third party,365.00 days,365 days,false,true,none,false,Declared & set,,Magnite
+Targeted Advertising,banner,Ketch,khaos_p,.rubiconproject.com,/,Third party,365.00 days,365 days,false,true,none,true,Declared & set,,Magnite
+Targeted Advertising,banner,Ketch,audit,.rubiconproject.com,/,Third party,365.00 days,365 days,false,true,none,false,Declared & set,,Magnite
+Targeted Advertising,banner,Ketch,MUID,.bing.com,/,Third party,390.00 days,389 days,false,true,none,false,Declared & set,,Microsoft Clarity
+Targeted Advertising,banner,Ketch,MR,.bat.bing.com,/,Third party,7.00 days,6 days,false,true,none,false,Declared & set,,Microsoft Clarity
+Unclassified,none,,_axwrt_ts,.dollarshaveclub.com,/,First party,365.00 days,,false,false,unspecified,false,Not declared,,
+Unclassified,none,,_axwrt,.dollarshaveclub.com,/,First party,365.00 days,,false,false,unspecified,false,Not declared,,
+Unclassified,none,,_nb_sp_ses.9c4a,us.dollarshaveclub.com,/,First party,0.02 days,,false,true,none,false,Not declared,,
+Unclassified,none,,_tt_enable_cookie,.dollarshaveclub.com,/,First party,390.00 days,,false,false,unspecified,false,Not declared,,
+Unclassified,none,,_ttp,.dollarshaveclub.com,/,First party,390.00 days,,false,false,unspecified,false,Not declared,,
+Unclassified,none,,DollarShaveClub,.connextra.com,/,Third party,365.00 days,,true,true,none,false,Not declared,,
+Unclassified,none,,CxtId,.connextra.com,/,Third party,365.00 days,,false,true,none,false,Not declared,,
+Unclassified,none,,XANDR_PANID,.adnxs.com,/,Third party,90.00 days,,false,true,none,true,Not declared,,
+Unclassified,none,,uuid2,.adnxs.com,/,Third party,90.00 days,,true,true,none,false,Not declared,,
+Unclassified,none,,checkForPermission,.bidr.io,/,Third party,0.01 days,,false,true,none,false,Not declared,,
+Unclassified,none,,ad-id,.amazon-adsystem.com,/,Third party,217.00 days,,true,true,none,false,Not declared,,
+Unclassified,none,,ad-privacy,.amazon-adsystem.com,/,Third party,400.00 days,,true,true,none,false,Not declared,,
+Unclassified,none,,axcrt,.applovin.com,/,Third party,365.00 days,,true,true,none,false,Not declared,,
+Targeted Advertising,banner,Ketch,_fbp,.dollarshaveclub.com,/,First party,90.00 days,89 days,false,false,unspecified,false,Declared & set,,Facebook Ads
+Unclassified,none,,CMID,.casalemedia.com,/,Third party,365.00 days,,false,true,none,false,Not declared,,
+Targeted Advertising,banner,Ketch,CMPS,.casalemedia.com,/,Third party,90.00 days,90 days,false,true,none,false,Declared & set,,Index Exchange
+Targeted Advertising,banner,Ketch,CMPRO,.casalemedia.com,/,Third party,90.00 days,90 days,false,true,none,false,Declared & set,,Index Exchange
+Analytics,banner,Ketch,_nb_sp_cookie,i.us.dollarshaveclub.com,/,First party,365.00 days,364 days,true,true,none,false,Declared & set,,
+Unclassified,none,,com.adsmeasurement.pubsuite.pubSuiteInstallId,.dollarshaveclub.com,/,First party,400.00 days,,false,false,unspecified,false,Not declared,,
+Targeted Advertising,banner,Ketch,fr,.facebook.com,/,Third party,90.00 days,,true,true,none,false,Declared & set,,Facebook Ads
+Unclassified,none,,__spdt,us.dollarshaveclub.com,/,First party,365.00 days,,false,false,strict,false,Not declared,,
+Unclassified,none,,tuuid,.bidswitch.net,/,Third party,365.00 days,,false,true,none,false,Not declared,,
+Targeted Advertising,banner,Ketch,c,.bidswitch.net,/,Third party,365.00 days,364 days,false,true,none,false,Declared & set,,tinuiti
+Targeted Advertising,banner,Ketch,tuuid_lu,.bidswitch.net,/,Third party,365.00 days,364 days,false,true,none,false,Declared & set,,Demandbase
+Unclassified,none,,_fs_dwell_passed,.dollarshaveclub.com,/,First party,Session,,false,true,strict,false,Not declared,,
+Unclassified,none,,KRTBCOOKIE_377,.pubmatic.com,/,Third party,90.00 days,,false,true,none,false,Not declared,,
+Targeted Advertising,banner,Ketch,PugT,.pubmatic.com,/,Third party,30.00 days,29 days,false,true,none,false,Declared & set,,Pubmatic
+Unclassified,none,,yotpo_pixel,.dollarshaveclub.com,/,First party,1.04 days,,false,true,unspecified,false,Not declared,,
+Unclassified,none,,_sp_id.997d,.dollarshaveclub.com,/,First party,400.00 days,,false,true,unspecified,false,Not declared,,
+Unclassified,none,,_sp_ses.997d,.dollarshaveclub.com,/,First party,0.02 days,,false,true,unspecified,false,Not declared,,
+Unclassified,none,,_shopify_cmp,.dollarshaveclub.com,/,First party,365.25 days,,false,true,lax,false,Not declared,,
+Unclassified,none,,_ga_JMRG4QF9LT,.dollarshaveclub.com,/,First party,400.00 days,,false,false,unspecified,false,Not declared,,
+Unclassified,none,,__apex_test__,.dollarshaveclub.com,/,First party,Session,,false,false,unspecified,false,Not declared,,
+Unclassified,none,,ttcsid_CQ8468BC77UCUKRO7OIG,.us.dollarshaveclub.com,/,First party,390.00 days,,false,false,unspecified,false,Not declared,,
+Unclassified,none,,ttcsid,.us.dollarshaveclub.com,/,First party,390.00 days,,false,false,unspecified,false,Not declared,,
+Targeted Advertising,banner,Ketch,_scid_r,.dollarshaveclub.com,/,First party,395.00 days,394 days,false,false,lax,false,Declared & set,,Snap
+Essential Services and First-Party Analytics,banner,Ketch,fs_lua,.dollarshaveclub.com,/,First party,0.02 days,,false,true,strict,false,Declared & set,,FullStory
+Essential Services and First-Party Analytics,banner,Ketch,fs_uid,.dollarshaveclub.com,/,First party,365.00 days,365 days,false,true,strict,false,Declared & set,,FullStory
+Targeted Advertising,banner,Ketch,_gcl_au,.dollarshaveclub.com,/,First party,90.00 days,89 days,false,false,unspecified,false,Declared & set,,Google Ads
+Unclassified,none,,TDCPM,.adsrvr.org,/,Third party,365.00 days,,false,true,none,false,Not declared,,
+Unclassified,none,,_rdt_uuid,.dollarshaveclub.com,/,First party,90.00 days,,false,true,strict,false,Not declared,,
+Unclassified,none,,ax_visitor,.dollarshaveclub.com,/,First party,365.00 days,,false,false,unspecified,false,Not declared,,
+Targeted Advertising,banner,Ketch,_uetsid,.dollarshaveclub.com,/,First party,1.00 days,,false,false,unspecified,false,Declared & set,,Microsoft Ads
+Unclassified,none,,_ga_SGYN9PWQ2Q,.dollarshaveclub.com,/,First party,400.00 days,,false,false,unspecified,false,Not declared,,
+Unclassified,none,,ttcsid_CQ8468BC77UCUKRO7OIG,.dollarshaveclub.com,/,First party,390.00 days,,false,false,unspecified,false,Not declared,,
+Unclassified,none,,ttcsid,.dollarshaveclub.com,/,First party,390.00 days,,false,false,unspecified,false,Not declared,,
+Unclassified,none,,_nb_sp_id.9c4a,us.dollarshaveclub.com,/,First party,400.00 days,,false,true,none,false,Not declared,,
+Targeted Advertising,banner,Ketch,_uetvid,.dollarshaveclub.com,/,First party,390.00 days,389 days,false,false,unspecified,false,Declared & set,,Microsoft Ads
+Analytics,banner,Ketch,_shopify_s,,,,,,,,,,"Declared, not set",,Shopify
+Analytics,banner,Ketch,_shopify_y,,,,,365 days,,,,,"Declared, not set",,Shopify
+Essential Services and First-Party Analytics,banner,Ketch,cart,,,,,90 days,,,,,"Declared, not set",,Shopify
+Essential Services and First-Party Analytics,banner,Ketch,dd_cookie_test_*,,,,,,,,,,"Declared, not set",,Datadog
+Essential Services and First-Party Analytics,banner,Ketch,_dd_s,,,,,,,,,,"Declared, not set",,Datadog
+Essential Services and First-Party Analytics,banner,Ketch,_ga_*,,,,,400 days,,,,,"Declared, not set",,Google Analytics
+Essential Services and First-Party Analytics,banner,Ketch,_rpreview_smart_cart_version,,,,,,,,,,"Declared, not set",,
+Essential Services and First-Party Analytics,banner,Ketch,_rpromo,,,,,,,,,,"Declared, not set",,
+Essential Services and First-Party Analytics,banner,Ketch,_rsession,,,,,,,,,,"Declared, not set",,
+Essential Services and First-Party Analytics,banner,Ketch,_r_smart_search_treatment,,,,,,,,,,"Declared, not set",,
+Essential Services and First-Party Analytics,banner,Ketch,_ruid,,,,,1094 days,,,,,"Declared, not set",,
+Essential Services and First-Party Analytics,banner,Ketch,_shopify_test,,,,,,,,,,"Declared, not set",,Shopify
+Essential Services and First-Party Analytics,banner,Ketch,test_cookie,,,,,,,,,,"Declared, not set",,Google Ads
+Essential Services and First-Party Analytics,banner,Ketch,x-ms-routing-name,,,,,,,,,,"Declared, not set",,
+Targeted Advertising,banner,Ketch,rand100sticky,,,,,364 days,,,,,"Declared, not set",,
+Targeted Advertising,banner,Ketch,_schn1,,,,,,,,,,"Declared, not set",,Snap
+Targeted Advertising,banner,Ketch,_schn2,,,,,,,,,,"Declared, not set",,Snap
+Targeted Advertising,banner,Ketch,_screload,,,,,,,,,,"Declared, not set",,Snap
+Targeted Advertising,banner,Ketch,TiPMix,,,,,,,,,,"Declared, not set",,

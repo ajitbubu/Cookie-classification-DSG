@@ -1,0 +1,970 @@
+category,categorySource,cmp,name,domain,path,party,expires,declaredDuration,httpOnly,secure,sameSite,partitioned,status,provider,description
+Strictly Necessary Cookies,banner,OneTrust,__cf_bm,.ladbrokes.com,/,First party,0.02 days,0 days,true,true,none,true,Declared & set,ladbrokes.com,"The __cf_bm cookie is a cookie necessary to support Cloudflare Bot Management, currently in private beta. As part of our bot management service, this cookie helps manage incoming traffic that matches criteria associated with bots.
+This is a CloudFoundry cookie"
+Strictly Necessary Cookies,banner,OneTrust,__cf_bm,.ladbrokes.com,/,First party,0.02 days,0 days,true,false,unspecified,false,Declared & set,ladbrokes.com,"The __cf_bm cookie is a cookie necessary to support Cloudflare Bot Management, currently in private beta. As part of our bot management service, this cookie helps manage incoming traffic that matches criteria associated with bots.
+This is a CloudFoundry cookie"
+Strictly Necessary Cookies,banner,OneTrust,__cf_bm,.itsfogo.com,/,Third party,0.02 days,0 days,true,true,none,true,Declared & set,itsfogo.com,This is a CloudFoundry cookie
+Strictly Necessary Cookies,banner,OneTrust,referralURL,help.ladbrokes.com,/,First party,Session,Session,false,false,unspecified,false,Declared & set,help.ladbrokes.com,
+Performance Cookies,banner,OneTrust,redirex-original,.ladbrokes.com,/,First party,0.00 days,0 days,true,true,unspecified,false,Declared & set,ladbrokes.com,
+Strictly Necessary Cookies,banner,OneTrust,OptanonAlertBoxClosed,.ladbrokes.com,/,First party,365.00 days,364 days,false,false,lax,false,Declared & set,ladbrokes.com,This cookie is set by websites using certain versions of the cookie law compliance solution from OneTrust.  It is set after visitors have seen a cookie information notice and in some cases only when they actively close the notice down.  It enables the website not to show the message more than once to a user.  The cookie has a one year lifespan and contains no personal information.
+Strictly Necessary Cookies,banner,OneTrust,OptanonConsent,.ladbrokes.com,/,First party,365.00 days,364 days,false,false,lax,false,Declared & set,ladbrokes.com,"This cookie is set by the cookie compliance solution from OneTrust. It stores information about the categories of cookies the site uses and whether visitors have given or withdrawn consent for the use of each category. This enables site owners to prevent cookies in each category from being set in the users browser, when consent is not given. The cookie has a normal lifespan of one year, so that returning visitors to the site will have their preferences remembered. It contains no information that can identify the site visitor."
+Strictly Necessary Cookies,banner,OneTrust,userLoginTime,ladbrokes.com,,,,0 days,,,,,"Declared, not set",ladbrokes.com,user
+Strictly Necessary Cookies,banner,OneTrust,SameSite,hydra.prod.ladbrokes.com,,,,0 days,,,,,"Declared, not set",hydra.prod.ladbrokes.com,The SameSite cookie is used to prevent cross-site request forgery (CSRF) attacks and is essential for the security of web applications.
+Strictly Necessary Cookies,banner,OneTrust,cookietest,www.ladbrokes.com,,,,0 days,,,,,"Declared, not set",www.ladbrokes.com,"Common cookie name could have a number of different origins.  Where this is first party and a session cookie, its most likely to do with checking to see if the browser is set to block or allow cookies."
+Strictly Necessary Cookies,banner,OneTrust,_ScCbts,ladbrokes.com,,,,6 days,,,,,"Declared, not set",ladbrokes.com,TS
+Strictly Necessary Cookies,banner,OneTrust,lastKnownProduct,www.ladbrokes.com,,,,Session,,,,,"Declared, not set",www.ladbrokes.com,
+Strictly Necessary Cookies,banner,OneTrust,vnSession,ladbrokes.com,,,,Session,,,,,"Declared, not set",ladbrokes.com,
+Strictly Necessary Cookies,banner,OneTrust,sportsbookToken,ladbrokes.com,,,,0 days,,,,,"Declared, not set",ladbrokes.com,
+Strictly Necessary Cookies,banner,OneTrust,isLanguageChanged,ladbrokes.com,,,,Session,,,,,"Declared, not set",ladbrokes.com,
+Strictly Necessary Cookies,banner,OneTrust,browserfingerprint,ladbrokes.com,,,,365 days,,,,,"Declared, not set",ladbrokes.com,
+Strictly Necessary Cookies,banner,OneTrust,sportsbookUsername,ladbrokes.com,,,,0 days,,,,,"Declared, not set",ladbrokes.com,
+Strictly Necessary Cookies,banner,OneTrust,vnCid,www.ladbrokes.com,,,,Session,,,,,"Declared, not set",www.ladbrokes.com,
+Strictly Necessary Cookies,banner,OneTrust,vnCID,ladbrokes.com,,,,365 days,,,,,"Declared, not set",ladbrokes.com,
+Strictly Necessary Cookies,banner,OneTrust,lang,ladbrokes.com,,,,Session,,,,,"Declared, not set",ladbrokes.com,"There are many different types of cookies associated with this name, and a more detailed look at how it is used on a particular website is generally recommended.  However, in most cases it will likely be used to store language preferences, potentially to serve up content in the stored language."
+Strictly Necessary Cookies,banner,OneTrust,isModifiedPriceValid,ladbrokes.com,,,,0 days,,,,,"Declared, not set",ladbrokes.com,
+Strictly Necessary Cookies,banner,OneTrust,X_MB_NATIVE,ladbrokes.com,,,,0 days,,,,,"Declared, not set",ladbrokes.com,
+Strictly Necessary Cookies,banner,OneTrust,deviceDetails,ladbrokes.com,,,,365 days,,,,,"Declared, not set",ladbrokes.com,
+Strictly Necessary Cookies,banner,OneTrust,oauthloginstarted,ladbrokes.com,,,,0 days,,,,,"Declared, not set",ladbrokes.com,
+Strictly Necessary Cookies,banner,OneTrust,trackingAffiliate,ladbrokes.com,,,,0 days,,,,,"Declared, not set",ladbrokes.com,
+Strictly Necessary Cookies,banner,OneTrust,displayOauthToaster,ladbrokes.com,,,,0 days,,,,,"Declared, not set",ladbrokes.com,
+Strictly Necessary Cookies,banner,OneTrust,oauthuserinfo,ladbrokes.com,,,,0 days,,,,,"Declared, not set",ladbrokes.com,
+Strictly Necessary Cookies,banner,OneTrust,usersettings,ladbrokes.com,,,,399 days,,,,,"Declared, not set",ladbrokes.com,user
+Strictly Necessary Cookies,banner,OneTrust,_dc_gtm_UA-xxxxxxxx,ladbrokes.com,,,,0 days,,,,,"Declared, not set",ladbrokes.com,"This cookie is associated with sites using Google Tag Manager to load other scripts and code into a page.  Where it is used it may be regarded as Strictly Necessary as without it, other scripts may not function correctly. The end of the name is a unique number which is also an identifier for an associated Google Analytics account."
+Strictly Necessary Cookies,banner,OneTrust,ASP.NET_SessionId,ladbrokes.com,,,,Session,,,,,"Declared, not set",ladbrokes.com,"General purpose platform session cookie, used by sites written with Miscrosoft .NET based technologies. Usually used to maintain an anonymised user session by the server."
+Strictly Necessary Cookies,banner,OneTrust,shell#lang,help.ladbrokes.com,,,,Session,,,,,"Declared, not set",help.ladbrokes.com,This cookie shell#lang is used to store the context language of the current site.
+Strictly Necessary Cookies,banner,OneTrust,e_Mxxxxxxxxxxxxxxxxxxxxx,ladbrokes.com,,,,364 days,,,,,"Declared, not set",ladbrokes.com,e
+Strictly Necessary Cookies,banner,OneTrust,XSRF-TOKEN,sports.ladbrokes.com,,,,6 days,,,,,"Declared, not set",sports.ladbrokes.com,This cookie is written to help with site security in preventing Cross-Site Request Forgery attacks.
+Strictly Necessary Cookies,banner,OneTrust,_hjCookieTest,www.ladbrokes.com,,,,364 days,,,,,"Declared, not set",www.ladbrokes.com,"Common cookie name could have a number of different origins.  Where this is first party and a session cookie, its most likely to do with checking to see if the browser is set to block or allow cookies."
+Strictly Necessary Cookies,banner,OneTrust,mobileLogin.PostLoginValues,ladbrokes.com,,,,365 days,,,,,"Declared, not set",ladbrokes.com,
+Strictly Necessary Cookies,banner,OneTrust,gdReturnPath,ladbrokes.com,,,,365 days,,,,,"Declared, not set",ladbrokes.com,
+Strictly Necessary Cookies,banner,OneTrust,POSAPIDNS,ladbrokes.com,,,,30 days,,,,,"Declared, not set",ladbrokes.com,
+Strictly Necessary Cookies,banner,OneTrust,screenName,ladbrokes.com,,,,30 days,,,,,"Declared, not set",ladbrokes.com,
+Strictly Necessary Cookies,banner,OneTrust,at_check,sports.ladbrokes.com,,,,0 days,,,,,"Declared, not set",sports.ladbrokes.com,
+Strictly Necessary Cookies,banner,OneTrust,usersummary,ladbrokes.com,,,,365 days,,,,,"Declared, not set",ladbrokes.com,
+Strictly Necessary Cookies,banner,OneTrust,env,ladbrokes.com,,,,30 days,,,,,"Declared, not set",ladbrokes.com,
+Strictly Necessary Cookies,banner,OneTrust,ENABLE_RG_LOGO,ladbrokes.com,,,,30 days,,,,,"Declared, not set",ladbrokes.com,
+Strictly Necessary Cookies,banner,OneTrust,favouriteRoom,ladbrokes.com,,,,30 days,,,,,"Declared, not set",ladbrokes.com,
+Strictly Necessary Cookies,banner,OneTrust,gameDisplayName,ladbrokes.com,,,,30 days,,,,,"Declared, not set",ladbrokes.com,
+Strictly Necessary Cookies,banner,OneTrust,regulatory,ladbrokes.com,,,,30 days,,,,,"Declared, not set",ladbrokes.com,
+Strictly Necessary Cookies,banner,OneTrust,StandaloneOverride,ladbrokes.com,,,,365 days,,,,,"Declared, not set",ladbrokes.com,
+Strictly Necessary Cookies,banner,OneTrust,Sitecoreurl,ladbrokes.com,,,,30 days,,,,,"Declared, not set",ladbrokes.com,
+Strictly Necessary Cookies,banner,OneTrust,sso,ladbrokes.com,,,,Session,,,,,"Declared, not set",ladbrokes.com,
+Strictly Necessary Cookies,banner,OneTrust,rpt_active_panels,thegrid.ladbrokes.com,,,,Session,,,,,"Declared, not set",thegrid.ladbrokes.com,rXXXXXXXXXX
+Strictly Necessary Cookies,banner,OneTrust,gameHeight,ladbrokes.com,,,,30 days,,,,,"Declared, not set",ladbrokes.com,
+Strictly Necessary Cookies,banner,OneTrust,liveagent_ptid,ladbrokes.com,,,,3653 days,,,,,"Declared, not set",ladbrokes.com,"This cookie name is associated with technology from LiveAgent, which provides online chat and customer support functionality."
+Strictly Necessary Cookies,banner,OneTrust,vn-previousPageUrl,ladbrokes.com,,,,365 days,,,,,"Declared, not set",ladbrokes.com,Menu item previous url from param save-url.
+Strictly Necessary Cookies,banner,OneTrust,lpTestCookiennnnnnnn,ladbrokes.com,,,,Session,,,,,"Declared, not set",ladbrokes.com,
+Strictly Necessary Cookies,banner,OneTrust,userId,ladbrokes.com,,,,30 days,,,,,"Declared, not set",ladbrokes.com,
+Strictly Necessary Cookies,banner,OneTrust,STYLE,coral.co.uk,,,,30 days,,,,,"Declared, not set",coral.co.uk,
+Strictly Necessary Cookies,banner,OneTrust,LPSID-nnnnnnnn,ladbrokes.com,,,,Session,,,,,"Declared, not set",ladbrokes.com,
+Strictly Necessary Cookies,banner,OneTrust,langId,ladbrokes.com,,,,30 days,,,,,"Declared, not set",ladbrokes.com,
+Strictly Necessary Cookies,banner,OneTrust,rm-migrated,ladbrokes.com,,,,365 days,,,,,"Declared, not set",ladbrokes.com,
+Strictly Necessary Cookies,banner,OneTrust,PG_LOCALE_COOKIE,casinogames.ladbrokes.com,,,,365 days,,,,,"Declared, not set",casinogames.ladbrokes.com,
+Strictly Necessary Cookies,banner,OneTrust,frontendId,ladbrokes.com,,,,30 days,,,,,"Declared, not set",ladbrokes.com,
+Strictly Necessary Cookies,banner,OneTrust,CMA_MD5Sum,ladbrokes.com,,,,30 days,,,,,"Declared, not set",ladbrokes.com,
+Strictly Necessary Cookies,banner,OneTrust,vnauth,ladbrokes.com,,,,365 days,,,,,"Declared, not set",ladbrokes.com,vanilla authentication ticket
+Strictly Necessary Cookies,banner,OneTrust,paytableText,ladbrokes.com,,,,30 days,,,,,"Declared, not set",ladbrokes.com,
+Strictly Necessary Cookies,banner,OneTrust,AWSALB,ladbrokes.com,,,,365 days,,,,,"Declared, not set",ladbrokes.com,AWS ELB application load balancer
+Strictly Necessary Cookies,banner,OneTrust,device_view,ladbrokes.com,,,,30 days,,,,,"Declared, not set",ladbrokes.com,Associated with the MobileDetectBundle library for the Symfony PHP web developmnt framework.  Used for adaptive/responsive sites to determine which version should be served according to the users device (e.g. desktop or mobile)
+Strictly Necessary Cookies,banner,OneTrust,FLAGS,ladbrokes.com,,,,3650 days,,,,,"Declared, not set",ladbrokes.com,
+Strictly Necessary Cookies,banner,OneTrust,ShowConvReg,sports.ladbrokes.com,,,,Session,,,,,"Declared, not set",sports.ladbrokes.com,
+Strictly Necessary Cookies,banner,OneTrust,mode,accountone.ladbrokes.com,,,,1 days,,,,,"Declared, not set",accountone.ladbrokes.com,
+Strictly Necessary Cookies,banner,OneTrust,promoIndex,ladbrokes.com,,,,1 days,,,,,"Declared, not set",ladbrokes.com,
+Strictly Necessary Cookies,banner,OneTrust,vn-otc,ladbrokes.com,,,,365 days,,,,,"Declared, not set",ladbrokes.com,Account menu onboarding tour completed
+Strictly Necessary Cookies,banner,OneTrust,oddsFormat,ladbrokes.com,,,,30 days,,,,,"Declared, not set",ladbrokes.com,
+Strictly Necessary Cookies,banner,OneTrust,deviceId,ladbrokes.com,,,,365 days,,,,,"Declared, not set",ladbrokes.com,
+Strictly Necessary Cookies,banner,OneTrust,user,ladbrokes.com,,,,365 days,,,,,"Declared, not set",ladbrokes.com,
+Strictly Necessary Cookies,banner,OneTrust,secureToken,ladbrokes.com,,,,30 days,,,,,"Declared, not set",ladbrokes.com,
+Strictly Necessary Cookies,banner,OneTrust,isQDAvailable,ladbrokes.com,,,,30 days,,,,,"Declared, not set",ladbrokes.com,
+Strictly Necessary Cookies,banner,OneTrust,vendorId,ladbrokes.com,,,,30 days,,,,,"Declared, not set",ladbrokes.com,
+Strictly Necessary Cookies,banner,OneTrust,DFPTargetingByUser,www.playbuzz.com,,,,0 days,,,,,"Declared, not set",www.playbuzz.com,rXXXXXXXXXX
+Strictly Necessary Cookies,banner,OneTrust,login_hint,ladbrokes.com,,,,365 days,,,,,"Declared, not set",ladbrokes.com,Yahoo auth login hint
+Strictly Necessary Cookies,banner,OneTrust,trackerAffiliate,ladbrokes.com,,,,365 days,,,,,"Declared, not set",ladbrokes.com,
+Strictly Necessary Cookies,banner,OneTrust,lemini,ladbrokes.com,,,,24855 days,,,,,"Declared, not set",ladbrokes.com,
+Strictly Necessary Cookies,banner,OneTrust,mobileLogin.ReturnUrlFromLogin,ladbrokes.com,,,,Session,,,,,"Declared, not set",ladbrokes.com,
+Strictly Necessary Cookies,banner,OneTrust,SL,ladbrokes.com,,,,30 days,,,,,"Declared, not set",ladbrokes.com,
+Strictly Necessary Cookies,banner,OneTrust,laravel_session,responsiblegambling.ladbrokes.com,,,,30 days,,,,,"Declared, not set",responsiblegambling.ladbrokes.com,
+Strictly Necessary Cookies,banner,OneTrust,PageBackground,ladbrokes.com,,,,365 days,,,,,"Declared, not set",ladbrokes.com,
+Strictly Necessary Cookies,banner,OneTrust,vn-am-drawer,ladbrokes.com,,,,365 days,,,,,"Declared, not set",ladbrokes.com,Account menu drawer state
+Strictly Necessary Cookies,banner,OneTrust,ajs_anonymous_id,ladbrokes.com,,,,349 days,,,,,"Declared, not set",ladbrokes.com,These cookies are generally used for Analytics and help count how many people visit a certain site by tracking if you have visited before. This cookie has a lifespan of 1 year.
+Strictly Necessary Cookies,banner,OneTrust,clientType,thegrid.ladbrokes.com,,,,30 days,,,,,"Declared, not set",thegrid.ladbrokes.com,
+Strictly Necessary Cookies,banner,OneTrust,vn-olc,ladbrokes.com,,,,365 days,,,,,"Declared, not set",ladbrokes.com,Account menu onboarding login count
+Strictly Necessary Cookies,banner,OneTrust,superCookie,ladbrokes.com,,,,365 days,,,,,"Declared, not set",ladbrokes.com,Super cookie returned from login
+Strictly Necessary Cookies,banner,OneTrust,btagcd,ladbrokes.com,,,,365 days,,,,,"Declared, not set",ladbrokes.com,
+Strictly Necessary Cookies,banner,OneTrust,defaultStake,ladbrokes.com,,,,30 days,,,,,"Declared, not set",ladbrokes.com,
+Strictly Necessary Cookies,banner,OneTrust,nonce,ladbrokes.com,,,,365 days,,,,,"Declared, not set",ladbrokes.com,Yahoo auth nonce
+Strictly Necessary Cookies,banner,OneTrust,hideLCLoungeOnboarding,ladbrokes.com,,,,6 days,,,,,"Declared, not set",ladbrokes.com,
+Strictly Necessary Cookies,banner,OneTrust,z-init,ladbrokes.com,,,,30 days,,,,,"Declared, not set",ladbrokes.com,Livechat- to display live chat across products and relaunch scenarios
+Strictly Necessary Cookies,banner,OneTrust,isInitialisedObj,ladbrokes.com,,,,7 days,,,,,"Declared, not set",ladbrokes.com,
+Strictly Necessary Cookies,banner,OneTrust,trctestcookie,ladbrokes.com,,,,Session,,,,,"Declared, not set",ladbrokes.com,
+Strictly Necessary Cookies,banner,OneTrust,_qsst_s,account.ladbrokes.com,,,,Session,,,,,"Declared, not set",account.ladbrokes.com,
+Strictly Necessary Cookies,banner,OneTrust,rootFolder,ladbrokes.com,,,,30 days,,,,,"Declared, not set",ladbrokes.com,
+Strictly Necessary Cookies,banner,OneTrust,RCP_TOKEN,ladbrokes.com,,,,30 days,,,,,"Declared, not set",ladbrokes.com,
+Strictly Necessary Cookies,banner,OneTrust,cashierQDOverlayEnableURL,ladbrokes.com,,,,30 days,,,,,"Declared, not set",ladbrokes.com,
+Strictly Necessary Cookies,banner,OneTrust,betslip_return_url,news.ladbrokes.com,,,,1 days,,,,,"Declared, not set",news.ladbrokes.com,
+Strictly Necessary Cookies,banner,OneTrust,RT,ladbrokes.com,,,,6 days,,,,,"Declared, not set",ladbrokes.com,"The roundtrip (RT) Boomerang 
+cookie is used by Akamai to measure page load time and/or other timers associated with the page."
+Strictly Necessary Cookies,banner,OneTrust,AKA_A2,ladbrokes.com,,,,0 days,,,,,"Declared, not set",ladbrokes.com,"This cookie is generally provided by Akamai and is used for the Advanced Acceleration feature, which enables DNS Prefetch and HTTP2 Push."
+Strictly Necessary Cookies,banner,OneTrust,casinogame,ladbrokes.com,,,,Session,,,,,"Declared, not set",ladbrokes.com,
+Strictly Necessary Cookies,banner,OneTrust,port,ladbrokes.com,,,,30 days,,,,,"Declared, not set",ladbrokes.com,
+Strictly Necessary Cookies,banner,OneTrust,labelProductId,ladbrokes.com,,,,365 days,,,,,"Declared, not set",ladbrokes.com,
+Strictly Necessary Cookies,banner,OneTrust,tdpehcd,ladbrokes.com,,,,365 days,,,,,"Declared, not set",ladbrokes.com,
+Strictly Necessary Cookies,banner,OneTrust,showChangeLabelSuccess,ladbrokes.com,,,,365 days,,,,,"Declared, not set",ladbrokes.com,
+Strictly Necessary Cookies,banner,OneTrust,mobileLogin.LastVisitor,ladbrokes.com,,,,30 days,,,,,"Declared, not set",ladbrokes.com,
+Strictly Necessary Cookies,banner,OneTrust,BIGipServerpng-games-lcm-swi.ladbrokes.com_http_pool,ladbrokes.com,,,,Session,,,,,"Declared, not set",ladbrokes.com,"This cookie name is associated with the BIG-IP product suite from company F5. Usually associated with managing sessions on load balanced servers, to ensure user requests are routed consistently to the correct server. The common root is BIGipServer most commonly followed by a domain name, usually the one that it is hosted on, but not always."
+Strictly Necessary Cookies,banner,OneTrust,gameInProgress,ladbrokes.com,,,,365 days,,,,,"Declared, not set",ladbrokes.com,cookie using by EnableGamestartCookie config 
+Strictly Necessary Cookies,banner,OneTrust,vendorDomain,ladbrokes.com,,,,30 days,,,,,"Declared, not set",ladbrokes.com,
+Strictly Necessary Cookies,banner,OneTrust,lastId,ladbrokes.com,,,,30 days,,,,,"Declared, not set",ladbrokes.com,
+Strictly Necessary Cookies,banner,OneTrust,SitecoreEditor,ladbrokes.com,,,,365 days,,,,,"Declared, not set",ladbrokes.com,
+Strictly Necessary Cookies,banner,OneTrust,mobileLogin.LastAttemptedVisitor,ladbrokes.com,,,,30 days,,,,,"Declared, not set",ladbrokes.com,
+Strictly Necessary Cookies,banner,OneTrust,geolocation,ladbrokes.com,,,,365 days,,,,,"Declared, not set",ladbrokes.com,
+Strictly Necessary Cookies,banner,OneTrust,BIGipServerproduction_combined_weblogic_https,ladbrokes.com,,,,Session,,,,,"Declared, not set",ladbrokes.com,"This cookie name is associated with the BIG-IP product suite from company F5. Usually associated with managing sessions on load balanced servers, to ensure user requests are routed consistently to the correct server. The common root is BIGipServer most commonly followed by a domain name, usually the one that it is hosted on, but not always."
+Strictly Necessary Cookies,banner,OneTrust,hideGSHubOnboarding,www.ladbrokes.com,,,,6 days,,,,,"Declared, not set",www.ladbrokes.com,
+Strictly Necessary Cookies,banner,OneTrust,id_token_hint,ladbrokes.com,,,,365 days,,,,,"Declared, not set",ladbrokes.com,Yahoo auth id token hint
+Strictly Necessary Cookies,banner,OneTrust,cashierParentURL,payments.ladbrokes.com,,,,0 days,,,,,"Declared, not set",payments.ladbrokes.com,
+Strictly Necessary Cookies,banner,OneTrust,ClaimJackpotsDetails,ladbrokes.com,,,,365 days,,,,,"Declared, not set",ladbrokes.com,Global Jackpot
+Strictly Necessary Cookies,banner,OneTrust,BROUTE,ladbrokes.com,,,,Session,,,,,"Declared, not set",ladbrokes.com,
+Strictly Necessary Cookies,banner,OneTrust,SiteCoreId,ladbrokes.com,,,,30 days,,,,,"Declared, not set",ladbrokes.com,
+Strictly Necessary Cookies,banner,OneTrust,rm-i,ladbrokes.com,,,,365 days,,,,,"Declared, not set",ladbrokes.com,Remember me indicator
+Strictly Necessary Cookies,banner,OneTrust,rcpTimeElapsed,ladbrokes.com,,,,30 days,,,,,"Declared, not set",ladbrokes.com,
+Strictly Necessary Cookies,banner,OneTrust,keepAliveURL,ladbrokes.com,,,,30 days,,,,,"Declared, not set",ladbrokes.com,
+Strictly Necessary Cookies,banner,OneTrust,currentId,ladbrokes.com,,,,30 days,,,,,"Declared, not set",ladbrokes.com,
+Strictly Necessary Cookies,banner,OneTrust,isDesktop,ladbrokes.com,,,,30 days,,,,,"Declared, not set",ladbrokes.com,
+Strictly Necessary Cookies,banner,OneTrust,sb-installed- +sbid,ladbrokes.com,,,,365 days,,,,,"Declared, not set",ladbrokes.com,Initializing smart banner
+Strictly Necessary Cookies,banner,OneTrust,CONNECT_TRACKER,ladbrokes.com,,,,365 days,,,,,"Declared, not set",ladbrokes.com,
+Strictly Necessary Cookies,banner,OneTrust,real,ladbrokes.com,,,,30 days,,,,,"Declared, not set",ladbrokes.com,
+Strictly Necessary Cookies,banner,OneTrust,BIGipServerpng-scripts-lcm-swi.ladbrokes.com_http_pool,ladbrokes.com,,,,Session,,,,,"Declared, not set",ladbrokes.com,"This cookie name is associated with the BIG-IP product suite from company F5. Usually associated with managing sessions on load balanced servers, to ensure user requests are routed consistently to the correct server. The common root is BIGipServer most commonly followed by a domain name, usually the one that it is hosted on, but not always."
+Strictly Necessary Cookies,banner,OneTrust,keepAliveInterval,ladbrokes.com,,,,30 days,,,,,"Declared, not set",ladbrokes.com,
+Strictly Necessary Cookies,banner,OneTrust,FETCH_REG_INFO_ENABLED,ladbrokes.com,,,,30 days,,,,,"Declared, not set",ladbrokes.com,
+Strictly Necessary Cookies,banner,OneTrust,addressfinder_lookups,ladbrokes.com,,,,365 days,,,,,"Declared, not set",ladbrokes.com,
+Strictly Necessary Cookies,banner,OneTrust,DynaConSessionOverrides,ladbrokes.com,,,,365 days,,,,,"Declared, not set",ladbrokes.com,Session id for dynacon overrides.
+Strictly Necessary Cookies,banner,OneTrust,am-hidden-nudges,ladbrokes.com,,,,365 days,,,,,"Declared, not set",ladbrokes.com,
+Strictly Necessary Cookies,banner,OneTrust,EnableVendorInIFrame,ladbrokes.com,,,,30 days,,,,,"Declared, not set",ladbrokes.com,
+Strictly Necessary Cookies,banner,OneTrust,gameLaunchConfigAvailable,ladbrokes.com,,,,30 days,,,,,"Declared, not set",ladbrokes.com,
+Strictly Necessary Cookies,banner,OneTrust,BIGipServerpng-mobilebetting-lcm-swi.ladbrokes.com_http_pool,ladbrokes.com,,,,Session,,,,,"Declared, not set",ladbrokes.com,"This cookie name is associated with the BIG-IP product suite from company F5. Usually associated with managing sessions on load balanced servers, to ensure user requests are routed consistently to the correct server. The common root is BIGipServer most commonly followed by a domain name, usually the one that it is hosted on, but not always."
+Strictly Necessary Cookies,banner,OneTrust,gameLogURL,ladbrokes.com,,,,30 days,,,,,"Declared, not set",ladbrokes.com,
+Strictly Necessary Cookies,banner,OneTrust,AWSELBCORS,ladbrokes.com,,,,365 days,,,,,"Declared, not set",ladbrokes.com,
+Strictly Necessary Cookies,banner,OneTrust,toastShownInStates,ladbrokes.com,,,,365 days,,,,,"Declared, not set",ladbrokes.com,
+Strictly Necessary Cookies,banner,OneTrust,isTolerationRegimeEnabled,ladbrokes.com,,,,30 days,,,,,"Declared, not set",ladbrokes.com,
+Strictly Necessary Cookies,banner,OneTrust,gameWidth,ladbrokes.com,,,,30 days,,,,,"Declared, not set",ladbrokes.com,
+Strictly Necessary Cookies,banner,OneTrust,shop_id,ladbrokes.com,,,,365 days,,,,,"Declared, not set",ladbrokes.com,Terminal shop id
+Strictly Necessary Cookies,banner,OneTrust,LOGIN_SESSION_TIME,ladbrokes.com,,,,30 days,,,,,"Declared, not set",ladbrokes.com,
+Strictly Necessary Cookies,banner,OneTrust,activitypopupclosed,ladbrokes.com,,,,365 days,,,,,"Declared, not set",ladbrokes.com,
+Strictly Necessary Cookies,banner,OneTrust,clienttype,ladbrokes.com,,,,30 days,,,,,"Declared, not set",ladbrokes.com,
+Strictly Necessary Cookies,banner,OneTrust,apple-user,ladbrokes.com,,,,365 days,,,,,"Declared, not set",ladbrokes.com,
+Strictly Necessary Cookies,banner,OneTrust,BIGipServerpng-fbg-lcm-swi.ladbrokes.com_http_pool,ladbrokes.com,,,,Session,,,,,"Declared, not set",ladbrokes.com,"This cookie name is associated with the BIG-IP product suite from company F5. Usually associated with managing sessions on load balanced servers, to ensure user requests are routed consistently to the correct server. The common root is BIGipServer most commonly followed by a domain name, usually the one that it is hosted on, but not always."
+Strictly Necessary Cookies,banner,OneTrust,backToHomeKey,ladbrokes.com,,,,30 days,,,,,"Declared, not set",ladbrokes.com,
+Strictly Necessary Cookies,banner,OneTrust,clsd-s,ladbrokes.com,,,,365 days,,,,,"Declared, not set",ladbrokes.com,
+Strictly Necessary Cookies,banner,OneTrust,isUserActive,ladbrokes.com,,,,30 days,,,,,"Declared, not set",ladbrokes.com,
+Strictly Necessary Cookies,banner,OneTrust,brandId,ladbrokes.com,,,,365 days,,,,,"Declared, not set",ladbrokes.com,
+Strictly Necessary Cookies,banner,OneTrust,minBet,ladbrokes.com,,,,30 days,,,,,"Declared, not set",ladbrokes.com,
+Strictly Necessary Cookies,banner,OneTrust,Y%5F567,ladbrokes.com,,,,Session,,,,,"Declared, not set",ladbrokes.com,
+Strictly Necessary Cookies,banner,OneTrust,gameIndexCountMiniGame,ladbrokes.com,,,,30 days,,,,,"Declared, not set",ladbrokes.com,
+Strictly Necessary Cookies,banner,OneTrust,dpto,ladbrokes.com,,,,365 days,,,,,"Declared, not set",ladbrokes.com,
+Strictly Necessary Cookies,banner,OneTrust,DisabledClaimedJackpots,ladbrokes.com,,,,365 days,,,,,"Declared, not set",ladbrokes.com,Global Jackpot
+Strictly Necessary Cookies,banner,OneTrust,gamesData_,ladbrokes.com,,,,30 days,,,,,"Declared, not set",ladbrokes.com,
+Strictly Necessary Cookies,banner,OneTrust,sfdc-stream,help.ladbrokes.com,,,,30 days,,,,,"Declared, not set",help.ladbrokes.com,
+Strictly Necessary Cookies,banner,OneTrust,vn-otd,ladbrokes.com,,,,365 days,,,,,"Declared, not set",ladbrokes.com,Account menu onboarding tour dismissed
+Strictly Necessary Cookies,banner,OneTrust,gameVariantName,ladbrokes.com,,,,365 days,,,,,"Declared, not set",ladbrokes.com,
+Strictly Necessary Cookies,banner,OneTrust,cashierText,ladbrokes.com,,,,30 days,,,,,"Declared, not set",ladbrokes.com,
+Strictly Necessary Cookies,banner,OneTrust,isSpainBrand,ladbrokes.com,,,,30 days,,,,,"Declared, not set",ladbrokes.com,
+Strictly Necessary Cookies,banner,OneTrust,currency,ladbrokes.com,,,,30 days,,,,,"Declared, not set",ladbrokes.com,
+Strictly Necessary Cookies,banner,OneTrust,APESTER__ASLFJHAFLKJQWIEPJASD,ladbrokes.com,,,,Session,,,,,"Declared, not set",ladbrokes.com,
+Strictly Necessary Cookies,banner,OneTrust,chatClientId,ladbrokes.com,,,,3650 days,,,,,"Declared, not set",ladbrokes.com,
+Strictly Necessary Cookies,banner,OneTrust,useNewOpenGames,ladbrokes.com,,,,365 days,,,,,"Declared, not set",ladbrokes.com,cookie getting from platform
+Strictly Necessary Cookies,banner,OneTrust,ssoKey,ladbrokes.com,,,,30 days,,,,,"Declared, not set",ladbrokes.com,
+Strictly Necessary Cookies,banner,OneTrust,_dc_gtm_UA-174640404-21,ladbrokes.com,,,,30 days,,,,,"Declared, not set",ladbrokes.com,
+Strictly Necessary Cookies,banner,OneTrust,BIGipServerEXT.row9-cds-api.itsfogo.com,ladbrokes.com,,,,365 days,,,,,"Declared, not set",ladbrokes.com,
+Strictly Necessary Cookies,banner,OneTrust,accountId,ladbrokes.com,,,,30 days,,,,,"Declared, not set",ladbrokes.com,
+Strictly Necessary Cookies,banner,OneTrust,cf_use_ob,ladbrokes.com,,,,365 days,,,,,"Declared, not set",ladbrokes.com,This cookie is associated with sites using CloudFlare.  It is used to improve page load times and to override any security restrictions based on the visitors IP address.  It does not contain any user identification information. 
+Strictly Necessary Cookies,banner,OneTrust,ssoToken,ladbrokes.com,,,,365 days,,,,,"Declared, not set",ladbrokes.com,
+Strictly Necessary Cookies,banner,OneTrust,maxBet,ladbrokes.com,,,,30 days,,,,,"Declared, not set",ladbrokes.com,
+Strictly Necessary Cookies,banner,OneTrust,liveagent_oref,ladbrokes.com,,,,3653 days,,,,,"Declared, not set",ladbrokes.com,
+Strictly Necessary Cookies,banner,OneTrust,GSHUB_ONBOARDING_COOKIE_NAME,ladbrokes.com,,,,365 days,,,,,"Declared, not set",ladbrokes.com,onboard screen in gameshow hub
+Strictly Necessary Cookies,banner,OneTrust,helpText,ladbrokes.com,,,,30 days,,,,,"Declared, not set",ladbrokes.com,
+Strictly Necessary Cookies,banner,OneTrust,btag,ladbrokes.com,,,,30 days,,,,,"Declared, not set",ladbrokes.com,
+Strictly Necessary Cookies,banner,OneTrust,WelcomeOverlayShown,ladbrokes.com,,,,365 days,,,,,"Declared, not set",ladbrokes.com,
+Strictly Necessary Cookies,banner,OneTrust,ADRUM_BTa,ladbrokes.com,,,,0 days,,,,,"Declared, not set",ladbrokes.com,
+Strictly Necessary Cookies,banner,OneTrust,OKText,ladbrokes.com,,,,30 days,,,,,"Declared, not set",ladbrokes.com,
+Strictly Necessary Cookies,banner,OneTrust,dark-mode,ladbrokes.com,,,,365 days,,,,,"Declared, not set",ladbrokes.com,
+Strictly Necessary Cookies,banner,OneTrust,cpolicy,ladbrokes.com,,,,11306 days,,,,,"Declared, not set",ladbrokes.com,
+Strictly Necessary Cookies,banner,OneTrust,ClaimCardShown,ladbrokes.com,,,,365 days,,,,,"Declared, not set",ladbrokes.com,Global Jackpot
+Strictly Necessary Cookies,banner,OneTrust,JackpotCardsNotToShow,ladbrokes.com,,,,365 days,,,,,"Declared, not set",ladbrokes.com,Global Jackpot
+Strictly Necessary Cookies,banner,OneTrust,_dc_gtm_UA-174640404-2,ladbrokes.com,,,,30 days,,,,,"Declared, not set",ladbrokes.com,
+Strictly Necessary Cookies,banner,OneTrust,_qsst,ladbrokes.com,,,,Session,,,,,"Declared, not set",ladbrokes.com,
+Strictly Necessary Cookies,banner,OneTrust,sessionKey,casinogames.ladbrokes.com,,,,30 days,,,,,"Declared, not set",casinogames.ladbrokes.com,
+Strictly Necessary Cookies,banner,OneTrust,skinCode,ladbrokes.com,,,,30 days,,,,,"Declared, not set",ladbrokes.com,
+Strictly Necessary Cookies,banner,OneTrust,responsibleGamingText,ladbrokes.com,,,,30 days,,,,,"Declared, not set",ladbrokes.com,
+Strictly Necessary Cookies,banner,OneTrust,gamePopOutWindow,ladbrokes.com,,,,365 days,,,,,"Declared, not set",ladbrokes.com,EGV screen is popedout
+Strictly Necessary Cookies,banner,OneTrust,gameType,ladbrokes.com,,,,30 days,,,,,"Declared, not set",ladbrokes.com,
+Strictly Necessary Cookies,banner,OneTrust,playerMode,support-chat.ladbrokes.com,,,,Session,,,,,"Declared, not set",support-chat.ladbrokes.com,
+Strictly Necessary Cookies,banner,OneTrust,invokerProduct,ladbrokes.com,,,,30 days,,,,,"Declared, not set",ladbrokes.com,
+Strictly Necessary Cookies,banner,OneTrust,ukgcInterval,ladbrokes.com,,,,30 days,,,,,"Declared, not set",ladbrokes.com,
+Strictly Necessary Cookies,banner,OneTrust,gdAccepted,ladbrokes.com,,,,365 days,,,,,"Declared, not set",ladbrokes.com,
+Strictly Necessary Cookies,banner,OneTrust,vn-labelchanged,ladbrokes.com,,,,365 days,,,,,"Declared, not set",ladbrokes.com,State changed via state switcher
+Strictly Necessary Cookies,banner,OneTrust,comps,thegrid.ladbrokes.com,,,,349 days,,,,,"Declared, not set",thegrid.ladbrokes.com,
+Strictly Necessary Cookies,banner,OneTrust,language,ladbrokes.com,,,,30 days,,,,,"Declared, not set",ladbrokes.com,
+Strictly Necessary Cookies,banner,OneTrust,ab-social-log,ladbrokes.com,,,,365 days,,,,,"Declared, not set",ladbrokes.com,Ab Social Login.
+Strictly Necessary Cookies,banner,OneTrust,x_qtag_861679,ladbrokes.com,,,,349 days,,,,,"Declared, not set",ladbrokes.com,
+Strictly Necessary Cookies,banner,OneTrust,LAYOUT,ladbrokes.com,,,,30 days,,,,,"Declared, not set",ladbrokes.com,
+Strictly Necessary Cookies,banner,OneTrust,sessionlimits,ladbrokes.com,,,,365 days,,,,,"Declared, not set",ladbrokes.com,
+Strictly Necessary Cookies,banner,OneTrust,BIGipServerpng-thegrid-lcm-swi.ladbrokes.com_http_pool,ladbrokes.com,,,,Session,,,,,"Declared, not set",ladbrokes.com,"This cookie name is associated with the BIG-IP product suite from company F5. Usually associated with managing sessions on load balanced servers, to ensure user requests are routed consistently to the correct server. The common root is BIGipServer most commonly followed by a domain name, usually the one that it is hosted on, but not always."
+Strictly Necessary Cookies,banner,OneTrust,help.ladbrokes.com#lang,help.ladbrokes.com,,,,Session,,,,,"Declared, not set",help.ladbrokes.com,
+Strictly Necessary Cookies,banner,OneTrust,cashierQDOverlayURL,ladbrokes.com,,,,30 days,,,,,"Declared, not set",ladbrokes.com,
+Strictly Necessary Cookies,banner,OneTrust,vn-nv-opted,ladbrokes.com,,,,365 days,,,,,"Declared, not set",ladbrokes.com,New visitor overlay option selected
+Strictly Necessary Cookies,banner,OneTrust,DAPROPS,ladbrokes.com,,,,365 days,,,,,"Declared, not set",ladbrokes.com,
+Strictly Necessary Cookies,banner,OneTrust,invokerChannel,ladbrokes.com,,,,30 days,,,,,"Declared, not set",ladbrokes.com,
+Strictly Necessary Cookies,banner,OneTrust,NativeApp,ladbrokes.com,,,,365 days,,,,,"Declared, not set",ladbrokes.com,Native app identifier
+Strictly Necessary Cookies,banner,OneTrust,vn.MenuReturnUrl,ladbrokes.com,,,,365 days,,,,,"Declared, not set",ladbrokes.com,
+Strictly Necessary Cookies,banner,OneTrust,AWSELB,ladbrokes.com,,,,365 days,,,,,"Declared, not set",ladbrokes.com,This cookie name is associated with the Amazon Web Services Elastic Load Balancing functionality for routing client request on the server.
+Strictly Necessary Cookies,banner,OneTrust,trc.rec,ladbrokes.com,,,,365 days,,,,,"Declared, not set",ladbrokes.com,
+Strictly Necessary Cookies,banner,OneTrust,DisplayedInterceptors,ladbrokes.com,,,,365 days,,,,,"Declared, not set",ladbrokes.com,List of already displayed interceptors.
+Strictly Necessary Cookies,banner,OneTrust,touchIdLogin,ladbrokes.com,,,,365 days,,,,,"Declared, not set",ladbrokes.com,
+Strictly Necessary Cookies,banner,OneTrust,BIGipServerpng-mobile-lcm-swi.ladbrokes.com_http_pool,ladbrokes.com,,,,Session,,,,,"Declared, not set",ladbrokes.com,"This cookie name is associated with the BIG-IP product suite from company F5. Usually associated with managing sessions on load balanced servers, to ensure user requests are routed consistently to the correct server. The common root is BIGipServer most commonly followed by a domain name, usually the one that it is hosted on, but not always."
+Strictly Necessary Cookies,banner,OneTrust,pageToRedirect,ladbrokes.com,,,,Session,,,,,"Declared, not set",ladbrokes.com,
+Strictly Necessary Cookies,banner,OneTrust,SITE_PARAMS,ladbrokes.com,,,,30 days,,,,,"Declared, not set",ladbrokes.com,
+Strictly Necessary Cookies,banner,OneTrust,BIGipServerpng-ex-lcm-swi.ladbrokes.com_http_pool,ladbrokes.com,,,,Session,,,,,"Declared, not set",ladbrokes.com,"This cookie name is associated with the BIG-IP product suite from company F5. Usually associated with managing sessions on load balanced servers, to ensure user requests are routed consistently to the correct server. The common root is BIGipServer most commonly followed by a domain name, usually the one that it is hosted on, but not always."
+Strictly Necessary Cookies,banner,OneTrust,z-closed-min-max,ladbrokes.com,,,,30 days,,,,,"Declared, not set",ladbrokes.com,Livechat - to maintain live chat widget state like minimize/maximize/close
+Strictly Necessary Cookies,banner,OneTrust,rm-lp,ladbrokes.com,,,,365 days,,,,,"Declared, not set",ladbrokes.com,
+Strictly Necessary Cookies,banner,OneTrust,dhi,ladbrokes.com,,,,365 days,,,,,"Declared, not set",ladbrokes.com,
+Strictly Necessary Cookies,banner,OneTrust,euconsent,ladbrokes.com,,,,365 days,,,,,"Declared, not set",ladbrokes.com,This cookie is used by the IAB Europe Transparency & Consent Framework to store the user's consent to the data collection Purposes. The cookie holds an encrypted consent string that vendors participating in the framework can read and determine the user's consent. 
+Strictly Necessary Cookies,banner,OneTrust,gameLaunchUrl,ladbrokes.com,,,,30 days,,,,,"Declared, not set",ladbrokes.com,
+Strictly Necessary Cookies,banner,OneTrust,feId,ladbrokes.com,,,,365 days,,,,,"Declared, not set",ladbrokes.com,Used to load themebased css files before main app files loads. This is in QD
+Strictly Necessary Cookies,banner,OneTrust,qm-rc,ladbrokes.com,,,,Session,,,,,"Declared, not set",ladbrokes.com,
+Strictly Necessary Cookies,banner,OneTrust,lastVisitor,ladbrokes.com,,,,365 days,,,,,"Declared, not set",ladbrokes.com,
+Strictly Necessary Cookies,banner,OneTrust,pariplayFusionDomain,ladbrokes.com,,,,30 days,,,,,"Declared, not set",ladbrokes.com,
+Strictly Necessary Cookies,banner,OneTrust,shouldQueryServerForOneWay,support-chat.ladbrokes.com,,,,Session,,,,,"Declared, not set",support-chat.ladbrokes.com,
+Strictly Necessary Cookies,banner,OneTrust,cashierURL,ladbrokes.com,,,,30 days,,,,,"Declared, not set",ladbrokes.com,
+Strictly Necessary Cookies,banner,OneTrust,APC,ladbrokes.com,,,,365 days,,,,,"Declared, not set",ladbrokes.com,
+Strictly Necessary Cookies,banner,OneTrust,AWSALBCORS,ladbrokes.com,,,,365 days,,,,,"Declared, not set",ladbrokes.com,This cookie is managed by AWS and is used for load balancing.
+Strictly Necessary Cookies,banner,OneTrust,iKycUrl,ladbrokes.com,,,,7 days,,,,,"Declared, not set",ladbrokes.com,
+Strictly Necessary Cookies,banner,OneTrust,gameBaseUrl,ladbrokes.com,,,,365 days,,,,,"Declared, not set",ladbrokes.com,
+Strictly Necessary Cookies,banner,OneTrust,RUL,ladbrokes.com,,,,365 days,,,,,"Declared, not set",ladbrokes.com,
+Strictly Necessary Cookies,banner,OneTrust,BIGipServerEXT.www.entainpartners.com_959,www.entainpartners.com,,,,Session,,,,,"Declared, not set",www.entainpartners.com,"This cookie name is associated with the BIG-IP product suite from company F5. Usually associated with managing sessions on load balanced servers, to ensure user requests are routed consistently to the correct server. The common root is BIGipServer most commonly followed by a domain name, usually the one that it is hosted on, but not always."
+Strictly Necessary Cookies,banner,OneTrust,isAamsEnabled,ladbrokes.com,,,,30 days,,,,,"Declared, not set",ladbrokes.com,
+Strictly Necessary Cookies,banner,OneTrust,quickBet,ladbrokes.com,,,,30 days,,,,,"Declared, not set",ladbrokes.com,
+Strictly Necessary Cookies,banner,OneTrust,GEO_CODE,ladbrokes.com,,,,Session,,,,,"Declared, not set",ladbrokes.com,
+Strictly Necessary Cookies,banner,OneTrust,portalLangCode,ladbrokes.com,,,,30 days,,,,,"Declared, not set",ladbrokes.com,
+Strictly Necessary Cookies,banner,OneTrust,sb-closed-,ladbrokes.com,,,,365 days,,,,,"Declared, not set",ladbrokes.com,
+Strictly Necessary Cookies,banner,OneTrust,launchType,ladbrokes.com,,,,30 days,,,,,"Declared, not set",ladbrokes.com,
+Strictly Necessary Cookies,banner,OneTrust,pf-u,ladbrokes.com,,,,365 days,,,,,"Declared, not set",ladbrokes.com,
+Strictly Necessary Cookies,banner,OneTrust,gameCode,ladbrokes.com,,,,30 days,,,,,"Declared, not set",ladbrokes.com,
+Strictly Necessary Cookies,banner,OneTrust,rm-h,ladbrokes.com,,,,365 days,,,,,"Declared, not set",ladbrokes.com,Remember me history
+Strictly Necessary Cookies,banner,OneTrust,LIVELOUNGE_ONBOARDING_COOKIE_NAME,ladbrokes.com,,,,365 days,,,,,"Declared, not set",ladbrokes.com,onboard screen in casino live lounge
+Strictly Necessary Cookies,banner,OneTrust,_dc_gtm_UA-25272412-41,ladbrokes.com,,,,365 days,,,,,"Declared, not set",ladbrokes.com,
+Strictly Necessary Cookies,banner,OneTrust,partnerSessionId,ladbrokes.com,,,,30 days,,,,,"Declared, not set",ladbrokes.com,
+Strictly Necessary Cookies,banner,OneTrust,LFR_SESSION_STATE_10161,pam.ladbrokes.com,,,,Session,,,,,"Declared, not set",pam.ladbrokes.com,
+Strictly Necessary Cookies,banner,OneTrust,isDesktopBingo,ladbrokes.com,,,,30 days,,,,,"Declared, not set",ladbrokes.com,
+Strictly Necessary Cookies,banner,OneTrust,casino,ladbrokes.com,,,,30 days,,,,,"Declared, not set",ladbrokes.com,
+Strictly Necessary Cookies,banner,OneTrust,userIP,ladbrokes.com,,,,30 days,,,,,"Declared, not set",ladbrokes.com,
+Strictly Necessary Cookies,banner,OneTrust,sbr,ladbrokes.com,,,,365 days,,,,,"Declared, not set",ladbrokes.com,
+Strictly Necessary Cookies,banner,OneTrust,labelName,payments.ladbrokes.com,,,,0 days,,,,,"Declared, not set",payments.ladbrokes.com,
+Strictly Necessary Cookies,banner,OneTrust,x_qtag_1103149,ex.ladbrokes.com,,,,365 days,,,,,"Declared, not set",ex.ladbrokes.com,
+Strictly Necessary Cookies,banner,OneTrust,PHPSESSID,ladbrokes.com,,,,365 days,,,,,"Declared, not set",ladbrokes.com,PHP session cookie associated with embedded content from this domain
+Strictly Necessary Cookies,banner,OneTrust,gameIndexCount,ladbrokes.com,,,,365 days,,,,,"Declared, not set",ladbrokes.com,
+Strictly Necessary Cookies,banner,OneTrust,pLang,ladbrokes.com,,,,30 days,,,,,"Declared, not set",ladbrokes.com,
+Strictly Necessary Cookies,banner,OneTrust,aboutads_sessNNN,ladbrokes.com,,,,365 days,,,,,"Declared, not set",ladbrokes.com,
+Strictly Necessary Cookies,banner,OneTrust,terminal_id,ladbrokes.com,,,,365 days,,,,,"Declared, not set",ladbrokes.com,Terminal Id
+Strictly Necessary Cookies,banner,OneTrust,dd_cookie_test_,ladbrokes.com,,,,365 days,,,,,"Declared, not set",ladbrokes.com,
+Strictly Necessary Cookies,banner,OneTrust,fromLobby,ladbrokes.com,,,,365 days,,,,,"Declared, not set",ladbrokes.com,
+Strictly Necessary Cookies,banner,OneTrust,lastCoolOffProduct,ladbrokes.com,,,,365 days,,,,,"Declared, not set",ladbrokes.com,
+Strictly Necessary Cookies,banner,OneTrust,hidepaypaldialog,ladbrokes.com,,,,30 days,,,,,"Declared, not set",ladbrokes.com,
+Strictly Necessary Cookies,banner,OneTrust,trackerId,ladbrokes.com,,,,6 days,,,,,"Declared, not set",ladbrokes.com,
+Strictly Necessary Cookies,banner,OneTrust,entain_blogs_session,ladbrokes.com,,,,6 days,,,,,"Declared, not set",ladbrokes.com,
+Strictly Necessary Cookies,banner,OneTrust,isLoginSessionEnable,ladbrokes.com,,,,30 days,,,,,"Declared, not set",ladbrokes.com,
+Strictly Necessary Cookies,banner,OneTrust,lobbyURL,ladbrokes.com,,,,30 days,,,,,"Declared, not set",ladbrokes.com,
+Strictly Necessary Cookies,banner,OneTrust,tdpeh,ladbrokes.com,,,,365 days,,,,,"Declared, not set",ladbrokes.com,
+Strictly Necessary Cookies,banner,OneTrust,VIEW,ladbrokes.com,,,,30 days,,,,,"Declared, not set",ladbrokes.com,
+Strictly Necessary Cookies,banner,OneTrust,netentReintFlow,ladbrokes.com,,,,30 days,,,,,"Declared, not set",ladbrokes.com,
+Strictly Necessary Cookies,banner,OneTrust,lobbyServiceDNS,ladbrokes.com,,,,30 days,,,,,"Declared, not set",ladbrokes.com,
+Strictly Necessary Cookies,banner,OneTrust,vn-otslc,ladbrokes.com,,,,365 days,,,,,"Declared, not set",ladbrokes.com,Account menu onboarding tour started login count
+Strictly Necessary Cookies,banner,OneTrust,firstTimeLogin,ladbrokes.com,,,,365 days,,,,,"Declared, not set",ladbrokes.com,
+Strictly Necessary Cookies,banner,OneTrust,cashierQDOverlay,ladbrokes.com,,,,30 days,,,,,"Declared, not set",ladbrokes.com,
+Strictly Necessary Cookies,banner,OneTrust,BIGipServerpng-wwwimages-lcm-swi.ladbrokes.com_http_pool,ladbrokes.com,,,,Session,,,,,"Declared, not set",ladbrokes.com,"This cookie name is associated with the BIG-IP product suite from company F5. Usually associated with managing sessions on load balanced servers, to ensure user requests are routed consistently to the correct server. The common root is BIGipServer most commonly followed by a domain name, usually the one that it is hosted on, but not always."
+Strictly Necessary Cookies,banner,OneTrust,participantId,ladbrokes.com,,,,30 days,,,,,"Declared, not set",ladbrokes.com,
+Strictly Necessary Cookies,banner,OneTrust,encodedSecureToken,ladbrokes.com,,,,30 days,,,,,"Declared, not set",ladbrokes.com,
+Strictly Necessary Cookies,banner,OneTrust,am-hidden-tasks,ladbrokes.com,,,,365 days,,,,,"Declared, not set",ladbrokes.com,
+Strictly Necessary Cookies,banner,OneTrust,PARTY_CASINO_GC_IT_Shared_SessionID,ladbrokes.com,,,,30 days,,,,,"Declared, not set",ladbrokes.com,
+Strictly Necessary Cookies,banner,OneTrust,wpl3,mhub.ladbrokes.com,,,,365 days,,,,,"Declared, not set",mhub.ladbrokes.com,
+Strictly Necessary Cookies,banner,OneTrust,SBK_ACCESS,ladbrokes.com,,,,730 days,,,,,"Declared, not set",ladbrokes.com,
+Strictly Necessary Cookies,banner,OneTrust,mmcore.bwinvar,ladbrokes.com,,,,365 days,,,,,"Declared, not set",ladbrokes.com,
+Strictly Necessary Cookies,banner,OneTrust,x_qtag_2012566,d3c3cq33003psk.cloudfront.net,,,,30 days,,,,,"Declared, not set",d3c3cq33003psk.cloudfront.net,
+Strictly Necessary Cookies,banner,OneTrust,cp_session,ladbrokes.com,,,,Session,,,,,"Declared, not set",ladbrokes.com,This cookie is used for Help systems found in the website.
+Strictly Necessary Cookies,banner,OneTrust,WMID,ladbrokes.com,,,,30 days,,,,,"Declared, not set",ladbrokes.com,
+Strictly Necessary Cookies,banner,OneTrust,ClearCardShown,ladbrokes.com,,,,365 days,,,,,"Declared, not set",ladbrokes.com,Global Jackpot
+Strictly Necessary Cookies,banner,OneTrust,chatStatus,support-chat.ladbrokes.com,,,,Session,,,,,"Declared, not set",support-chat.ladbrokes.com,
+Strictly Necessary Cookies,banner,OneTrust,onbtt,ladbrokes.com,,,,365 days,,,,,"Declared, not set",ladbrokes.com,
+Strictly Necessary Cookies,banner,OneTrust,vauth,ladbrokes.com,,,,Session,,,,,"Declared, not set",ladbrokes.com,
+Strictly Necessary Cookies,banner,OneTrust,BIGipServerpng-responsiblegambling-lcm-swi.ladbrokes.com_http_pool,ladbrokes.com,,,,Session,,,,,"Declared, not set",ladbrokes.com,"This cookie name is associated with the BIG-IP product suite from company F5. Usually associated with managing sessions on load balanced servers, to ensure user requests are routed consistently to the correct server. The common root is BIGipServer most commonly followed by a domain name, usually the one that it is hosted on, but not always."
+Strictly Necessary Cookies,banner,OneTrust,justGame,ladbrokes.com,,,,30 days,,,,,"Declared, not set",ladbrokes.com,
+Strictly Necessary Cookies,banner,OneTrust,AFFILIATELANGUAGE,ladbrokes.com,,,,365 days,,,,,"Declared, not set",ladbrokes.com,
+Strictly Necessary Cookies,banner,OneTrust,__tld__,ladbrokes.com,,,,Session,,,,,"Declared, not set",ladbrokes.com,__tld__
+Strictly Necessary Cookies,banner,OneTrust,gameRuleURL,ladbrokes.com,,,,30 days,,,,,"Declared, not set",ladbrokes.com,
+Strictly Necessary Cookies,banner,OneTrust,_dd_s,ladbrokes.com,,,,0 days,,,,,"Declared, not set",ladbrokes.com,
+Strictly Necessary Cookies,banner,OneTrust,loginType,ladbrokes.com,,,,365 days,,,,,"Declared, not set",ladbrokes.com,
+Strictly Necessary Cookies,banner,OneTrust,aflangiso,sso.incomeaccess.com,,,,365 days,,,,,"Declared, not set",sso.incomeaccess.com,
+Strictly Necessary Cookies,banner,OneTrust,fbsr_136947618301963,ladbrokes.com,,,,2914080 days,,,,,"Declared, not set",ladbrokes.com,
+Strictly Necessary Cookies,banner,OneTrust,channelId,ladbrokes.com,,,,30 days,,,,,"Declared, not set",ladbrokes.com,
+Strictly Necessary Cookies,banner,OneTrust,changeGameNotification,ladbrokes.com,,,,30 days,,,,,"Declared, not set",ladbrokes.com,
+Strictly Necessary Cookies,banner,OneTrust,redirectMsgShown,ladbrokes.com,,,,365 days,,,,,"Declared, not set",ladbrokes.com,
+Strictly Necessary Cookies,banner,OneTrust,favouriteGame,ladbrokes.com,,,,365 days,,,,,"Declared, not set",ladbrokes.com,Game Favourite
+Strictly Necessary Cookies,banner,OneTrust,unsupportedBrowserLanguage,ladbrokes.com,,,,Session,,,,,"Declared, not set",ladbrokes.com,
+Strictly Necessary Cookies,banner,OneTrust,COIN_SHOWER,ladbrokes.com,,,,30 days,,,,,"Declared, not set",ladbrokes.com,
+Strictly Necessary Cookies,banner,OneTrust,AP_LST,support-chat.ladbrokes.com,,,,90 days,,,,,"Declared, not set",support-chat.ladbrokes.com,
+Strictly Necessary Cookies,banner,OneTrust,LadbrokesSecureForm,ladbrokes.com,,,,365 days,,,,,"Declared, not set",ladbrokes.com,
+Strictly Necessary Cookies,banner,OneTrust,BIGipServerpng-www-lcm-swi.ladbrokes.com_http_pool,ladbrokes.com,,,,Session,,,,,"Declared, not set",ladbrokes.com,"This cookie name is associated with the BIG-IP product suite from company F5. Usually associated with managing sessions on load balanced servers, to ensure user requests are routed consistently to the correct server. The common root is BIGipServer most commonly followed by a domain name, usually the one that it is hosted on, but not always."
+Strictly Necessary Cookies,banner,OneTrust,lobbyText,ladbrokes.com,,,,30 days,,,,,"Declared, not set",ladbrokes.com,
+Strictly Necessary Cookies,banner,OneTrust,T,ladbrokes.com,,,,Session,,,,,"Declared, not set",ladbrokes.com,
+Strictly Necessary Cookies,banner,OneTrust,isBtnClicked,ladbrokes.com,,,,365 days,,,,,"Declared, not set",ladbrokes.com,Document upload - used in jumio and other doc upload use cases
+Strictly Necessary Cookies,banner,OneTrust,ADRUM_BT1,ladbrokes.com,,,,0 days,,,,,"Declared, not set",ladbrokes.com,
+Strictly Necessary Cookies,banner,OneTrust,isBuyInGame,ladbrokes.com,,,,30 days,,,,,"Declared, not set",ladbrokes.com,
+Strictly Necessary Cookies,banner,OneTrust,LobbyType,ladbrokes.com,,,,365 days,,,,,"Declared, not set",ladbrokes.com,
+Strictly Necessary Cookies,banner,OneTrust,_GRECAPTCHA,ladbrokes.com,,,,180 days,,,,,"Declared, not set",ladbrokes.com,
+Strictly Necessary Cookies,banner,OneTrust,pctrk,ladbrokes.com,,,,365 days,,,,,"Declared, not set",ladbrokes.com,count page views by unauthenticated users against license usage
+Strictly Necessary Cookies,banner,OneTrust,bpToken,ladbrokes.com,,,,30 days,,,,,"Declared, not set",ladbrokes.com,
+Strictly Necessary Cookies,banner,OneTrust,accountName,ladbrokes.com,,,,365 days,,,,,"Declared, not set",ladbrokes.com,
+Strictly Necessary Cookies,banner,OneTrust,ajs%3Acookies,ladbrokes.com,,,,349 days,,,,,"Declared, not set",ladbrokes.com,"This cookie supports use, service performance, and functionality of websites. Cookies in this domain have lifespan of 1 year."
+Strictly Necessary Cookies,banner,OneTrust,responsibleGamingURL,ladbrokes.com,,,,30 days,,,,,"Declared, not set",ladbrokes.com,
+Strictly Necessary Cookies,banner,OneTrust,liveagent_vc,ladbrokes.com,,,,3652 days,,,,,"Declared, not set",ladbrokes.com,"This cookie name is associated with technology from LiveAgent, which provides online chat and customer support functionality."
+Strictly Necessary Cookies,banner,OneTrust,lbrims,ladbrokes.com,,,,365 days,,,,,"Declared, not set",ladbrokes.com,
+Strictly Necessary Cookies,banner,OneTrust,ak_bmsc,ladbrokes.com,,,,0 days,,,,,"Declared, not set",ladbrokes.com,
+Strictly Necessary Cookies,banner,OneTrust,gameLaunchedCount,ladbrokes.com,,,,365 days,,,,,"Declared, not set",ladbrokes.com,useSingleCookieForGameIndexCountInEGV config
+Strictly Necessary Cookies,banner,OneTrust,__Host-ss,www.dropbox.com,,,,1095 days,,,,,"Declared, not set",www.dropbox.com,
+Strictly Necessary Cookies,banner,OneTrust,__Host-js_csrf,www.dropbox.com,,,,1095 days,,,,,"Declared, not set",www.dropbox.com,
+Strictly Necessary Cookies,banner,OneTrust,aflang,www.entainpartners.com,,,,29 days,,,,,"Declared, not set",www.entainpartners.com,
+Strictly Necessary Cookies,banner,OneTrust,aflang,sso.incomeaccess.com,,,,365 days,,,,,"Declared, not set",sso.incomeaccess.com,
+Strictly Necessary Cookies,banner,OneTrust,PHPSESSID,viewer.blipstar.com,,,,Session,,,,,"Declared, not set",viewer.blipstar.com,This domain is owned by Blipstar which provides a store locator service designed to simplify the process of setting up a store locator on websites. It also offers an analytics module for geospatial insight into customer search locations.
+Strictly Necessary Cookies,banner,OneTrust,__cf_bm,coral.co.uk,,,,0 days,,,,,"Declared, not set",coral.co.uk,This is a CloudFoundry cookie
+Strictly Necessary Cookies,banner,OneTrust,AWSALBCORS,www.sporcle.com,,,,6 days,,,,,"Declared, not set",www.sporcle.com,This cookie is managed by AWS and is used for load balancing.
+Strictly Necessary Cookies,banner,OneTrust,AWSALB,www.sporcle.com,,,,6 days,,,,,"Declared, not set",www.sporcle.com,AWS ELB application load balancer
+Strictly Necessary Cookies,banner,OneTrust,XSRF-TOKEN,entainblogs.net,,,,6 days,,,,,"Declared, not set",entainblogs.net,This cookie helps with site security in preventing Cross-Site Request Forgery attacks.
+Strictly Necessary Cookies,banner,OneTrust,entain_blogs_session,entainblogs.net,,,,6 days,,,,,"Declared, not set",entainblogs.net,
+Strictly Necessary Cookies,banner,OneTrust,locale,dropbox.com,,,,1825 days,,,,,"Declared, not set",dropbox.com,
+Strictly Necessary Cookies,banner,OneTrust,__cf_bm,iivt.com,,,,0 days,,,,,"Declared, not set",iivt.com,This is a CloudFoundry cookie
+Strictly Necessary Cookies,banner,OneTrust,cf,id5-sync.com,,,,365 days,,,,,"Declared, not set",id5-sync.com,id5-sync.com  Used to present the visitor with relevant content advertisement.
+Strictly Necessary Cookies,banner,OneTrust,_GRECAPTCHA,www.google.com,,,,179 days,,,,,"Declared, not set",www.google.com,"This domain is owned by Google Inc. Although Google is primarily known as a search engine, the company provides a diverse range of products and services. Its main source of revenue however is advertising. Google tracks users extensively both through its own products and sites, and the numerous technologies embedded into many millions of websites around the world. It uses the data gathered from most of these services to profile the interests of web users and sell advertising space to organisations based on such interest profiles as well as aligning adverts to the content on the pages where its "
+Strictly Necessary Cookies,banner,OneTrust,__cf_bm,coralbettracker.co.uk,,,,0 days,,,,,"Declared, not set",coralbettracker.co.uk,This is a CloudFoundry cookie
+Strictly Necessary Cookies,banner,OneTrust,__cf_bm,t.co,,,,0 days,,,,,"Declared, not set",t.co,This is a CloudFoundry cookie
+Strictly Necessary Cookies,banner,OneTrust,at_check,content.iivt.com,,,,0 days,,,,,"Declared, not set",content.iivt.com,Used by Adobe Target to check if cookies are enabled/supported on the browser
+Strictly Necessary Cookies,banner,OneTrust,userSession,apester.com,,,,365 days,,,,,"Declared, not set",apester.com,
+Strictly Necessary Cookies,banner,OneTrust,PPWMID,partypoker.com,,,,29 days,,,,,"Declared, not set",partypoker.com,"This domain is associated with PartyPoker, an online gambling platform that offers poker games and tournaments, as well as casino games and betting services."
+Strictly Necessary Cookies,banner,OneTrust,SITE_PARAMS,partypoker.com,,,,29 days,,,,,"Declared, not set",partypoker.com,"This domain is associated with PartyPoker, an online gambling platform that offers poker games and tournaments, as well as casino games and betting services."
+Strictly Necessary Cookies,banner,OneTrust,WMID,partypoker.com,,,,29 days,,,,,"Declared, not set",partypoker.com,"This domain is associated with PartyPoker, an online gambling platform that offers poker games and tournaments, as well as casino games and betting services."
+Strictly Necessary Cookies,banner,OneTrust,at_check,scmedia.itsfogo.com,,,,0 days,,,,,"Declared, not set",scmedia.itsfogo.com,
+Strictly Necessary Cookies,banner,OneTrust,mdLogger,p.iivt.com,,,,365 days,,,,,"Declared, not set",p.iivt.com,"This cookie name is used for internal analysis and website optimization, in context with the website’s pop-up questionnaires and messengering for statistical or marketing purposes, and to add debug logs to the browser’s console."
+Strictly Necessary Cookies,banner,OneTrust,ai_user,az416426.vo.msecnd.net,,,,365 days,,,,,"Declared, not set",az416426.vo.msecnd.net,"This cookie name is associated with the Microsoft Application Insights software, which collects statictical usage and telemetry information for apps built on the Azure cloud platform. This is a unique user identifier cookie enabling counting of the number of users accessing the application over time."
+Targeting Cookies,banner,OneTrust,_gcl_au,www.ladbrokes.com,,,,Session,,,,,"Declared, not set",www.ladbrokes.com,"Used by Google AdSense for experimenting with advertisement efficiency across websites using their services For more information about Google&#39;s processing of your personal data, please consult Google&#39;s <a href=""https://business.safety.google/privacy/"" rel=""nofollow"">Privacy &amp; Terms</a> site."
+Targeting Cookies,banner,OneTrust,_fbp,ladbrokes.com,,,,89 days,,,,,"Declared, not set",ladbrokes.com,Used by Facebook to deliver a series of advertisement products such as real time bidding from third party advertisers
+Targeting Cookies,banner,OneTrust,_scid_r,ladbrokes.com,,,,395 days,,,,,"Declared, not set",ladbrokes.com,
+Targeting Cookies,banner,OneTrust,_schn1,ladbrokes.com,,,,0 days,,,,,"Declared, not set",ladbrokes.com,
+Targeting Cookies,banner,OneTrust,_screload,ladbrokes.com,,,,0 days,,,,,"Declared, not set",ladbrokes.com,
+Targeting Cookies,banner,OneTrust,MR,c.clarity.ms,,,,6 days,,,,,"Declared, not set",c.clarity.ms,This is a Microsoft MSN 1st party cookie which we use to measure the use of the website for internal analytics.
+Targeting Cookies,banner,OneTrust,entryUrlReferrer,ladbrokes.com,,,,399 days,,,,,"Declared, not set",ladbrokes.com,
+Targeting Cookies,banner,OneTrust,entryUrl,ladbrokes.com,,,,399 days,,,,,"Declared, not set",ladbrokes.com,
+Targeting Cookies,banner,OneTrust,__adal,ladbrokes.com,,,,Session,,,,,"Declared, not set",ladbrokes.com,This cookie name is associated with __adal which is used to collect data on the user across websites to make advertisement more relevant.
+Targeting Cookies,banner,OneTrust,AMCV_,ladbrokes.com,,,,389 days,,,,,"Declared, not set",ladbrokes.com,"This is a pattern type cookie name associated with Adobe Marketing Cloud. It stores a unique visitor identifier, and uses an organisation identifier to allow a company to track users across their domains and services."
+Targeting Cookies,banner,OneTrust,_gat_UA-XXXXXX-X,sports.ladbrokes.com,,,,0 days,,,,,"Declared, not set",sports.ladbrokes.com,Google Analytics Cookies
+Targeting Cookies,banner,OneTrust,e_Nxxxxxxxxxxxxxxxxxxxxx,ladbrokes.com,,,,89 days,,,,,"Declared, not set",ladbrokes.com,"This domain is owned by Krux Digital, a US company providing a data management platform which enables real time profiling of visitor interests."
+Targeting Cookies,banner,OneTrust,_uetsid,ladbrokes.com,,,,0 days,,,,,"Declared, not set",ladbrokes.com,This cookie is used by Bing to determine what ads should be shown that may be relevant to the end user perusing the site. 
+Targeting Cookies,banner,OneTrust,_scid,ladbrokes.com,,,,395 days,,,,,"Declared, not set",ladbrokes.com,"Cookie associated with Snapchat. Sets a unique ID for the visitor, that allows third party advertisers to target the visitor with relevant advertisement. This pairing service is provided by third party advertisement hubs, which facilitates realtime bidding for advertisers."
+Targeting Cookies,banner,OneTrust,tt_viewer,teads.tv,,,,364 days,,,,,"Declared, not set",teads.tv,rXXXXXXXXXX
+Targeting Cookies,banner,OneTrust,twll,.twitter.com,,,,1301 days,,,,,"Declared, not set",.twitter.com,Twitter does not currently provide information on the use of specific cookies.
+Targeting Cookies,banner,OneTrust,__qca,ladbrokes.com,,,,391 days,,,,,"Declared, not set",ladbrokes.com,
+Targeting Cookies,banner,OneTrust,wp-settings-time-0,client.yggdrasilgaming.com,,,,0 days,,,,,"Declared, not set",client.yggdrasilgaming.com,
+Targeting Cookies,banner,OneTrust,sid,virtuefusion.ladbrokes.com,,,,Session,,,,,"Declared, not set",virtuefusion.ladbrokes.com,
+Targeting Cookies,banner,OneTrust,_sc_cspv,ladbrokes.com,,,,395 days,,,,,"Declared, not set",ladbrokes.com,
+Targeting Cookies,banner,OneTrust,dicbo_id,help.ladbrokes.com,,,,0 days,,,,,"Declared, not set",help.ladbrokes.com,
+Targeting Cookies,banner,OneTrust,uuidc,mathtag.com,,,,393 days,,,,,"Declared, not set",mathtag.com,This domain is owned by MediaMath Inc. a US based digital advertising business.
+Targeting Cookies,banner,OneTrust,_dyid,ladbrokes.com,,,,30 days,,,,,"Declared, not set",ladbrokes.com,
+Targeting Cookies,banner,OneTrust,smxrbc,smadex.com,,,,30 days,,,,,"Declared, not set",smadex.com,
+Targeting Cookies,banner,OneTrust,zpstorage_ODg2MWFkNmQtMmNjZi00ZTFhLTkzMjEtY2MyZTM1OTI2YjVlziladbrokes.com,ladbrokes.com,,,,365 days,,,,,"Declared, not set",ladbrokes.com,
+Targeting Cookies,banner,OneTrust,pbw,ladbrokes.com,,,,1 days,,,,,"Declared, not set",ladbrokes.com,This cookie is used to make advertising messages more relevant to website visitor.
+Targeting Cookies,banner,OneTrust,mbox,ladbrokes.com,,,,732 days,,,,,"Declared, not set",ladbrokes.com,
+Targeting Cookies,banner,OneTrust,wordpress_dfc76980ae2b603e8325eb715977ad26,client.yggdrasilgaming.com,,,,0 days,,,,,"Declared, not set",client.yggdrasilgaming.com,
+Targeting Cookies,banner,OneTrust,kwai_uuid,ladbrokes.com,,,,1 days,,,,,"Declared, not set",ladbrokes.com,
+Targeting Cookies,banner,OneTrust,visid_incap_885708,activetrail.com,,,,364 days,,,,,"Declared, not set",activetrail.com,"Incapsula DDoS Protectiona and Web Application Firewall:
+cookie for linking certain sessions to a specific visitor (visitor representing a specific computer). In order to identify clients that have already visited Incapsula. The only cookie that is persistent for the duration of 12 months."
+Targeting Cookies,banner,OneTrust,uuid2,adnxs.com,,,,89 days,,,,,"Declared, not set",adnxs.com,This domain is owned by AppNexus Inc. The company provides a range of online advertising technology and services.
+Targeting Cookies,banner,OneTrust,tu,ih.adscale.de,,,,30 days,,,,,"Declared, not set",ih.adscale.de,"This domain is owned by Adscale, a German online advertising business."
+Targeting Cookies,banner,OneTrust,um,ads.converge-digital.com,,,,730 days,,,,,"Declared, not set",ads.converge-digital.com,
+Targeting Cookies,banner,OneTrust,_dycnst,ladbrokes.com,,,,30 days,,,,,"Declared, not set",ladbrokes.com,
+Targeting Cookies,banner,OneTrust,lcinternational!mboxSession,tt.omtrdc.net,,,,0 days,,,,,"Declared, not set",tt.omtrdc.net,
+Targeting Cookies,banner,OneTrust,_dy_c_exps,ladbrokes.com,,,,30 days,,,,,"Declared, not set",ladbrokes.com,
+Targeting Cookies,banner,OneTrust,wp_access_token,spotify.com,,,,0 days,,,,,"Declared, not set",spotify.com,"This domain is owned by Spotify, a USA based music streaming service.  Spotify provides a number of tools to embed into websites, which enable the tracking of users and non-users across domains."
+Targeting Cookies,banner,OneTrust,uid-bp-26913,ads.stickyadstv.com,,,,30 days,,,,,"Declared, not set",ads.stickyadstv.com,"This domain is owned by StickyAdsTV, a French company providing online video advertising services."
+Targeting Cookies,banner,OneTrust,uuid,adotmob.com,,,,179 days,,,,,"Declared, not set",adotmob.com,"This cookie is used to optimize ad relevance by collecting visitor data from multiple websites – this exchange of visitor data is normally provided by a third-party data-center or ad-exchange.
+"
+Targeting Cookies,banner,OneTrust,ud,exelator.com,,,,120 days,,,,,"Declared, not set",exelator.com,This domain is owned by Exelate. The main business activity is: Advertising Data Aggregation
+Targeting Cookies,banner,OneTrust,sc_anonymous_id,soundcloud.com,,,,3650 days,,,,,"Declared, not set",soundcloud.com,"This domain is owned by Soundcloud, a German company providing social sharing services centred around soundclips. The data that is collected through its services can be used for profiling and targeted advertising."
+Targeting Cookies,banner,OneTrust,AMCV_6B47D0245A26653C0A495CDC%40AdobeOrg,ladbrokes.com,,,,731 days,,,,,"Declared, not set",ladbrokes.com,"This is a pattern type cookie name associated with Adobe Marketing Cloud. It stores a unique visitor identifier, and uses an organisation identifier to allow a company to track users across their domains and services."
+Targeting Cookies,banner,OneTrust,lcinternational!mboxPC,tt.omtrdc.net,,,,732 days,,,,,"Declared, not set",tt.omtrdc.net,
+Targeting Cookies,banner,OneTrust,_schn,ladbrokes.com,,,,Session,,,,,"Declared, not set",ladbrokes.com,
+Targeting Cookies,banner,OneTrust,_tq_id.TV,poker.ladbrokes.com,,,,730 days,,,,,"Declared, not set",poker.ladbrokes.com,_tq_id.TV
+Targeting Cookies,banner,OneTrust,wp_sso_token,spotify.com,,,,0 days,,,,,"Declared, not set",spotify.com,"This domain is owned by Spotify, a USA based music streaming service.  Spotify provides a number of tools to embed into websites, which enable the tracking of users and non-users across domains."
+Targeting Cookies,banner,OneTrust,umeh,360yield.com,,,,90 days,,,,,"Declared, not set",360yield.com,"This domain is owned by Improve Digital, a company based in the Netherlands with offices in various EU locations. Improve Digital is itself majority owned by Swiss-based PubliGroupe. The company provides a technology platform to enable website owners to manage online third party advertising through their websites."
+Targeting Cookies,banner,OneTrust,kwai_ckid,ladbrokes.com,,,,1 days,,,,,"Declared, not set",ladbrokes.com,
+Targeting Cookies,banner,OneTrust,testEnabled,support-chat.ladbrokes.com,,,,Session,,,,,"Declared, not set",support-chat.ladbrokes.com,
+Targeting Cookies,banner,OneTrust,wordpress_logged_in_dfc76980ae2b603e8325eb715977ad26,client.yggdrasilgaming.com,,,,0 days,,,,,"Declared, not set",client.yggdrasilgaming.com,
+Targeting Cookies,banner,OneTrust,wp_expiration,spotify.com,,,,0 days,,,,,"Declared, not set",spotify.com,"This domain is owned by Spotify, a USA based music streaming service.  Spotify provides a number of tools to embed into websites, which enable the tracking of users and non-users across domains."
+Targeting Cookies,banner,OneTrust,KRTBCOOKIE_xxxx,pubmatic.com,,,,90 days,,,,,"Declared, not set",pubmatic.com,This cookie is used to correlate IDs with those of Pubmatic partners (such as demand side platform clients or other advertising technology companies). Pubmatic passes information stored by the partner in this cookie to the partner when it is considering whether to purchase advertisements. This enables the partner to make better decisions about whether to display an advertisement to you.
+Targeting Cookies,banner,OneTrust,com.adobe.alloy.getTld,ladbrokes.com,,,,Session,,,,,"Declared, not set",ladbrokes.com,
+Targeting Cookies,banner,OneTrust,GED_PLAYLIST_ACTIVITY,ladbrokes.com,,,,Session,,,,,"Declared, not set",ladbrokes.com,This cookie is set by Doubleclick to improve advertising within the website.
+Targeting Cookies,banner,OneTrust,_dy_ses_load_seq,ladbrokes.com,,,,30 days,,,,,"Declared, not set",ladbrokes.com,
+Targeting Cookies,banner,OneTrust,_did,ladbrokes.com,,,,1 days,,,,,"Declared, not set",ladbrokes.com,
+Targeting Cookies,banner,OneTrust,tlcookieable,3lift.com,,,,0 days,,,,,"Declared, not set",3lift.com,"This domain is owned by TripleLift, a USA based business providing programmatic native advertising services."
+Targeting Cookies,banner,OneTrust,receive-cookie-deprecation,ladbrokes.com,,,,30 days,,,,,"Declared, not set",ladbrokes.com,
+Targeting Cookies,banner,OneTrust,wordpresspass_dfc76980ae2b603e8325eb715977ad26,client.yggdrasilgaming.com,,,,0 days,,,,,"Declared, not set",client.yggdrasilgaming.com,
+Targeting Cookies,banner,OneTrust,KRTBCOOKIE_218,.pubmatic.com,,,,90 days,,,,,"Declared, not set",.pubmatic.com,This domain is owned by Pubmatic. It operates an advertising exchange platform where online publishers can sell targeted advertising space to media buyers using real time bidding.
+Targeting Cookies,banner,OneTrust,_tt_enable_cookie,ladbrokes.com,,,,89 days,,,,,"Declared, not set",ladbrokes.com,
+Targeting Cookies,banner,OneTrust,_ttp,ladbrokes.com,,,,89 days,,,,,"Declared, not set",ladbrokes.com,
+Targeting Cookies,banner,OneTrust,_dy_toffset,ladbrokes.com,,,,30 days,,,,,"Declared, not set",ladbrokes.com,
+Targeting Cookies,banner,OneTrust,SIDCC,ladbrokes.com,,,,30 days,,,,,"Declared, not set",ladbrokes.com,This cookie carries out information about how the end user uses the website and any advertising that the end user may have seen before visiting the said website.
+Targeting Cookies,banner,OneTrust,wp-settings-0,client.yggdrasilgaming.com,,,,0 days,,,,,"Declared, not set",client.yggdrasilgaming.com,
+Targeting Cookies,banner,OneTrust,TestIfCookieP,smartadserver.com,,,,397 days,,,,,"Declared, not set",smartadserver.com,This domain is owned by Smart Ad Server. The main business activity is: Advertising
+Targeting Cookies,banner,OneTrust,aam_uuid,.ladbrokes.com,,,,30 days,,,,,"Declared, not set",.ladbrokes.com,Adobe Audience Manager -  data management platform uses these cookies to assign a unique ID when users visits a website. 
+Targeting Cookies,banner,OneTrust,wordpressuser_dfc76980ae2b603e8325eb715977ad26,client.yggdrasilgaming.com,,,,0 days,,,,,"Declared, not set",client.yggdrasilgaming.com,
+Targeting Cookies,banner,OneTrust,_dyjsession,ladbrokes.com,,,,Session,,,,,"Declared, not set",ladbrokes.com,
+Targeting Cookies,banner,OneTrust,tluid,3lift.com,,,,90 days,,,,,"Declared, not set",3lift.com,"This domain is owned by TripleLift, a USA based business providing programmatic native advertising services."
+Targeting Cookies,banner,OneTrust,_dy_csc_ses,ladbrokes.com,,,,Session,,,,,"Declared, not set",ladbrokes.com,
+Targeting Cookies,banner,OneTrust,_k_cp,ladbrokes.com,,,,1 days,,,,,"Declared, not set",ladbrokes.com,
+Targeting Cookies,banner,OneTrust,UIDR,scorecardresearch.com,,,,720 days,,,,,"Declared, not set",scorecardresearch.com,This domain is owned by ScorecardResearch (comScore). The main business activity is: Advertising. The cookies in this domain have lifespans of 2 years.
+Targeting Cookies,banner,OneTrust,kndctr_6B47D0245A26653C0A495CDC_AdobeOrg_identity,ladbrokes.com,,,,394 days,,,,,"Declared, not set",ladbrokes.com,
+Targeting Cookies,banner,OneTrust,AMCVS_,ladbrokes.com,,,,Session,,,,,"Declared, not set",ladbrokes.com,
+Targeting Cookies,banner,OneTrust,psm,ladbrokes.com,,,,30 days,,,,,"Declared, not set",ladbrokes.com,
+Targeting Cookies,banner,OneTrust,nitpvid,ladbrokes.com,,,,360 days,,,,,"Declared, not set",ladbrokes.com,
+Targeting Cookies,banner,OneTrust,wordpress_test_cookie,client.yggdrasilgaming.com,,,,Session,,,,,"Declared, not set",client.yggdrasilgaming.com,test_cookie
+Targeting Cookies,banner,OneTrust,u2,.serving-sys.com,,,,84 days,,,,,"Declared, not set",.serving-sys.com,This domain is owned by Sizmek (formerly DG MediaMind). They provide multi-platform targeted advertising services.
+Targeting Cookies,banner,OneTrust,_dy_geo,ladbrokes.com,,,,30 days,,,,,"Declared, not set",ladbrokes.com,
+Targeting Cookies,banner,OneTrust,uid-bp-159,ads.stickyadstv.com,,,,60 days,,,,,"Declared, not set",ads.stickyadstv.com,"This domain is owned by StickyAdsTV, a French company providing online video advertising services."
+Targeting Cookies,banner,OneTrust,value2470030,viewer.blipstar.com,,,,Session,,,,,"Declared, not set",viewer.blipstar.com,
+Targeting Cookies,banner,OneTrust,_dyus_8765659,ladbrokes.com,,,,30 days,,,,,"Declared, not set",ladbrokes.com,
+Targeting Cookies,banner,OneTrust,value4566046,viewer.blipstar.com,,,,Session,,,,,"Declared, not set",viewer.blipstar.com,
+Targeting Cookies,banner,OneTrust,_schn2,ladbrokes.com,,,,0 days,,,,,"Declared, not set",ladbrokes.com,
+Targeting Cookies,banner,OneTrust,_dy_soct,ladbrokes.com,,,,365 days,,,,,"Declared, not set",ladbrokes.com,
+Targeting Cookies,banner,OneTrust,ctype,accountone.ladbrokes.com,,,,1 days,,,,,"Declared, not set",accountone.ladbrokes.com,
+Targeting Cookies,banner,OneTrust,wordpress_sec_dfc76980ae2b603e8325eb715977ad26,client.yggdrasilgaming.com,,,,0 days,,,,,"Declared, not set",client.yggdrasilgaming.com,"WP Admin logged in cookie which is created dynamically.
+"
+Targeting Cookies,banner,OneTrust,_rdt_uuid,ladbrokes.com,,,,89 days,,,,,"Declared, not set",ladbrokes.com,
+Targeting Cookies,banner,OneTrust,_clck,ladbrokes.com,,,,364 days,,,,,"Declared, not set",ladbrokes.com,
+Targeting Cookies,banner,OneTrust,clsd-p,ladbrokes.com,,,,365 days,,,,,"Declared, not set",ladbrokes.com,
+Targeting Cookies,banner,OneTrust,_gldnthrd,content.iivt.com,,,,30 days,,,,,"Declared, not set",content.iivt.com,"Used to distinguish users by Google Analytics – third-party analytics cookies: google analytics for statistical purposes. Type of data processed: IP addresses. To maximize the privacy of users / visitors, we use the “masking IP” feature, which imposes on the system the darkening of the last 8 digits of the IP address of the user / visitor before any type of processing is performed, making in fact the analyzed Purpose: to collect information, in aggregate form, on the number of users and on how they visit our site, to process statistics."
+Targeting Cookies,banner,OneTrust,_dy_df_geo,ladbrokes.com,,,,30 days,,,,,"Declared, not set",ladbrokes.com,
+Targeting Cookies,banner,OneTrust,mboxEdgeCluster,ladbrokes.com,,,,0 days,,,,,"Declared, not set",ladbrokes.com,
+Targeting Cookies,banner,OneTrust,uid-bp-45,ads.stickyadstv.com,,,,60 days,,,,,"Declared, not set",ads.stickyadstv.com,"This domain is owned by StickyAdsTV, a French company providing online video advertising services."
+Targeting Cookies,banner,OneTrust,wordpress_sec_,client.yggdrasilgaming.com,,,,0 days,,,,,"Declared, not set",client.yggdrasilgaming.com,"WP Admin logged in cookie which is created dynamically.
+"
+Targeting Cookies,banner,OneTrust,ADRUM_xxxx,bpp.ladbrokes.com,,,,0 days,,,,,"Declared, not set",bpp.ladbrokes.com,
+Targeting Cookies,banner,OneTrust,__adal_cw,ladbrokes.com,,,,28 days,,,,,"Declared, not set",ladbrokes.com,
+Targeting Cookies,banner,OneTrust,UserID1,ladbrokes.com,,,,1 days,,,,,"Declared, not set",ladbrokes.com,This cookie is used to collect information on a visitor.
+Targeting Cookies,banner,OneTrust,cplat,accountone.ladbrokes.com,,,,1 days,,,,,"Declared, not set",accountone.ladbrokes.com,
+Targeting Cookies,banner,OneTrust,um2,serving-sys.com,,,,90 days,,,,,"Declared, not set",serving-sys.com,This domain is owned by Sizmek (formerly DG MediaMind). They provide multi-platform targeted advertising services.
+Targeting Cookies,banner,OneTrust,lcinternational!mboxTrace,tt.omtrdc.net,,,,0 days,,,,,"Declared, not set",tt.omtrdc.net,
+Targeting Cookies,banner,OneTrust,matchid5,w55c.net,,,,30 days,,,,,"Declared, not set",w55c.net,This domain is owned by Dataxu. The main business activity is: Advertising
+Targeting Cookies,banner,OneTrust,uid-bp-529,ads.stickyadstv.com,,,,60 days,,,,,"Declared, not set",ads.stickyadstv.com,"This domain is owned by StickyAdsTV, a French company providing online video advertising services."
+Targeting Cookies,banner,OneTrust,cd_user_id,ladbrokes.com,,,,365 days,,,,,"Declared, not set",ladbrokes.com,
+Targeting Cookies,banner,OneTrust,AFFICHE_W,weborama.fr,,,,392 days,,,,,"Declared, not set",weborama.fr,"This domain is owned be Weborama, a France based online advertising business."
+Targeting Cookies,banner,OneTrust,zuc,ladbrokes.com,,,,1 days,,,,,"Declared, not set",ladbrokes.com,
+Targeting Cookies,banner,OneTrust,__adal_ca,ladbrokes.com,,,,180 days,,,,,"Declared, not set",ladbrokes.com,
+Targeting Cookies,banner,OneTrust,uid-bp-717,ads.stickyadstv.com,,,,30 days,,,,,"Declared, not set",ads.stickyadstv.com,"This domain is owned by StickyAdsTV, a French company providing online video advertising services."
+Targeting Cookies,banner,OneTrust,__adal_id,ladbrokes.com,,,,730 days,,,,,"Declared, not set",ladbrokes.com,
+Targeting Cookies,banner,OneTrust,u,.agkn.com,,,,365 days,,,,,"Declared, not set",.agkn.com,"This domain is owned by Aggregate Knowledge, which has been acquired by Neustar Inc. Aggregate Knowledge provides a data management platform which enables real time targeting and consumer profiling functionality. "
+Targeting Cookies,banner,OneTrust,uid-bp-951,ads.stickyadstv.com,,,,60 days,,,,,"Declared, not set",ads.stickyadstv.com,"This domain is owned by StickyAdsTV, a French company providing online video advertising services."
+Targeting Cookies,banner,OneTrust,kndctr_6B47D0245A26653C0A495CDC_AdobeOrg_cluster,ladbrokes.com,,,,0 days,,,,,"Declared, not set",ladbrokes.com,
+Targeting Cookies,banner,OneTrust,uid-bp-171,ads.stickyadstv.com,,,,30 days,,,,,"Declared, not set",ads.stickyadstv.com,"This domain is owned by StickyAdsTV, a French company providing online video advertising services."
+Targeting Cookies,banner,OneTrust,ajs_group_id,coral.co.uk,,,,349 days,,,,,"Declared, not set",coral.co.uk,These cookies track visitor usage and events within the website. Cookies in this domain have lifespan of 1 year.
+Targeting Cookies,banner,OneTrust,NID,ladbrokes.com,,,,183 days,,,,,"Declared, not set",ladbrokes.com,"This domain is owned by Google Inc. Although Google is primarily known as a search engine, the company provides a diverse range of products and services. Its main source of revenue however is advertising. Google tracks users extensively both through its own products and sites, and the numerous technologies embedded into many millions of websites around the world. It uses the data gathered from most of these services to profile the interests of web users and sell advertising space to organisations based on such interest profiles as well as aligning adverts to the content on the pages where its "
+Targeting Cookies,banner,OneTrust,pt_,ladbrokes.com,,,,0 days,,,,,"Declared, not set",ladbrokes.com,
+Targeting Cookies,banner,OneTrust,uid-bp-892,ads.stickyadstv.com,,,,60 days,,,,,"Declared, not set",ads.stickyadstv.com,"This domain is owned by StickyAdsTV, a French company providing online video advertising services."
+Targeting Cookies,banner,OneTrust,uu,adscale.de,,,,363 days,,,,,"Declared, not set",adscale.de,"This domain is owned by Adscale, a German online advertising business."
+Targeting Cookies,banner,OneTrust,kndctr_6B47D0245A26653C0A495CDC_AdobeOrg_consent_check,ladbrokes.com,,,,0 days,,,,,"Declared, not set",ladbrokes.com,
+Targeting Cookies,banner,OneTrust,zpstorage_*,ladbrokes.com,,,,1 days,,,,,"Declared, not set",ladbrokes.com,
+Targeting Cookies,banner,OneTrust,zsc,ladbrokes.com,,,,1 days,,,,,"Declared, not set",ladbrokes.com,
+Targeting Cookies,banner,OneTrust,WelcomeOverlayShownTest,partycasino.com,,,,9280 days,,,,,"Declared, not set",partycasino.com,"This domain is owned by the Complainant's Group which provides online gaming services including a substantial online casino, and online bingo games."
+Targeting Cookies,banner,OneTrust,_uetvid,ladbrokes.com,,,,389 days,,,,,"Declared, not set",ladbrokes.com,This is a cookie utilised by Microsoft Bing Ads and is a tracking cookie. It allows us to engage with a user that has previously visited our website.
+Targeting Cookies,banner,OneTrust,_dlt,ladbrokes.com,,,,0 days,,,,,"Declared, not set",ladbrokes.com,
+Targeting Cookies,banner,OneTrust,PugT,.pubmatic.com,,,,30 days,,,,,"Declared, not set",.pubmatic.com,This domain is owned by Pubmatic. It operates an advertising exchange platform where online publishers can sell targeted advertising space to media buyers using real time bidding.
+Targeting Cookies,banner,OneTrust,PUBMDCID,.pubmatic.com,,,,90 days,,,,,"Declared, not set",.pubmatic.com,This domain is owned by Pubmatic. It operates an advertising exchange platform where online publishers can sell targeted advertising space to media buyers using real time bidding.
+Targeting Cookies,banner,OneTrust,digitalAudience,target.digitalaudience.io,,,,3653 days,,,,,"Declared, not set",target.digitalaudience.io,"This cookie is set by Digital Audience, and is used for 1) Information storage and access, 2) Ad selection, delivery and reporting, 3) Measurement
+"
+Targeting Cookies,banner,OneTrust,everest_g_v2,everesttech.net,,,,364 days,,,,,"Declared, not set",everesttech.net,This domain is owned by Adobe. The main business activity is: Advertising
+Targeting Cookies,banner,OneTrust,ev_sync_ix,everesttech.net,,,,31 days,,,,,"Declared, not set",everesttech.net,This domain is owned by Adobe. The main business activity is: Advertising
+Targeting Cookies,banner,OneTrust,everest_session_v2,everesttech.net,,,,Session,,,,,"Declared, not set",everesttech.net,This domain is owned by Adobe. The main business activity is: Advertising
+Targeting Cookies,banner,OneTrust,ev_sync_fs,everesttech.net,,,,31 days,,,,,"Declared, not set",everesttech.net,This domain is owned by Adobe. The main business activity is: Advertising
+Targeting Cookies,banner,OneTrust,ev_sync_pm,everesttech.net,,,,31 days,,,,,"Declared, not set",everesttech.net,This domain is owned by Adobe. The main business activity is: Advertising
+Targeting Cookies,banner,OneTrust,ev_sync_bk,everesttech.net,,,,31 days,,,,,"Declared, not set",everesttech.net,This domain is owned by Adobe. The main business activity is: Advertising
+Targeting Cookies,banner,OneTrust,ev_sync_yh,everesttech.net,,,,31 days,,,,,"Declared, not set",everesttech.net,This domain is owned by Adobe. The main business activity is: Advertising
+Targeting Cookies,banner,OneTrust,ev_sync_rc,everesttech.net,,,,31 days,,,,,"Declared, not set",everesttech.net,This domain is owned by Adobe. The main business activity is: Advertising
+Targeting Cookies,banner,OneTrust,ev_sync_ax,everesttech.net,,,,31 days,,,,,"Declared, not set",everesttech.net,This domain is owned by Adobe. The main business activity is: Advertising
+Targeting Cookies,banner,OneTrust,ev_sync_ox,everesttech.net,,,,31 days,,,,,"Declared, not set",everesttech.net,This domain is owned by Adobe. The main business activity is: Advertising
+Targeting Cookies,banner,OneTrust,ev_sync_nx,everesttech.net,,,,31 days,,,,,"Declared, not set",everesttech.net,This domain is owned by Adobe. The main business activity is: Advertising
+Targeting Cookies,banner,OneTrust,TESTCOOKIESENABLED,www.youtube.com,,,,0 days,,,,,"Declared, not set",www.youtube.com,"YouTube is a Google owned platform for hosting and sharing videos. YouTube collects user data through videos embedded in websites, which is aggregated with profile data from other Google services in order to display targeted advertising to web visitors across a broad range of their own and other websites."
+Targeting Cookies,banner,OneTrust,_sp_root_domain_test_xxxxxxxxxxxxx,ladbrokes.com,,,,Session,,,,,"Declared, not set",ladbrokes.com,simplybusiness.co.uk
+Targeting Cookies,banner,OneTrust,_gcl_au,ladbrokes.com,,,,89 days,,,,,"Declared, not set",ladbrokes.com,Used by Google AdSense for experimenting with advertisement efficiency across websites using their services
+Targeting Cookies,banner,OneTrust,1P_JAR,ladbrokes.com,,,,30 days,,,,,"Declared, not set",ladbrokes.com,This cookie carries out information about how the end user uses the website and any advertising that the end user may have seen before visiting the said website.
+Targeting Cookies,banner,OneTrust,__Secure-1PAPISID,ladbrokes.com,,,,30 days,,,,,"Declared, not set",ladbrokes.com,
+Targeting Cookies,banner,OneTrust,khaos,ladbrokes.com,,,,30 days,,,,,"Declared, not set",ladbrokes.com,This cookie carries out information about how the end user uses the website and any advertising that the end user may have seen before visiting the said website.
+Targeting Cookies,banner,OneTrust,_sp_ses.xxxx,ladbrokes.com,,,,0 days,,,,,"Declared, not set",ladbrokes.com,simplybusiness.co.uk
+Targeting Cookies,banner,OneTrust,audit,ladbrokes.com,,,,30 days,,,,,"Declared, not set",ladbrokes.com,
+Targeting Cookies,banner,OneTrust,__Secure-3PSID,ladbrokes.com,,,,30 days,,,,,"Declared, not set",ladbrokes.com,
+Targeting Cookies,banner,OneTrust,thirdPartyTracker,ladbrokes.com,,,,365 days,,,,,"Declared, not set",ladbrokes.com,Third party tracking.
+Targeting Cookies,banner,OneTrust,__Secure-3PSIDCC,ladbrokes.com,,,,30 days,,,,,"Declared, not set",ladbrokes.com,
+Targeting Cookies,banner,OneTrust,_sp_srt_id.10bd,ladbrokes.com,,,,30 days,,,,,"Declared, not set",ladbrokes.com,
+Targeting Cookies,banner,OneTrust,_sp_srt_id.4692,ladbrokes.com,,,,30 days,,,,,"Declared, not set",ladbrokes.com,
+Targeting Cookies,banner,OneTrust,APISID,ladbrokes.com,,,,30 days,,,,,"Declared, not set",ladbrokes.com,"This DoubleClick cookie is generally set through the site by advertising partners, and used by them to build a profile of the website visitor's interests and show relevant ads on other sites. This cookie works by uniquely identifying your browser and device."
+Targeting Cookies,banner,OneTrust,_sctr,ladbrokes.com,,,,365 days,,,,,"Declared, not set",ladbrokes.com,
+Targeting Cookies,banner,OneTrust,__Secure-1PSIDCC,ladbrokes.com,,,,30 days,,,,,"Declared, not set",ladbrokes.com,
+Targeting Cookies,banner,OneTrust,_sp_id.xxxx,ladbrokes.com,,,,399 days,,,,,"Declared, not set",ladbrokes.com,simplybusiness.co.uk
+Targeting Cookies,banner,OneTrust,cmt,ladbrokes.com,,,,30 days,,,,,"Declared, not set",ladbrokes.com,
+Targeting Cookies,banner,OneTrust,__Secure-3PAPISID,ladbrokes.com,,,,30 days,,,,,"Declared, not set",ladbrokes.com,
+Targeting Cookies,banner,OneTrust,_sp_ses.4692,ladbrokes.com,,,,30 days,,,,,"Declared, not set",ladbrokes.com,
+Targeting Cookies,banner,OneTrust,sp,ladbrokes.com,,,,365 days,,,,,"Declared, not set",ladbrokes.com,This cookie is associated with Eventbrite and is used to deliver content tailored to the end user's interests and improve content creation. This cookie is also used for event-booking purposes.
+Targeting Cookies,banner,OneTrust,bss,ladbrokes.com,,,,365 days,,,,,"Declared, not set",ladbrokes.com,
+Targeting Cookies,banner,OneTrust,_sp_srt_ses.10bd,ladbrokes.com,,,,30 days,,,,,"Declared, not set",ladbrokes.com,
+Targeting Cookies,banner,OneTrust,dicbo_id,ladbrokes.com,,,,0 days,,,,,"Declared, not set",ladbrokes.com,
+Targeting Cookies,banner,OneTrust,_sp_id.cc76,ladbrokes.com,,,,30 days,,,,,"Declared, not set",ladbrokes.com,
+Targeting Cookies,banner,OneTrust,amplitude_id_ed4edce74a5c182cd73eee7d072e6b18launchdarkly.com,ladbrokes.com,,,,365 days,,,,,"Declared, not set",ladbrokes.com,
+Targeting Cookies,banner,OneTrust,HSID,ladbrokes.com,,,,30 days,,,,,"Declared, not set",ladbrokes.com,This cookie is set by DoubleClick (which is owned by Google) to build a profile of the website visitor's interests and show relevant ads on other sites.
+Targeting Cookies,banner,OneTrust,_sp_srt_ses.4692,ladbrokes.com,,,,30 days,,,,,"Declared, not set",ladbrokes.com,
+Targeting Cookies,banner,OneTrust,_sp_root_domain_test_,ladbrokes.com,,,,Session,,,,,"Declared, not set",ladbrokes.com,
+Targeting Cookies,banner,OneTrust,_sp_id.4692,ladbrokes.com,,,,30 days,,,,,"Declared, not set",ladbrokes.com,
+Targeting Cookies,banner,OneTrust,_sp_ses.cc76,ladbrokes.com,,,,30 days,,,,,"Declared, not set",ladbrokes.com,
+Targeting Cookies,banner,OneTrust,_sp_id.10bd,ladbrokes.com,,,,30 days,,,,,"Declared, not set",ladbrokes.com,
+Targeting Cookies,banner,OneTrust,__Secure-1PSID,ladbrokes.com,,,,30 days,,,,,"Declared, not set",ladbrokes.com,
+Targeting Cookies,banner,OneTrust,_sp_ses.10bd,ladbrokes.com,,,,30 days,,,,,"Declared, not set",ladbrokes.com,
+Targeting Cookies,banner,OneTrust,anj,ladbrokes.com,,,,90 days,,,,,"Declared, not set",ladbrokes.com,This cookie contains data denoting whether a cookie ID is synced with an AppNexus partner.
+Targeting Cookies,banner,OneTrust,_sp_xxxxxxxxxx,ladbrokes.com,,,,0 days,,,,,"Declared, not set",ladbrokes.com,simplybusiness.co.uk
+Targeting Cookies,banner,OneTrust,EE,.exelator.com,,,,119 days,,,,,"Declared, not set",.exelator.com,This domain is owned by Exelate. The main business activity is: Advertising Data Aggregation
+Targeting Cookies,banner,OneTrust,puc,www.dropbox.com,,,,0 days,,,,,"Declared, not set",www.dropbox.com,
+Targeting Cookies,banner,OneTrust,CLID,www.clarity.ms,,,,364 days,,,,,"Declared, not set",www.clarity.ms,"This domain is associated with Microsoft Clarity, a web analytics service that provides insights into user behavior on websites."
+Targeting Cookies,banner,OneTrust,_clsk,www.clarity.ms,,,,1 days,,,,,"Declared, not set",www.clarity.ms,
+Targeting Cookies,banner,OneTrust,lcinternational!mboxSession,lcinternational.tt.omtrdc.net,,,,0 days,,,,,"Declared, not set",lcinternational.tt.omtrdc.net,
+Targeting Cookies,banner,OneTrust,mboxPC,lcinternational.tt.omtrdc.net,,,,732 days,,,,,"Declared, not set",lcinternational.tt.omtrdc.net,"Adobe Target -  this cookie helps  run tests on websites to see which menus, links, content and banners work the best. 
+"
+Targeting Cookies,banner,OneTrust,__stidv,.sharethis.com,,,,365 days,,,,,"Declared, not set",.sharethis.com,"This domain is owned by Share This. The main business activity is: ShareThis provides web widgets that site owners embed into their pages or other content, to enable visitors to create and share links to the content across social networks. They also make use of the data collected to provide advertisers and marketers with profile information for targeted, behavioural advertising."
+Targeting Cookies,banner,OneTrust,__stid,.sharethis.com,,,,365 days,,,,,"Declared, not set",.sharethis.com,Randomly generated unique identifier - used for interest profiling for advertising
+Targeting Cookies,banner,OneTrust,,www.facebook.com,,,,Session,,,,,"Declared, not set",www.facebook.com,"This domain is owned by Facebook, which is the world's largest social networking service.  As a third party host provider, it mostly collects data on the interests of users via widgets such as the 'Like' button found on many websites.  This is used to serve targeted advertising to its users when logged into its services.  In 2014 it also started serving up behaviourally targeted advertising on other websites, similar to most dedicated online marketing companies."
+Targeting Cookies,banner,OneTrust,ab,agkn.com,,,,366 days,,,,,"Declared, not set",agkn.com,"This domain is owned by Aggregate Knowledge, which has been acquired by Neustar Inc. Aggregate Knowledge provides a data management platform which enables real time targeting and consumer profiling functionality. "
+Targeting Cookies,banner,OneTrust,TDCPM,.adsrvr.org,,,,366 days,,,,,"Declared, not set",.adsrvr.org,This domain is owned by TheTradeDesk. The main business activity is: Ad Serving Platform
+Targeting Cookies,banner,OneTrust,TDID,.adsrvr.org,,,,366 days,,,,,"Declared, not set",.adsrvr.org,This domain is owned by TheTradeDesk. The main business activity is: Ad Serving Platform
+Targeting Cookies,banner,OneTrust,receive-cookie-deprecation,adnxs.com,,,,89 days,,,,,"Declared, not set",adnxs.com,This domain is owned by AppNexus Inc. The company provides a range of online advertising technology and services.
+Targeting Cookies,banner,OneTrust,XANDR_PANID,adnxs.com,,,,89 days,,,,,"Declared, not set",adnxs.com,This domain is owned by AppNexus Inc. The company provides a range of online advertising technology and services.
+Targeting Cookies,banner,OneTrust,anj,adnxs.com,,,,90 days,,,,,"Declared, not set",adnxs.com,This domain is owned by AppNexus Inc. The company provides a range of online advertising technology and services.
+Targeting Cookies,banner,OneTrust,AA003,atdmt.com,,,,90 days,,,,,"Declared, not set",atdmt.com,"This domain is owned by Atlas Solutions which is in turn owned by Facebook. Atlas is an online advertising business, targeting users through tracking their web activity. From September 2014 the company re-launched under the ownership of Facebook, promising the ability to reach known users and target adverts based on profiles generated using Facebook's user data."
+Targeting Cookies,banner,OneTrust,ATN,atdmt.com,,,,730 days,,,,,"Declared, not set",atdmt.com,"This domain is owned by Atlas Solutions which is in turn owned by Facebook. Atlas is an online advertising business, targeting users through tracking their web activity. From September 2014 the company re-launched under the ownership of Facebook, promising the ability to reach known users and target adverts based on profiles generated using Facebook's user data."
+Targeting Cookies,banner,OneTrust,pi,ml314.com,,,,351 days,,,,,"Declared, not set",ml314.com,"This domain appears to be connected to a company called Bombora, a USA based audience targeting and intelligence business."
+Targeting Cookies,banner,OneTrust,DYNSRV,creative.ayima.net,,,,Session,,,,,"Declared, not set",creative.ayima.net,This cookie is believed to be used for load balancing to manage server traffic demand.
+Targeting Cookies,banner,OneTrust,UserID1,adfarm1.adition.com,,,,89 days,,,,,"Declared, not set",adfarm1.adition.com,This domain is owned by Adition Technologies AG. The main business activity is: Advertising
+Targeting Cookies,banner,OneTrust,mc,.quantserve.com,,,,396 days,,,,,"Declared, not set",.quantserve.com,"This domain is owned by Quantcast. The main business activity is: Market and Audience Segmentation, Targeted advertising services"
+Targeting Cookies,banner,OneTrust,audience,spotxchange.com,,,,365 days,,,,,"Declared, not set",spotxchange.com,This domain is owned by spotxchange. The main business activity is: Video Advertising
+Targeting Cookies,banner,OneTrust,zc,zeotap.com,,,,364 days,,,,,"Declared, not set",zeotap.com,"Zeotap is a data platform that helps companies better understand their customers and predict behaviors, using data and identity solutions."
+Targeting Cookies,banner,OneTrust,zsc,zeotap.com,,,,0 days,,,,,"Declared, not set",zeotap.com,"Zeotap is a data platform that helps companies better understand their customers and predict behaviors, using data and identity solutions."
+Targeting Cookies,banner,OneTrust,zuc,zeotap.com,,,,364 days,,,,,"Declared, not set",zeotap.com,"Zeotap is a data platform that helps companies better understand their customers and predict behaviors, using data and identity solutions."
+Targeting Cookies,banner,OneTrust,org.springframework.web.servlet.i18n.CookieLocaleResolver.LOCALE,www.entainpartners.com,,,,Session,,,,,"Declared, not set",www.entainpartners.com,
+Targeting Cookies,banner,OneTrust,i,.openx.net,,,,365 days,,,,,"Declared, not set",.openx.net,This domain is owned by OpenX. The main business activity is: Advertising
+Targeting Cookies,banner,OneTrust,mt_misc,mathtag.com,,,,30 days,,,,,"Declared, not set",mathtag.com,This domain is owned by MediaMath Inc. a US based digital advertising business.
+Targeting Cookies,banner,OneTrust,A3,yahoo.com,,,,365 days,,,,,"Declared, not set",yahoo.com,This domain is owned by Yahoo. The main business activity is: Search / Advertising
+Targeting Cookies,banner,OneTrust,A1S,yahoo.com,,,,Session,,,,,"Declared, not set",yahoo.com,This domain is owned by Yahoo. The main business activity is: Search / Advertising
+Targeting Cookies,banner,OneTrust,A1,yahoo.com,,,,365 days,,,,,"Declared, not set",yahoo.com,This domain is owned by Yahoo. The main business activity is: Search / Advertising
+Targeting Cookies,banner,OneTrust,GUC,yahoo.com,,,,365 days,,,,,"Declared, not set",yahoo.com,This domain is owned by Yahoo. The main business activity is: Search / Advertising
+Targeting Cookies,banner,OneTrust,APID,yahoo.com,,,,350 days,,,,,"Declared, not set",yahoo.com,This domain is owned by Yahoo. The main business activity is: Search / Advertising
+Targeting Cookies,banner,OneTrust,spuid,sporcle.com,,,,1824 days,,,,,"Declared, not set",sporcle.com,"This cookie is used to store the logged in UUID for logged in users only.
+"
+Targeting Cookies,banner,OneTrust,lidid,liadm.com,,,,399 days,,,,,"Declared, not set",liadm.com,This domain is owned by liadm.com. The company provides a range of marketing and advertising services.
+Targeting Cookies,banner,OneTrust,incap_ses_*,optimove.net,,,,Session,,,,,"Declared, not set",optimove.net,"Incapsula DDoS Protectiona and Web Application Firewall:
+cookie for linking HTTP requests to a certain session (AKA visit).
+Re-opening the browser and accessing same site are registered as different visits.
+In order to maintain existing sessions (ie, session cookie)"
+Targeting Cookies,banner,OneTrust,visid_incap_XXXXXX,optimove.net,,,,364 days,,,,,"Declared, not set",optimove.net,"Incapsula DDoS Protectiona and Web Application Firewall:
+cookie for linking certain sessions to a specific visitor (visitor representing a specific computer). In order to identify clients that have already visited Incapsula. The only cookie that is persistent for the duration of 12 months."
+Targeting Cookies,banner,OneTrust,country4566046,viewer.blipstar.com,,,,Session,,,,,"Declared, not set",viewer.blipstar.com,
+Targeting Cookies,banner,OneTrust,tag4566046,viewer.blipstar.com,,,,Session,,,,,"Declared, not set",viewer.blipstar.com,
+Targeting Cookies,banner,OneTrust,tag32470030,viewer.blipstar.com,,,,Session,,,,,"Declared, not set",viewer.blipstar.com,
+Targeting Cookies,banner,OneTrust,country2470030,viewer.blipstar.com,,,,Session,,,,,"Declared, not set",viewer.blipstar.com,
+Targeting Cookies,banner,OneTrust,tag2470030,viewer.blipstar.com,,,,Session,,,,,"Declared, not set",viewer.blipstar.com,
+Targeting Cookies,banner,OneTrust,tag34566046,viewer.blipstar.com,,,,Session,,,,,"Declared, not set",viewer.blipstar.com,
+Targeting Cookies,banner,OneTrust,awxxxx,.connextra.com,,,,365 days,,,,,"Declared, not set",.connextra.com,"Used to attribute commission to affiliates when you arrive at the website from an affiliate referral link. It is set when you click on one of our links and used to let the advertiser and us know the website from which you came.
+"
+Targeting Cookies,banner,OneTrust,CxtId,.connextra.com,,,,730 days,,,,,"Declared, not set",.connextra.com,"This domain is owned by Betgenius, a UK based company.  It hosts online advertising services specific to the betting industry, able to deliver live betting odds into placed adverts."
+Targeting Cookies,banner,OneTrust,ex_uuid,.connextra.com,,,,730 days,,,,,"Declared, not set",.connextra.com,"This domain is owned by Betgenius, a UK based company.  It hosts online advertising services specific to the betting industry, able to deliver live betting odds into placed adverts."
+Targeting Cookies,banner,OneTrust,DST,demdex.net,,,,180 days,,,,,"Declared, not set",demdex.net,
+Targeting Cookies,banner,OneTrust,demdex,demdex.net,,,,179 days,,,,,"Declared, not set",demdex.net,"This cookie helps Adobe Audience Manger perform basic functions such as visitor identification, ID synchronization, segmentation, modeling, reporting, etc."
+Targeting Cookies,banner,OneTrust,_dp,demdex.net,,,,0 days,,,,,"Declared, not set",demdex.net,"This domain is owned by Adobe - Audience Manager.
+The main business activity is: Online profiling for targeted marketing"
+Targeting Cookies,banner,OneTrust,idsync-bsw-uid,live.streamtheworld.com,,,,6 days,,,,,"Declared, not set",live.streamtheworld.com,The domain is owned by Triton Digital. The company provides a range of marketing and advertising services.
+Targeting Cookies,banner,OneTrust,idsync-bsw-uid-s,live.streamtheworld.com,,,,6 days,,,,,"Declared, not set",live.streamtheworld.com,The domain is owned by Triton Digital. The company provides a range of marketing and advertising services.
+Targeting Cookies,banner,OneTrust,data-bs,media.net,,,,364 days,,,,,"Declared, not set",media.net,Media.net is a global online advertising technology network.
+Targeting Cookies,banner,OneTrust,UID,www.sporcle.com,,,,Session,,,,,"Declared, not set",www.sporcle.com,"This cookie provides a uniquely assigned, machine-generated user ID and gathers data about activity on the website. This data may be sent to a 3rd party for analysis and reporting."
+Targeting Cookies,banner,OneTrust,cm4,sportradarserving.com,,,,365 days,,,,,"Declared, not set",sportradarserving.com,
+Targeting Cookies,banner,OneTrust,zuuid_k_lu,sportradarserving.com,,,,365 days,,,,,"Declared, not set",sportradarserving.com,
+Targeting Cookies,banner,OneTrust,zuuid_lu,sportradarserving.com,,,,365 days,,,,,"Declared, not set",sportradarserving.com,
+Targeting Cookies,banner,OneTrust,zuuid,sportradarserving.com,,,,365 days,,,,,"Declared, not set",sportradarserving.com,
+Targeting Cookies,banner,OneTrust,bss,sportradarserving.com,,,,365 days,,,,,"Declared, not set",sportradarserving.com,
+Targeting Cookies,banner,OneTrust,zuuid_k,sportradarserving.com,,,,365 days,,,,,"Declared, not set",sportradarserving.com,
+Targeting Cookies,banner,OneTrust,EE,exelator.com,,,,120 days,,,,,"Declared, not set",exelator.com,This domain is owned by Exelate. The main business activity is: Advertising Data Aggregation
+Targeting Cookies,banner,OneTrust,CMRUM3,casalemedia.com,,,,0 days,,,,,"Declared, not set",casalemedia.com,This domain is owned by Casale Media. The main business activity is: Advertising
+Targeting Cookies,banner,OneTrust,CMPS,casalemedia.com,,,,89 days,,,,,"Declared, not set",casalemedia.com,This domain is owned by Casale Media. The main business activity is: Advertising
+Targeting Cookies,banner,OneTrust,CMTS,casalemedia.com,,,,89 days,,,,,"Declared, not set",casalemedia.com,This domain is owned by Casale Media. The main business activity is: Advertising
+Targeting Cookies,banner,OneTrust,CMID,casalemedia.com,,,,364 days,,,,,"Declared, not set",casalemedia.com,This domain is owned by Casale Media. The main business activity is: Advertising
+Targeting Cookies,banner,OneTrust,CMPRO,casalemedia.com,,,,89 days,,,,,"Declared, not set",casalemedia.com,This domain is owned by Casale Media. The main business activity is: Advertising
+Targeting Cookies,banner,OneTrust,__stidv,sharethis.com,,,,366 days,,,,,"Declared, not set",sharethis.com,"This domain is owned by Share This. The main business activity is: ShareThis provides web widgets that site owners embed into their pages or other content, to enable visitors to create and share links to the content across social networks. They also make use of the data collected to provide advertisers and marketers with profile information for targeted, behavioural advertising."
+Targeting Cookies,banner,OneTrust,cm1,.volvelle.tech,,,,360 days,,,,,"Declared, not set",.volvelle.tech,
+Targeting Cookies,banner,OneTrust,dd_cookie_test_,sdk-cdn.optimove.net,,,,0 days,,,,,"Declared, not set",sdk-cdn.optimove.net,
+Targeting Cookies,banner,OneTrust,ljt_reader,lijit.com,,,,365 days,,,,,"Declared, not set",lijit.com,This domain is owned by Federated Media Publishing. The main business activity is: Advertising
+Targeting Cookies,banner,OneTrust,fr,.facebook.com,,,,90 days,,,,,"Declared, not set",.facebook.com,"Contains browser and user unique ID combination, used for targeted advertising."
+Targeting Cookies,banner,OneTrust,X-AB,sc-static.net,,,,0 days,,,,,"Declared, not set",sc-static.net,"This domain is commonly associated with Scorecard Research, a service that provides marketers with analytics and other tracking information."
+Targeting Cookies,banner,OneTrust,_schn,sc-static.net,,,,0 days,,,,,"Declared, not set",sc-static.net,
+Targeting Cookies,banner,OneTrust,cookietest,dd6zx4ibq538k.cloudfront.net,,,,Session,,,,,"Declared, not set",dd6zx4ibq538k.cloudfront.net,"Common cookie name could have a number of different origins.  Where this is first party and a session cookie, its most likely to do with checking to see if the browser is set to block or allow cookies."
+Targeting Cookies,banner,OneTrust,incap_ses_281_885708,activetrail.com,,,,Session,,,,,"Declared, not set",activetrail.com,
+Targeting Cookies,banner,OneTrust,incap_ses_868_885708,activetrail.com,,,,Session,,,,,"Declared, not set",activetrail.com,
+Targeting Cookies,banner,OneTrust,vst,gumgum.com,,,,365 days,,,,,"Declared, not set",gumgum.com,"This domain is owned by GumGum, a USA based as technology company."
+Targeting Cookies,banner,OneTrust,ex_uuid,connextra.com,,,,730 days,,,,,"Declared, not set",connextra.com,"This domain is owned by Betgenius, a UK based company.  It hosts online advertising services specific to the betting industry, able to deliver live betting odds into placed adverts."
+Targeting Cookies,banner,OneTrust,LadbrokesCoral,connextra.com,,,,0 days,,,,,"Declared, not set",connextra.com,"This domain is owned by Betgenius, a UK based company.  It hosts online advertising services specific to the betting industry, able to deliver live betting odds into placed adverts."
+Targeting Cookies,banner,OneTrust,CxtId,connextra.com,,,,364 days,,,,,"Declared, not set",connextra.com,"This domain is owned by Betgenius, a UK based company.  It hosts online advertising services specific to the betting industry, able to deliver live betting odds into placed adverts."
+Targeting Cookies,banner,OneTrust,eupubconsent,cdn.cookielaw.org,,,,364 days,,,,,"Declared, not set",cdn.cookielaw.org,
+Targeting Cookies,banner,OneTrust,MUID,bing.com,,,,389 days,,,,,"Declared, not set",bing.com,This domain is owned by Mircosoft - it is the site for the search engine Bing.
+Targeting Cookies,banner,OneTrust,MSPTC,bing.com,,,,389 days,,,,,"Declared, not set",bing.com,This domain is owned by Microsoft - it is the site for the search engine Bing.
+Targeting Cookies,banner,OneTrust,f5_cspm,image2.pubmatic.com,,,,Session,,,,,"Declared, not set",image2.pubmatic.com,
+Targeting Cookies,banner,OneTrust,__Secure-xxxxxxx,youtube.com,,,,179 days,,,,,"Declared, not set",youtube.com,"YouTube is a Google owned platform for hosting and sharing videos. YouTube collects user data through videos embedded in websites, which is aggregated with profile data from other Google services in order to display targeted advertising to web visitors across a broad range of their own and other websites."
+Targeting Cookies,banner,OneTrust,VISITOR_PRIVACY_METADATA,youtube.com,,,,179 days,,,,,"Declared, not set",youtube.com,"YouTube is a Google owned platform for hosting and sharing videos. YouTube collects user data through videos embedded in websites, which is aggregated with profile data from other Google services in order to display targeted advertising to web visitors across a broad range of their own and other websites."
+Targeting Cookies,banner,OneTrust,VISITOR_INFO1_LIVE,youtube.com,,,,179 days,,,,,"Declared, not set",youtube.com,This cookie is used as a unique identifier to track viewing of videos
+Targeting Cookies,banner,OneTrust,YSC,youtube.com,,,,Session,,,,,"Declared, not set",youtube.com,"YouTube is a Google owned platform for hosting and sharing videos. YouTube collects user data through videos embedded in websites, which is aggregated with profile data from other Google services in order to display targeted advertising to web visitors across a broad range of their own and other websites."
+Targeting Cookies,banner,OneTrust,DEVICE_INFO,youtube.com,,,,179 days,,,,,"Declared, not set",youtube.com,"YouTube is a Google owned platform for hosting and sharing videos. YouTube collects user data through videos embedded in websites, which is aggregated with profile data from other Google services in order to display targeted advertising to web visitors across a broad range of their own and other websites."
+Targeting Cookies,banner,OneTrust,CONSENT,youtube.com,,,,6111 days,,,,,"Declared, not set",youtube.com,"YouTube is a Google owned platform for hosting and sharing videos. YouTube collects user data through videos embedded in websites, which is aggregated with profile data from other Google services in order to display targeted advertising to web visitors across a broad range of their own and other websites."
+Targeting Cookies,banner,OneTrust,sa-user-id,qvdt3feo.com,,,,364 days,,,,,"Declared, not set",qvdt3feo.com,
+Targeting Cookies,banner,OneTrust,sa-user-id-v3,qvdt3feo.com,,,,364 days,,,,,"Declared, not set",qvdt3feo.com,
+Targeting Cookies,banner,OneTrust,sa-user-id-v2,qvdt3feo.com,,,,364 days,,,,,"Declared, not set",qvdt3feo.com,
+Targeting Cookies,banner,OneTrust,ARRAffinity,app-clarity-ingest-eus.ase-clarity-ingest-eus.p.azurewebsites.net,,,,Session,,,,,"Declared, not set",app-clarity-ingest-eus.ase-clarity-ingest-eus.p.azurewebsites.net,
+Targeting Cookies,banner,OneTrust,t,dropbox.com,,,,1095 days,,,,,"Declared, not set",dropbox.com,
+Targeting Cookies,banner,OneTrust,bang,dropbox.com,,,,0 days,,,,,"Declared, not set",dropbox.com,
+Targeting Cookies,banner,OneTrust,flash,dropbox.com,,,,0 days,,,,,"Declared, not set",dropbox.com,
+Targeting Cookies,banner,OneTrust,pxl,360yield.com,,,,365 days,,,,,"Declared, not set",360yield.com,"This domain is owned by Improve Digital, a company based in the Netherlands with offices in various EU locations. Improve Digital is itself majority owned by Swiss-based PubliGroupe. The company provides a technology platform to enable website owners to manage online third party advertising through their websites."
+Targeting Cookies,banner,OneTrust,ab,.agkn.com,,,,366 days,,,,,"Declared, not set",.agkn.com,"This domain is owned by Aggregate Knowledge, which has been acquired by Neustar Inc. Aggregate Knowledge provides a data management platform which enables real time targeting and consumer profiling functionality. "
+Targeting Cookies,banner,OneTrust,INGRESSCOOKIE,bh.contextweb.com,,,,Session,,,,,"Declared, not set",bh.contextweb.com,"This domain is owned by Pulsepoint (formerly Contextweb). The main business activity is: Digital marketing, real time ad bidding exchange and audience profiling"
+Targeting Cookies,banner,OneTrust,_dbefe,bh.contextweb.com,,,,Session,,,,,"Declared, not set",bh.contextweb.com,"This domain is owned by Pulsepoint (formerly Contextweb). The main business activity is: Digital marketing, real time ad bidding exchange and audience profiling"
+Targeting Cookies,banner,OneTrust,_tv_uid,collector-1745.tvsquared.com,,,,730 days,,,,,"Declared, not set",collector-1745.tvsquared.com,
+Targeting Cookies,banner,OneTrust,_tq_id.TV-81275445-1.10bd,collector-1745.tvsquared.com,,,,0 days,,,,,"Declared, not set",collector-1745.tvsquared.com,
+Targeting Cookies,banner,OneTrust,_pk_uid,collector-1745.tvsquared.com,,,,730 days,,,,,"Declared, not set",collector-1745.tvsquared.com,
+Targeting Cookies,banner,OneTrust,csync,smartadserver.com,,,,397 days,,,,,"Declared, not set",smartadserver.com,This domain is owned by Smart Ad Server. The main business activity is: Advertising
+Targeting Cookies,banner,OneTrust,pid,smartadserver.com,,,,397 days,,,,,"Declared, not set",smartadserver.com,This domain is owned by Smart Ad Server. The main business activity is: Advertising
+Targeting Cookies,banner,OneTrust,p_uid,domru.ru,,,,0 days,,,,,"Declared, not set",domru.ru,
+Targeting Cookies,banner,OneTrust,3pi,id5-sync.com,,,,90 days,,,,,"Declared, not set",id5-sync.com,3pi id5-sync.com  Sets a unique ID for the visitor
+Targeting Cookies,banner,OneTrust,cip,id5-sync.com,,,,0 days,,,,,"Declared, not set",id5-sync.com,
+Targeting Cookies,banner,OneTrust,cnac,id5-sync.com,,,,0 days,,,,,"Declared, not set",id5-sync.com,id5-sync - Used to present the visitor with relevant content advertisement.
+Targeting Cookies,banner,OneTrust,car,id5-sync.com,,,,0 days,,,,,"Declared, not set",id5-sync.com, id5-sync.com -  Used to present the visitor with relevant content advertisement.
+Targeting Cookies,banner,OneTrust,callback,id5-sync.com,,,,0 days,,,,,"Declared, not set",id5-sync.com,
+Targeting Cookies,banner,OneTrust,gdpr,id5-sync.com,,,,0 days,,,,,"Declared, not set",id5-sync.com, id5-sync.com -  Used to present the visitor with relevant content advertisement.
+Targeting Cookies,banner,OneTrust,id5,id5-sync.com,,,,90 days,,,,,"Declared, not set",id5-sync.com,
+Targeting Cookies,banner,OneTrust,MR,.c.bing.com,,,,175 days,,,,,"Declared, not set",.c.bing.com,This domain is owned by Mircosoft - it is the site for the search engine Bing.
+Targeting Cookies,banner,OneTrust,ANONCHK,.c.bing.com,,,,0 days,,,,,"Declared, not set",.c.bing.com,This domain is owned by Mircosoft - it is the site for the search engine Bing.
+Targeting Cookies,banner,OneTrust,outbrain_cid_fetch,help.ladbrokes.de,,,,0 days,,,,,"Declared, not set",help.ladbrokes.de,
+Targeting Cookies,banner,OneTrust,__uis,.go.sonobi.com,,,,0 days,,,,,"Declared, not set",.go.sonobi.com,"This domains is owned by Sonobi, an automated audience buying and selling platform for online advertising."
+Targeting Cookies,banner,OneTrust,__uir_bw,.go.sonobi.com,,,,0 days,,,,,"Declared, not set",.go.sonobi.com,"This domains is owned by Sonobi, an automated audience buying and selling platform for online advertising."
+Targeting Cookies,banner,OneTrust,__uin_bw,.go.sonobi.com,,,,0 days,,,,,"Declared, not set",.go.sonobi.com,"This domains is owned by Sonobi, an automated audience buying and selling platform for online advertising."
+Targeting Cookies,banner,OneTrust,id5,.id5-sync.com,,,,89 days,,,,,"Declared, not set",.id5-sync.com,
+Targeting Cookies,banner,OneTrust,3pi,.id5-sync.com,,,,90 days,,,,,"Declared, not set",.id5-sync.com,
+Targeting Cookies,banner,OneTrust,gdpr,.id5-sync.com,,,,0 days,,,,,"Declared, not set",.id5-sync.com,rXXXXXXXXXX
+Targeting Cookies,banner,OneTrust,cip,.id5-sync.com,,,,0 days,,,,,"Declared, not set",.id5-sync.com,
+Targeting Cookies,banner,OneTrust,admRtbUidCkey34334Ssp245,admedia.com,,,,3650 days,,,,,"Declared, not set",admedia.com,
+Targeting Cookies,banner,OneTrust,bkpa,bluekai.com,,,,0 days,,,,,"Declared, not set",bluekai.com,This domain is owned by Blue Kai. The main business activity is: Advertising/Audience Targeting
+Targeting Cookies,banner,OneTrust,bkdc,bluekai.com,,,,180 days,,,,,"Declared, not set",bluekai.com,This domain is owned by Blue Kai. The main business activity is: Advertising/Audience Targeting
+Targeting Cookies,banner,OneTrust,cookieJartestCookie,sync.outbrain.com,,,,0 days,,,,,"Declared, not set",sync.outbrain.com,
+Targeting Cookies,banner,OneTrust,GPS,.youtube.com,,,,0 days,,,,,"Declared, not set",.youtube.com,"YouTube is a Google owned platform for hosting and sharing videos. YouTube collects user data through videos embedded in websites, which is aggregated with profile data from other Google services in order to display targeted advertising to web visitors across a broad range of their own and other websites."
+Targeting Cookies,banner,OneTrust,partners,adotmob.com,,,,179 days,,,,,"Declared, not set",adotmob.com,Adotmob is a mobile advertising company that provides targeted advertising services.
+Targeting Cookies,banner,OneTrust,MUID,clarity.ms,,,,389 days,,,,,"Declared, not set",clarity.ms,"This domain is associated with Microsoft Clarity, a web analytics service that provides insights into user behavior on websites."
+Targeting Cookies,banner,OneTrust,lcinternational,lcinternational.demdex.net,,,,732 days,,,,,"Declared, not set",lcinternational.demdex.net,
+Targeting Cookies,banner,OneTrust,_cc_dc,.crwdcntrl.net,,,,270 days,,,,,"Declared, not set",.crwdcntrl.net,This domain is owned by Lotame. The main business activity is: Data Management Platform - Targeting /Advertising
+Targeting Cookies,banner,OneTrust,_cc_aud,.crwdcntrl.net,,,,265 days,,,,,"Declared, not set",.crwdcntrl.net,This domain is owned by Lotame. The main business activity is: Data Management Platform - Targeting /Advertising
+Targeting Cookies,banner,OneTrust,_cc_cc,.crwdcntrl.net,,,,265 days,,,,,"Declared, not set",.crwdcntrl.net,This domain is owned by Lotame. The main business activity is: Data Management Platform - Targeting /Advertising
+Targeting Cookies,banner,OneTrust,csync,.smartadserver.com,,,,396 days,,,,,"Declared, not set",.smartadserver.com,This domain is owned by Smart Ad Server. The main business activity is: Advertising
+Targeting Cookies,banner,OneTrust,pid,.smartadserver.com,,,,396 days,,,,,"Declared, not set",.smartadserver.com,This domain is owned by Smart Ad Server. The main business activity is: Advertising
+Targeting Cookies,banner,OneTrust,f5_cspm,simage2.pubmatic.com,,,,Session,,,,,"Declared, not set",simage2.pubmatic.com,
+Targeting Cookies,banner,OneTrust,personalization_id,.twitter.com,,,,730 days,,,,,"Declared, not set",.twitter.com,"This domain is owned by Twitter. The main business activity is: Social Networking Services.  Where twitter acts as a third party host, it collects data through a range of plug-ins and integrations, that is primarily used for tracking and targeting."
+Targeting Cookies,banner,OneTrust,auth_token,.twitter.com,,,,4953 days,,,,,"Declared, not set",.twitter.com,Twitter does not currently provide information on the use of specific cookies.
+Targeting Cookies,banner,OneTrust,admRtbUidCkey34334Ssp245,s3xified.com,,,,3650 days,,,,,"Declared, not set",s3xified.com,
+Targeting Cookies,banner,OneTrust,bdswch,.outbrain.com,,,,85 days,,,,,"Declared, not set",.outbrain.com,"This domain is owned by Outbrain, which describes itself as a content discovery platform.  It provides technology to help distribute content targeted to individuals interests."
+Targeting Cookies,banner,OneTrust,obuid,.outbrain.com,,,,85 days,,,,,"Declared, not set",.outbrain.com,"This domain is owned by Outbrain, which describes itself as a content discovery platform.  It provides technology to help distribute content targeted to individuals interests."
+Targeting Cookies,banner,OneTrust,33x_ps,.33across.com,,,,360 days,,,,,"Declared, not set",.33across.com,"This domain is owned by 33 Across.
+The main business activity is: Targeted and behavioural advertising services"
+Targeting Cookies,banner,OneTrust,_rxuuid,targeting.unrulymedia.com,,,,365 days,,,,,"Declared, not set",targeting.unrulymedia.com,"This domain is owned by Unruly Media, part of News Corp.  It provides an online video advertising platform and services."
+Targeting Cookies,banner,OneTrust,s_xxxx,mediarithmics.com,,,,365 days,,,,,"Declared, not set",mediarithmics.com,
+Targeting Cookies,banner,OneTrust,__cf_bm,twitter.com,,,,0 days,,,,,"Declared, not set",twitter.com,This is a CloudFoundry cookie
+Targeting Cookies,banner,OneTrust,guest_id,twitter.com,,,,399 days,,,,,"Declared, not set",twitter.com,Twitter does not currently provide information on the use of specific cookies.
+Targeting Cookies,banner,OneTrust,personalization_id,twitter.com,,,,399 days,,,,,"Declared, not set",twitter.com,"This domain is owned by Twitter. The main business activity is: Social Networking Services.  Where twitter acts as a third party host, it collects data through a range of plug-ins and integrations, that is primarily used for tracking and targeting."
+Targeting Cookies,banner,OneTrust,guest_id_ads,twitter.com,,,,399 days,,,,,"Declared, not set",twitter.com,"This domain is owned by Twitter. The main business activity is: Social Networking Services.  Where twitter acts as a third party host, it collects data through a range of plug-ins and integrations, that is primarily used for tracking and targeting."
+Targeting Cookies,banner,OneTrust,guest_id_marketing,twitter.com,,,,399 days,,,,,"Declared, not set",twitter.com,"This domain is owned by Twitter. The main business activity is: Social Networking Services.  Where twitter acts as a third party host, it collects data through a range of plug-ins and integrations, that is primarily used for tracking and targeting."
+Targeting Cookies,banner,OneTrust,CMID,.casalemedia.com,,,,365 days,,,,,"Declared, not set",.casalemedia.com,This domain is owned by Casale Media. The main business activity is: Advertising
+Targeting Cookies,banner,OneTrust,CMST,.casalemedia.com,,,,1 days,,,,,"Declared, not set",.casalemedia.com,This domain is owned by Casale Media. The main business activity is: Advertising
+Targeting Cookies,banner,OneTrust,cookie,onaudience.com,,,,365 days,,,,,"Declared, not set",onaudience.com,"This domain is owned by OnAudience. The company provides a range of marketing and advertising services.
+"
+Targeting Cookies,banner,OneTrust,muc_ads,t.co,,,,399 days,,,,,"Declared, not set",t.co,"This domain is owned by Twitter. It is used as a URL shortening service, which allows Twitter to collect data on how links are shared."
+Targeting Cookies,banner,OneTrust,taboola_session_id,taboola.com,,,,Session,,,,,"Declared, not set",taboola.com,"This domain is owned by Taboola Inc, a USA based company with multi-national presence.  It provides tageted native advertising services."
+Targeting Cookies,banner,OneTrust,t_pt_gid,taboola.com,,,,364 days,,,,,"Declared, not set",taboola.com,_gid
+Targeting Cookies,banner,OneTrust,t_gid,taboola.com,,,,364 days,,,,,"Declared, not set",taboola.com,"This domain is owned by Taboola Inc, a USA based company with multi-national presence.  It provides tageted native advertising services."
+Targeting Cookies,banner,OneTrust,taboola_session_id_1247585,taboola.com,,,,Session,,,,,"Declared, not set",taboola.com,"This domain is owned by Taboola Inc, a USA based company with multi-national presence.  It provides tageted native advertising services."
+Targeting Cookies,banner,OneTrust,receive-cookie-deprecation,taboola.com,,,,364 days,,,,,"Declared, not set",taboola.com,"This domain is owned by Taboola Inc, a USA based company with multi-national presence.  It provides tageted native advertising services."
+Targeting Cookies,banner,OneTrust,TapAd_TS,tapad.com,,,,59 days,,,,,"Declared, not set",tapad.com,TS
+Targeting Cookies,banner,OneTrust,TapAd_3WAY_SYNCS,tapad.com,,,,59 days,,,,,"Declared, not set",tapad.com,This domain is owned by Tapad Inc. a US based company that provides technology to track users across devices to enhance targeting capabilities.
+Targeting Cookies,banner,OneTrust,TapAd_DID,tapad.com,,,,59 days,,,,,"Declared, not set",tapad.com,This domain is owned by Tapad Inc. a US based company that provides technology to track users across devices to enhance targeting capabilities.
+Targeting Cookies,banner,OneTrust,DigiTrust.v1.identity,digitru.st,,,,403 days,,,,,"Declared, not set",digitru.st,ADFORM USES COOKIES FOR INTEREST-BASED ADVERTISING.
+Targeting Cookies,banner,OneTrust,checkForPermission,bidr.io,,,,0 days,,,,,"Declared, not set",bidr.io,This domain appears to be registered privately in the US.  The purpose of its cookies is unclear. In the absence of further information they are classified in the most intrusive category.
+Targeting Cookies,banner,OneTrust,bitoIsSecure,bidr.io,,,,394 days,,,,,"Declared, not set",bidr.io,This domain appears to be registered privately in the US.  The purpose of its cookies is unclear. In the absence of further information they are classified in the most intrusive category.
+Targeting Cookies,banner,OneTrust,bito,bidr.io,,,,394 days,,,,,"Declared, not set",bidr.io,This domain appears to be registered privately in the US.  The purpose of its cookies is unclear. In the absence of further information they are classified in the most intrusive category.
+Targeting Cookies,banner,OneTrust,ARRAffinity,app-clarity-ingest-eus2.ase-clarity-ingest-eus2.p.azurewebsites.net,,,,Session,,,,,"Declared, not set",app-clarity-ingest-eus2.ase-clarity-ingest-eus2.p.azurewebsites.net,
+Targeting Cookies,banner,OneTrust,TDID,adsrvr.org,,,,364 days,,,,,"Declared, not set",adsrvr.org,This domain is owned by TheTradeDesk. The main business activity is: Ad Serving Platform
+Targeting Cookies,banner,OneTrust,TDCPM,adsrvr.org,,,,364 days,,,,,"Declared, not set",adsrvr.org,This domain is owned by TheTradeDesk. The main business activity is: Ad Serving Platform
+Targeting Cookies,banner,OneTrust,CONSENT,google.com,,,,6381 days,,,,,"Declared, not set",google.com,"This domain is owned by Google Inc. Although Google is primarily known as a search engine, the company provides a diverse range of products and services. Its main source of revenue however is advertising. Google tracks users extensively both through its own products and sites, and the numerous technologies embedded into many millions of websites around the world. It uses the data gathered from most of these services to profile the interests of web users and sell advertising space to organisations based on such interest profiles as well as aligning adverts to the content on the pages where its "
+Targeting Cookies,banner,OneTrust,SM,c.clarity.ms,,,,Session,,,,,"Declared, not set",c.clarity.ms,"This domain is associated with Microsoft Clarity, a web analytics product that provides insights on user behavior and website performance."
+Targeting Cookies,banner,OneTrust,ANONCHK,c.clarity.ms,,,,0 days,,,,,"Declared, not set",c.clarity.ms,"This domain is associated with Microsoft Clarity, a web analytics product that provides insights on user behavior and website performance."
+Targeting Cookies,banner,OneTrust,B,.yahoo.com,,,,365 days,,,,,"Declared, not set",.yahoo.com,This domain is owned by Yahoo. The main business activity is: Search / Advertising
+Targeting Cookies,banner,OneTrust,DYSES,dynamicyield.com,,,,Session,,,,,"Declared, not set",dynamicyield.com,Dynamic Yield session identifier.
+Targeting Cookies,banner,OneTrust,DYID,dynamicyield.com,,,,420 days,,,,,"Declared, not set",dynamicyield.com,Dynamic Yield unique anonymous identifier.
+Targeting Cookies,banner,OneTrust,i,openx.net,,,,365 days,,,,,"Declared, not set",openx.net,This domain is owned by OpenX. The main business activity is: Advertising
+Targeting Cookies,banner,OneTrust,sa-user-id,srv.stackadapt.com,,,,364 days,,,,,"Declared, not set",srv.stackadapt.com,"This domain is owned by Stackadapt. The company provides marketing and advertising services.
+"
+Targeting Cookies,banner,OneTrust,sa-user-id-v2,srv.stackadapt.com,,,,364 days,,,,,"Declared, not set",srv.stackadapt.com,"This domain is owned by Stackadapt. The company provides marketing and advertising services.
+"
+Targeting Cookies,banner,OneTrust,sa-user-id-v3,srv.stackadapt.com,,,,364 days,,,,,"Declared, not set",srv.stackadapt.com,"This domain is owned by Stackadapt. The company provides marketing and advertising services.
+"
+Targeting Cookies,banner,OneTrust,smxtrack,smadex.com,,,,359 days,,,,,"Declared, not set",smadex.com,
+Targeting Cookies,banner,OneTrust,smxtl,smadex.com,,,,30 days,,,,,"Declared, not set",smadex.com,
+Targeting Cookies,banner,OneTrust,smxbds,smadex.com,,,,9 days,,,,,"Declared, not set",smadex.com,
+Targeting Cookies,banner,OneTrust,ev_sync_bk,.everesttech.net,,,,31 days,,,,,"Declared, not set",.everesttech.net,This domain is owned by Adobe. The main business activity is: Advertising
+Targeting Cookies,banner,OneTrust,ev_sync_ax,.everesttech.net,,,,31 days,,,,,"Declared, not set",.everesttech.net,This domain is owned by Adobe. The main business activity is: Advertising
+Targeting Cookies,banner,OneTrust,ev_sync_ox,.everesttech.net,,,,31 days,,,,,"Declared, not set",.everesttech.net,This domain is owned by Adobe. The main business activity is: Advertising
+Targeting Cookies,banner,OneTrust,ev_sync_dd,.everesttech.net,,,,31 days,,,,,"Declared, not set",.everesttech.net,This domain is owned by Adobe. The main business activity is: Advertising
+Targeting Cookies,banner,OneTrust,ev_sync_ix,.everesttech.net,,,,31 days,,,,,"Declared, not set",.everesttech.net,This domain is owned by Adobe. The main business activity is: Advertising
+Targeting Cookies,banner,OneTrust,ev_sync_rc,.everesttech.net,,,,31 days,,,,,"Declared, not set",.everesttech.net,This domain is owned by Adobe. The main business activity is: Advertising
+Targeting Cookies,banner,OneTrust,ev_sync_yh,.everesttech.net,,,,31 days,,,,,"Declared, not set",.everesttech.net,This domain is owned by Adobe. The main business activity is: Advertising
+Targeting Cookies,banner,OneTrust,ev_sync_pm,.everesttech.net,,,,31 days,,,,,"Declared, not set",.everesttech.net,This domain is owned by Adobe. The main business activity is: Advertising
+Targeting Cookies,banner,OneTrust,everest_g_v2,.everesttech.net,,,,730 days,,,,,"Declared, not set",.everesttech.net,This domain is owned by Adobe. The main business activity is: Advertising
+Targeting Cookies,banner,OneTrust,ev_sync_nx,.everesttech.net,,,,31 days,,,,,"Declared, not set",.everesttech.net,This domain is owned by Adobe. The main business activity is: Advertising
+Targeting Cookies,banner,OneTrust,ev_sync_fs,.everesttech.net,,,,31 days,,,,,"Declared, not set",.everesttech.net,This domain is owned by Adobe. The main business activity is: Advertising
+Targeting Cookies,banner,OneTrust,mc,quantserve.com,,,,395 days,,,,,"Declared, not set",quantserve.com,"This domain is owned by Quantcast. The main business activity is: Market and Audience Segmentation, Targeted advertising services"
+Targeting Cookies,banner,OneTrust,d,quantserve.com,,,,89 days,,,,,"Declared, not set",quantserve.com,"This domain is owned by Quantcast. The main business activity is: Market and Audience Segmentation, Targeted advertising services"
+Targeting Cookies,banner,OneTrust,SERVERID,.eyeota.net,,,,0 days,,,,,"Declared, not set",.eyeota.net,"This domain is owned by Eyeota, a global company specialising in audience data to enable targeting of advertising based on visitor profiling."
+Targeting Cookies,banner,OneTrust,MR,c.bing.com,,,,6 days,,,,,"Declared, not set",c.bing.com,This domain is owned by Microsoft - it is the site for the search engine Bing.
+Targeting Cookies,banner,OneTrust,SRM_B,c.bing.com,,,,389 days,,,,,"Declared, not set",c.bing.com,This domain is owned by Mircosoft - it is the site for the search engine Bing.
+Targeting Cookies,banner,OneTrust,MUIDB,c.bing.com,,,,390 days,,,,,"Declared, not set",c.bing.com,This domain is owned by Mircosoft - it is the site for the search engine Bing.
+Targeting Cookies,banner,OneTrust,ANONCHK,c.bing.com,,,,0 days,,,,,"Declared, not set",c.bing.com,This domain is owned by Mircosoft - it is the site for the search engine Bing.
+Targeting Cookies,banner,OneTrust,dyn_u,dyntrk.com,,,,365 days,,,,,"Declared, not set",dyntrk.com,
+Targeting Cookies,banner,OneTrust,cct,adscale.de,,,,362 days,,,,,"Declared, not set",adscale.de,"This domain is owned by Adscale, a German online advertising business."
+Targeting Cookies,banner,OneTrust,bku,.bluekai.com,,,,179 days,,,,,"Declared, not set",.bluekai.com,This domain is owned by Blue Kai. The main business activity is: Advertising/Audience Targeting
+Targeting Cookies,banner,OneTrust,_ttp,tiktok.com,,,,389 days,,,,,"Declared, not set",tiktok.com,"TikTok is a social media platform owned by ByteDance, known for short-form video sharing. The service is used to create and share videos, and it utilizes cookies for various purposes including advertising and analytics."
+Targeting Cookies,banner,OneTrust,ssid,springserve.com,,,,30 days,,,,,"Declared, not set",springserve.com,
+Targeting Cookies,banner,OneTrust,sst,springserve.com,,,,0 days,,,,,"Declared, not set",springserve.com,
+Targeting Cookies,banner,OneTrust,am-uid,admixer.net,,,,730 days,,,,,"Declared, not set",admixer.net,This domain is owned by Pubmatic. It operates an advertising exchange platform where online publishers can sell targeted advertising space to media buyers using real time bidding.
+Targeting Cookies,banner,OneTrust,receive-cookie-deprecation,doubleclick.net,,,,179 days,,,,,"Declared, not set",doubleclick.net,This domain is owned by Doubleclick (Google). The main business activity is: Doubleclick is Googles real time bidding advertising exchange
+Targeting Cookies,banner,OneTrust,test_cookie,doubleclick.net,,,,0 days,,,,,"Declared, not set",doubleclick.net,This domain is owned by Doubleclick (Google). The main business activity is: Doubleclick is Googles real time bidding advertising exchange
+Targeting Cookies,banner,OneTrust,dmvk,dailymotion.com,,,,Session,,,,,"Declared, not set",dailymotion.com,This domain is owned by Daily Motion. The main business activity is: Video/Advertising
+Targeting Cookies,banner,OneTrust,ts,dailymotion.com,,,,395 days,,,,,"Declared, not set",dailymotion.com,This domain is owned by Daily Motion. The main business activity is: Video/Advertising
+Targeting Cookies,banner,OneTrust,v1st,dailymotion.com,,,,395 days,,,,,"Declared, not set",dailymotion.com,This domain is owned by Daily Motion. The main business activity is: Video/Advertising
+Targeting Cookies,banner,OneTrust,cm1,volvelle.tech,,,,0 days,,,,,"Declared, not set",volvelle.tech,
+Targeting Cookies,banner,OneTrust,_gldnthrd,partypoker.com,,,,30 days,,,,,"Declared, not set",partypoker.com,"This domain is associated with PartyPoker, an online gambling platform that offers poker games and tournaments, as well as casino games and betting services."
+Targeting Cookies,banner,OneTrust,HAPLB5S,go.sonobi.com,,,,Session,,,,,"Declared, not set",go.sonobi.com,"This domains is owned by Sonobi, an automated audience buying and selling platform for online advertising."
+Targeting Cookies,banner,OneTrust,__uir_bw,go.sonobi.com,,,,1 days,,,,,"Declared, not set",go.sonobi.com,"This domains is owned by Sonobi, an automated audience buying and selling platform for online advertising."
+Targeting Cookies,banner,OneTrust,__uin_bw,go.sonobi.com,,,,33 days,,,,,"Declared, not set",go.sonobi.com,"This domains is owned by Sonobi, an automated audience buying and selling platform for online advertising."
+Targeting Cookies,banner,OneTrust,__uis,go.sonobi.com,,,,30 days,,,,,"Declared, not set",go.sonobi.com,"This domains is owned by Sonobi, an automated audience buying and selling platform for online advertising."
+Targeting Cookies,banner,OneTrust,kndctr_6B47D0245A26653C0A495CDC_AdobeOrg_consent,scmedia.itsfogo.com,,,,0 days,,,,,"Declared, not set",scmedia.itsfogo.com,
+Targeting Cookies,banner,OneTrust,mboxSession,tt.omtrdc.net,,,,0 days,,,,,"Declared, not set",tt.omtrdc.net,"Adobe Target -  this cookie helps  run tests on websites to see which menus, links, content and banners work the best. 
+"
+Targeting Cookies,banner,OneTrust,mboxPC,tt.omtrdc.net,,,,0 days,,,,,"Declared, not set",tt.omtrdc.net,"Adobe Target -  this cookie helps  run tests on websites to see which menus, links, content and banners work the best. 
+"
+Targeting Cookies,banner,OneTrust,C,adform.net,,,,30 days,,,,,"Declared, not set",adform.net,This domain is owned by Adform. The main business activity is: Real time bidding for display advertising to targeted audiences.
+Targeting Cookies,banner,OneTrust,uid,adform.net,,,,59 days,,,,,"Declared, not set",adform.net,This domain is owned by Adform. The main business activity is: Real time bidding for display advertising to targeted audiences.
+Targeting Cookies,banner,OneTrust,csrftoken,instagram.com,,,,399 days,,,,,"Declared, not set",instagram.com,"Instagram is a social networking service owned by Facebook, Inc. It's designed for sharing photos and videos from a smartphone. The service also uses cookies for various purposes, including analytics, personalization, and advertising."
+Targeting Cookies,banner,OneTrust,dpm,dpm.demdex.net,,,,179 days,,,,,"Declared, not set",dpm.demdex.net,This domain is owned by Adobe Audience Manager. The main business activity is online profiling for targeted marketing.
+Targeting Cookies,banner,OneTrust,_tq_id.TV,collector-1749.tvsquared.com,,,,730 days,,,,,"Declared, not set",collector-1749.tvsquared.com,_tq_id.TV
+Targeting Cookies,banner,OneTrust,_tq_id.TV-81275409-1.4692,collector-1749.tvsquared.com,,,,714 days,,,,,"Declared, not set",collector-1749.tvsquared.com,_tq_id.TV
+Targeting Cookies,banner,OneTrust,_tv_uid,collector-1749.tvsquared.com,,,,730 days,,,,,"Declared, not set",collector-1749.tvsquared.com,
+Targeting Cookies,banner,OneTrust,_uid,fwmrm.net,,,,179 days,,,,,"Declared, not set",fwmrm.net,"This domain is owned by Freewheel Media, a USA based company specialising in online video advertising."
+Targeting Cookies,banner,OneTrust,rud,rfihub.com,,,,389 days,,,,,"Declared, not set",rfihub.com,This domain is owned by Rocketfuel. The main business activity is: Advertising
+Targeting Cookies,banner,OneTrust,ruds,rfihub.com,,,,Session,,,,,"Declared, not set",rfihub.com,This domain is owned by Rocketfuel. The main business activity is: Advertising
+Targeting Cookies,banner,OneTrust,eud,rfihub.com,,,,389 days,,,,,"Declared, not set",rfihub.com,This domain is owned by Rocketfuel. The main business activity is: Advertising
+Targeting Cookies,banner,OneTrust,cmd,rfihub.com,,,,389 days,,,,,"Declared, not set",rfihub.com,This domain is owned by Rocketfuel. The main business activity is: Advertising
+Targeting Cookies,banner,OneTrust,PugT,pubmatic.com,,,,29 days,,,,,"Declared, not set",pubmatic.com,This domain is owned by Pubmatic. It operates an advertising exchange platform where online publishers can sell targeted advertising space to media buyers using real time bidding.
+Targeting Cookies,banner,OneTrust,PUBMDCID,pubmatic.com,,,,90 days,,,,,"Declared, not set",pubmatic.com,This domain is owned by Pubmatic. It operates an advertising exchange platform where online publishers can sell targeted advertising space to media buyers using real time bidding.
+Targeting Cookies,banner,OneTrust,sc_at,snapchat.com,,,,389 days,,,,,"Declared, not set",snapchat.com,Cookie associated with embedding content from Snapchat.
+Targeting Cookies,banner,OneTrust,IDSYNC,analytics.yahoo.com,,,,366 days,,,,,"Declared, not set",analytics.yahoo.com,"This domain is owned by Yahoo Inc. whose main business model is online advertising.  Although this domain is associated with Yahoo's web analytics service, because these are third party cookies they can allow Yahoo, in combination with other cookies set, to collect data for targeted advertising purposes."
+Targeting Cookies,banner,OneTrust,vis,gettyimages.com,,,,0 days,,,,,"Declared, not set",gettyimages.com,
+Targeting Cookies,banner,OneTrust,highScore,creative.ladbrokescoral.com,,,,365 days,,,,,"Declared, not set",creative.ladbrokescoral.com,
+Targeting Cookies,banner,OneTrust,fiTrackingDomainParams,secure.firstimpression.io,,,,30 days,,,,,"Declared, not set",secure.firstimpression.io,
+Targeting Cookies,banner,OneTrust,fitrack_0,secure.firstimpression.io,,,,30 days,,,,,"Declared, not set",secure.firstimpression.io,
+Performance Cookies,banner,OneTrust,_ga_xxxxxxxxxx,help.ladbrokes.com,,,,Session,,,,,"Declared, not set",help.ladbrokes.com,NAUsed by Google Analytics to identify and track an individual session with your device.
+Performance Cookies,banner,OneTrust,ADRUM_xxxx,hydra.prod.ladbrokes.com,,,,0 days,,,,,"Declared, not set",hydra.prod.ladbrokes.com,This cookie name is associated with AppDynamics which is used to measure performance.
+Performance Cookies,banner,OneTrust,trackerId,www.ladbrokes.com,,,,Session,,,,,"Declared, not set",www.ladbrokes.com,This cookie name is associated with Google Analytics which is used to track user interactions by assigning a unique ID that is used for analytics purposes.
+Performance Cookies,banner,OneTrust,_ga,help.ladbrokes.com,,,,Session,,,,,"Declared, not set",help.ladbrokes.com,"This cookie name is associated with Google Universal Analytics - which is a significant update to Google&#39;s more commonly used analytics service. This cookie is used to distinguish unique users by assigning a randomly generated number as a client identifier. It is included in each page request in a site and used to calculate visitor, session and campaign data for the sites analytics reports.  By default it is set to expire after 2 years, although this is customisable by website owners. For more information about Google&#39;s processing of your personal data, please consult Google&#39;s <a h"
+Performance Cookies,banner,OneTrust,_ldId,ladbrokes.com,,,,23 days,,,,,"Declared, not set",ladbrokes.com,
+Performance Cookies,banner,OneTrust,medallia-random-id,ladbrokes.com,,,,Session,,,,,"Declared, not set",ladbrokes.com,
+Performance Cookies,banner,OneTrust,vn-ld-session,ladbrokes.com,,,,13 days,,,,,"Declared, not set",ladbrokes.com,
+Performance Cookies,banner,OneTrust,trc.cid,ladbrokes.com,,,,399 days,,,,,"Declared, not set",ladbrokes.com,
+Performance Cookies,banner,OneTrust,_hjSessionUser_xxxxxx,ladbrokes.com,,,,364 days,,,,,"Declared, not set",ladbrokes.com,"Hotjar cookie that is set when a user first lands on a page with the Hotjar script. It is used to persist the Hotjar User ID, unique to that site on the browser. This ensures that behavior in subsequent visits to the same site will be attributed to the same user ID."
+Performance Cookies,banner,OneTrust,_hjSession_xxxxxx,ladbrokes.com,,,,0 days,,,,,"Declared, not set",ladbrokes.com,A cookie that holds the current session data. This ensues that subsequent requests within the session window will be attributed to the same Hotjar session.
+Performance Cookies,banner,OneTrust,_gid,ladbrokes.com,,,,0 days,,,,,"Declared, not set",ladbrokes.com,This cookie name is associated with Google Universal Analytics. This appears to be a new cookie and as of Spring 2017 no information is available from Google.  It appears to store and update a unique value for each page visited._gid
+Performance Cookies,banner,OneTrust,_clsk,sports.ladbrokes.com,,,,0 days,,,,,"Declared, not set",sports.ladbrokes.com,Used by Microsoft Clarity to connect multiple page views by a user into a single Clarity session recording.
+Performance Cookies,banner,OneTrust,_uetvid,myaccount.ladbrokes.com,,,,389 days,,,,,"Declared, not set",myaccount.ladbrokes.com,This is a cookie utilised by Microsoft Bing Ads and is a tracking cookie. It allows us to engage with a user that has previously visited our website.
+Performance Cookies,banner,OneTrust,_hjTLDTest,ladbrokes.com,,,,Session,,,,,"Declared, not set",ladbrokes.com,"When the Hotjar script executes we try to determine the most generic cookie path we should use, instead of the page hostname. This is done so that cookies can be shared across subdomains (where applicable). To determine this, we try to store the _hjTLDTest cookie for different URL substring alternatives until it fails. After this check, the cookie is removed."
+Performance Cookies,banner,OneTrust,__adal_ses,ladbrokes.com,,,,0 days,,,,,"Declared, not set",ladbrokes.com,"This cookie name is associated with Adalyser which is used to determine whether there is an active session and which conversions have taken place in this session to prevent duplicates, stores a list of events in this session.__adal_root_domain_test_nnnnnnnnnnnnn"
+Performance Cookies,banner,OneTrust,_gclxxxx,ladbrokes.com,,,,90 days,,,,,"Declared, not set",ladbrokes.com,Google conversion tracking cookie
+Performance Cookies,banner,OneTrust,raw_email,ladbrokes.com,,,,30 days,,,,,"Declared, not set",ladbrokes.com,
+Performance Cookies,banner,OneTrust,_gat_UA-119762211-2,ladbrokes.com,,,,0 days,,,,,"Declared, not set",ladbrokes.com,
+Performance Cookies,banner,OneTrust,_hjSessionUser_2769941,ladbrokes.com,,,,Session,,,,,"Declared, not set",ladbrokes.com,
+Performance Cookies,banner,OneTrust,_gaexp_rc,ladbrokes.com,,,,365 days,,,,,"Declared, not set",ladbrokes.com,
+Performance Cookies,banner,OneTrust,QuantumMetricSessionID,ladbrokes.com,,,,Session,,,,,"Declared, not set",ladbrokes.com,
+Performance Cookies,banner,OneTrust,_gcl_aw,ladbrokes.com,,,,365 days,,,,,"Declared, not set",ladbrokes.com,Used by Google AdWords for experimenting with advertisement efficiency across websites using their services
+Performance Cookies,banner,OneTrust,__mp_opt_in_out_xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx,ladbrokes.com,,,,0 days,,,,,"Declared, not set",ladbrokes.com,
+Performance Cookies,banner,OneTrust,mp_6744108616895315dfc9accb7a1f3203_mixpanel,ladbrokes.com,,,,0 days,,,,,"Declared, not set",ladbrokes.com,
+Performance Cookies,banner,OneTrust,raw_mobile,ladbrokes.com,,,,30 days,,,,,"Declared, not set",ladbrokes.com,
+Performance Cookies,banner,OneTrust,_hjIncludedInPageviewSample,ladbrokes.com,,,,0 days,,,,,"Declared, not set",ladbrokes.com,This cookie is set to let Hotjar know whether that visitor is included in the data sampling defined by your site's pageview limit.
+Performance Cookies,banner,OneTrust,mp_xxxxxxx_mixpanel,ladbrokes.com,,,,0 days,,,,,"Declared, not set",ladbrokes.com,
+Performance Cookies,banner,OneTrust,trackingRefbet,ladbrokes.com,,,,365 days,,,,,"Declared, not set",ladbrokes.com,
+Performance Cookies,banner,OneTrust,LD_GA,ladbrokes.com,,,,30 days,,,,,"Declared, not set",ladbrokes.com,
+Performance Cookies,banner,OneTrust,md_isSurveySubmittedInSession,ladbrokes.com,,,,365 days,,,,,"Declared, not set",ladbrokes.com,
+Performance Cookies,banner,OneTrust,_opt_awkid,ladbrokes.com,,,,365 days,,,,,"Declared, not set",ladbrokes.com,
+Performance Cookies,banner,OneTrust,DSID,ladbrokes.com,,,,0 days,,,,,"Declared, not set",ladbrokes.com,This cookie is set to note your specific user identity. It contains a hashed/encrypted unique ID.
+Performance Cookies,banner,OneTrust,_hjIncludedInSessionSample,ladbrokes.com,,,,0 days,,,,,"Declared, not set",ladbrokes.com,This cookie is set to let Hotjar know whether that visitor is included in the data sampling defined by your site's daily session limit.
+Performance Cookies,banner,OneTrust,__utmv,ladbrokes.com,,,,0 days,,,,,"Declared, not set",ladbrokes.com,"This is an optional addtional cookie set by the Google Analytics service which enables website owners to track visitor behaviour and measure site performance. This cookie is used when site owners create custom visitor-level variables for customising what can be measured. The cookie is updated every time data is sent to Google Analytics. It has a default lifespan of two years, although this can be customised by site owners."
+Performance Cookies,banner,OneTrust,_opt_utmc,ladbrokes.com,,,,365 days,,,,,"Declared, not set",ladbrokes.com,
+Performance Cookies,banner,OneTrust,_gat_UA-34246470-4,ladbrokes.com,,,,0 days,,,,,"Declared, not set",ladbrokes.com,
+Performance Cookies,banner,OneTrust,_gat_xxxxxxxxxxxxxxxxxxxxxxxxxx,ladbrokes.com,,,,0 days,,,,,"Declared, not set",ladbrokes.com,
+Performance Cookies,banner,OneTrust,_hjid,ladbrokes.com,,,,Session,,,,,"Declared, not set",ladbrokes.com,
+Performance Cookies,banner,OneTrust,FLC,ladbrokes.com,,,,365 days,,,,,"Declared, not set",ladbrokes.com,
+Performance Cookies,banner,OneTrust,AMP_TOKEN,ladbrokes.com,,,,365 days,,,,,"Declared, not set",ladbrokes.com,"This cookie name is associated with Google Universal Analytics - which is a significant update to Google's more commonly used analytics service. This cookie contains a token that can be used to retrieve a Client ID from AMP Client ID service. Other possible values indicate opt-out, inflight request or an error retrieving a Client ID from AMP Client ID service."
+Performance Cookies,banner,OneTrust,_gat_UA-174640404-21,ladbrokes.com,,,,0 days,,,,,"Declared, not set",ladbrokes.com,
+Performance Cookies,banner,OneTrust,_hjAbsoluteSessionInProgress,ladbrokes.com,,,,0 days,,,,,"Declared, not set",ladbrokes.com,
+Performance Cookies,banner,OneTrust,md-hcc-chat-visited,ladbrokes.com,,,,365 days,,,,,"Declared, not set",ladbrokes.com,
+Performance Cookies,banner,OneTrust,gvc_expt,ladbrokes.com,,,,Session,,,,,"Declared, not set",ladbrokes.com,
+Performance Cookies,banner,OneTrust,GA_OPT_OUT,ladbrokes.com,,,,365 days,,,,,"Declared, not set",ladbrokes.com,
+Performance Cookies,banner,OneTrust,_my_hashed_mobile,ladbrokes.com,,,,30 days,,,,,"Declared, not set",ladbrokes.com,
+Performance Cookies,banner,OneTrust,_opt_awcid,ladbrokes.com,,,,365 days,,,,,"Declared, not set",ladbrokes.com,
+Performance Cookies,banner,OneTrust,_hjIncludedInSample,ladbrokes.com,,,,Session,,,,,"Declared, not set",ladbrokes.com,"This cookie is associated with web analytics functionality and services from Hot Jar, a Malta based company. It uniquely identifies a visitor during a single browser session and indicates they are included in an audience sample."
+Performance Cookies,banner,OneTrust,ztestcladbrokes.com,ladbrokes.com,,,,364 days,,,,,"Declared, not set",ladbrokes.com,
+Performance Cookies,banner,OneTrust,ztestc,bingo.ladbrokes.com,,,,Session,,,,,"Declared, not set",bingo.ladbrokes.com,
+Performance Cookies,banner,OneTrust,md-visited-days,ladbrokes.com,,,,364 days,,,,,"Declared, not set",ladbrokes.com,
+Performance Cookies,banner,OneTrust,_ga_18EHCK2DXG,ladbrokes.com,,,,30 days,,,,,"Declared, not set",ladbrokes.com,
+Performance Cookies,banner,OneTrust,_gat_UA-XXXXXX-X,ladbrokes.com,,,,0 days,,,,,"Declared, not set",ladbrokes.com,Google Analytics Cookies
+Performance Cookies,banner,OneTrust,idp_expires,ladbrokes.com,,,,364 days,,,,,"Declared, not set",ladbrokes.com,
+Performance Cookies,banner,OneTrust,_gaexp,ladbrokes.com,,,,365 days,,,,,"Declared, not set",ladbrokes.com,Used to determine a user's inclusion in an experiment and the expiry of experiments a user has been included in.
+Performance Cookies,banner,OneTrust,_gat_gtag_,ladbrokes.com,,,,0 days,,,,,"Declared, not set",ladbrokes.com,
+Performance Cookies,banner,OneTrust,_gac_,ladbrokes.com,,,,365 days,,,,,"Declared, not set",ladbrokes.com,
+Performance Cookies,banner,OneTrust,cid,ladbrokes.com,,,,0 days,,,,,"Declared, not set",ladbrokes.com,
+Performance Cookies,banner,OneTrust,ABT2998,ladbrokes.com,,,,364 days,,,,,"Declared, not set",ladbrokes.com,
+Performance Cookies,banner,OneTrust,QuantumMetricUserID,ladbrokes.com,,,,365 days,,,,,"Declared, not set",ladbrokes.com,
+Performance Cookies,banner,OneTrust,_gat_UA-25272412-41,ladbrokes.com,,,,0 days,,,,,"Declared, not set",ladbrokes.com,
+Performance Cookies,banner,OneTrust,_ga_JFPPMRT1BK,ladbrokes.com,,,,30 days,,,,,"Declared, not set",ladbrokes.com,
+Performance Cookies,banner,OneTrust,pm_sess_NNN,ladbrokes.com,,,,365 days,,,,,"Declared, not set",ladbrokes.com,
+Performance Cookies,banner,OneTrust,FPID,ladbrokes.com,,,,365 days,,,,,"Declared, not set",ladbrokes.com,
+Performance Cookies,banner,OneTrust,_gat_UA-25272412-16,ladbrokes.com,,,,0 days,,,,,"Declared, not set",ladbrokes.com,
+Performance Cookies,banner,OneTrust,ar_debug,ladbrokes.com,,,,30 days,,,,,"Declared, not set",ladbrokes.com,
+Performance Cookies,banner,OneTrust,_my_hashed_email,ladbrokes.com,,,,30 days,,,,,"Declared, not set",ladbrokes.com,
+Performance Cookies,banner,OneTrust,IDP,ladbrokes.com,,,,364 days,,,,,"Declared, not set",ladbrokes.com,
+Performance Cookies,banner,OneTrust,_opt_awmid,ladbrokes.com,,,,365 days,,,,,"Declared, not set",ladbrokes.com,
+Performance Cookies,banner,OneTrust,md-reg-start-visited,ladbrokes.com,,,,365 days,,,,,"Declared, not set",ladbrokes.com,
+Performance Cookies,banner,OneTrust,_opt_awgid,ladbrokes.com,,,,365 days,,,,,"Declared, not set",ladbrokes.com,
+Performance Cookies,banner,OneTrust,AEC,ladbrokes.com,,,,30 days,,,,,"Declared, not set",ladbrokes.com,
+Performance Cookies,banner,OneTrust,qb_gs_count,ladbrokes.com,,,,365 days,,,,,"Declared, not set",ladbrokes.com,
+Performance Cookies,banner,OneTrust,pm_sess,ladbrokes.com,,,,365 days,,,,,"Declared, not set",ladbrokes.com,
+Performance Cookies,banner,OneTrust,_gat_UA-,ladbrokes.com,,,,0 days,,,,,"Declared, not set",ladbrokes.com,
+Performance Cookies,banner,OneTrust,_hjSessionUser_2779714,ladbrokes.com,,,,Session,,,,,"Declared, not set",ladbrokes.com,
+Performance Cookies,banner,OneTrust,PAIDCONTENT,ladbrokes.com,,,,365 days,,,,,"Declared, not set",ladbrokes.com,
+Performance Cookies,banner,OneTrust,_gat_UA-nnnnnnn-nn,ladbrokes.com,,,,0 days,,,,,"Declared, not set",ladbrokes.com,
+Performance Cookies,banner,OneTrust,_ga-ss,ladbrokes.com,,,,Session,,,,,"Declared, not set",ladbrokes.com,
+Performance Cookies,banner,OneTrust,_gat_UA-34246470-6,ladbrokes.com,,,,0 days,,,,,"Declared, not set",ladbrokes.com,
+Performance Cookies,banner,OneTrust,gvc,www.dropbox.com,,,,1825 days,,,,,"Declared, not set",www.dropbox.com,
+Performance Cookies,banner,OneTrust,qb_gs_count,s.go-mpulse.net,,,,365 days,,,,,"Declared, not set",s.go-mpulse.net,
+Performance Cookies,banner,OneTrust,_ga_xxxxxxxxxx,sporcle.com,,,,365 days,,,,,"Declared, not set",sporcle.com,
+Performance Cookies,banner,OneTrust,_ga,sporcle.com,,,,365 days,,,,,"Declared, not set",sporcle.com,"This cookie name is associated with Google Universal Analytics - which is a significant update to Google's more commonly used analytics service. This cookie is used to distinguish unique users by assigning a randomly generated number as a client identifier. It is included in each page request in a site and used to calculate visitor, session and campaign data for the sites analytics reports.  By default it is set to expire after 2 years, although this is customisable by website owners."
+Performance Cookies,banner,OneTrust,mp_xxxxxxx_mixpanel,cdn.mxpnl.com,,,,0 days,,,,,"Declared, not set",cdn.mxpnl.com,Used to identify individual users. This tool is used to measure site performance and usage patterns
+Performance Cookies,banner,OneTrust,ar_debug,region1.google-analytics.com,,,,89 days,,,,,"Declared, not set",region1.google-analytics.com,
+Performance Cookies,banner,OneTrust,___utmvmIkulfLk,atsc.activetrail.com,,,,0 days,,,,,"Declared, not set",atsc.activetrail.com,
+Performance Cookies,banner,OneTrust,___utmvaIkulfLk,atsc.activetrail.com,,,,0 days,,,,,"Declared, not set",atsc.activetrail.com,
+Performance Cookies,banner,OneTrust,___utmvmtYulfLk,atsc.activetrail.com,,,,0 days,,,,,"Declared, not set",atsc.activetrail.com,
+Performance Cookies,banner,OneTrust,___utmvatYulfLk,atsc.activetrail.com,,,,0 days,,,,,"Declared, not set",atsc.activetrail.com,
+Performance Cookies,banner,OneTrust,___utmvbIkulfLk,atsc.activetrail.com,,,,0 days,,,,,"Declared, not set",atsc.activetrail.com,
+Performance Cookies,banner,OneTrust,___utmvbtYulfLk,atsc.activetrail.com,,,,0 days,,,,,"Declared, not set",atsc.activetrail.com,
+Performance Cookies,banner,OneTrust,qb_gs_count,static.goqubit.com,,,,365 days,,,,,"Declared, not set",static.goqubit.com,
+Performance Cookies,banner,OneTrust,tuuid_lu,ads.converge-digital.com,,,,730 days,,,,,"Declared, not set",ads.converge-digital.com,
+Performance Cookies,banner,OneTrust,tuuid,ads.converge-digital.com,,,,730 days,,,,,"Declared, not set",ads.converge-digital.com,
+Performance Cookies,banner,OneTrust,__utmc,vine.co,,,,Session,,,,,"Declared, not set",vine.co,
+Performance Cookies,banner,OneTrust,__utmb,vine.co,,,,0 days,,,,,"Declared, not set",vine.co,
+Performance Cookies,banner,OneTrust,__utmt,vine.co,,,,0 days,,,,,"Declared, not set",vine.co,
+Performance Cookies,banner,OneTrust,__utma,vine.co,,,,0 days,,,,,"Declared, not set",vine.co,
+Performance Cookies,banner,OneTrust,__utmz,vine.co,,,,182 days,,,,,"Declared, not set",vine.co,
+Performance Cookies,banner,OneTrust,mics_lts,mediarithmics.com,,,,365 days,,,,,"Declared, not set",mediarithmics.com,"This domain is associated with a French company that provides a data marketing platform, including data management, analytics, and programmatic advertising services."
+Performance Cookies,banner,OneTrust,mics_uaid,mediarithmics.com,,,,365 days,,,,,"Declared, not set",mediarithmics.com,"This domain is associated with a French company that provides a data marketing platform, including data management, analytics, and programmatic advertising services."
+Performance Cookies,banner,OneTrust,mics_vid,mediarithmics.com,,,,365 days,,,,,"Declared, not set",mediarithmics.com,"This domain is associated with a French company that provides a data marketing platform, including data management, analytics, and programmatic advertising services."
+Performance Cookies,banner,OneTrust,_ga_xxxxxxxxxx,www.googletagmanager.com,,,,0 days,,,,,"Declared, not set",www.googletagmanager.com,Used by Google Analytics to identify and track an individual session with your device.
+Performance Cookies,banner,OneTrust,mp_xxxxxxx_mixpanel,www.googletagmanager.com,,,,0 days,,,,,"Declared, not set",www.googletagmanager.com,Used to identify individual users. This tool is used to measure site performance and usage patterns
+Performance Cookies,banner,OneTrust,tuuid,tech.convergd.com,,,,730 days,,,,,"Declared, not set",tech.convergd.com,This cookie is mainly set by bidswitch.net to make advertising messages more relevant to the website visitor.
+Performance Cookies,banner,OneTrust,tuuid_lu,tech.convergd.com,,,,730 days,,,,,"Declared, not set",tech.convergd.com,"This cookie is usually provided by bidswitch.net and is used for advertising purposes.
+"
+Performance Cookies,banner,OneTrust,sp,spcollector.itsfogo.com,,,,364 days,,,,,"Declared, not set",spcollector.itsfogo.com,This cookie is associated with Eventbrite and is used to deliver content tailored to the end user's interests and improve content creation. This cookie is also used for event-booking purposes.
+Performance Cookies,banner,OneTrust,_hjIncludedInSessionSample,script.hotjar.com,,,,0 days,,,,,"Declared, not set",script.hotjar.com,
+Performance Cookies,banner,OneTrust,_hjIncludedInPageviewSample,script.hotjar.com,,,,0 days,,,,,"Declared, not set",script.hotjar.com,
+Performance Cookies,banner,OneTrust,_hjCachedUserAttributes,script.hotjar.com,,,,0 days,,,,,"Declared, not set",script.hotjar.com,"This cookie stores User Attributes which are sent through the Hotjar Identify API, whenever the user is not in the sample. These attributes will only be saved if the user interacts with a Hotjar Feedback tool."
+Performance Cookies,banner,OneTrust,IDE,doubleclick.net,,,,389 days,,,,,"Declared, not set",doubleclick.net,This domain is owned by Doubleclick (Google). The main business activity is: Doubleclick is Googles real time bidding advertising exchange
+Performance Cookies,banner,OneTrust,ar_debug,doubleclick.net,,,,29 days,,,,,"Declared, not set",doubleclick.net,This domain is owned by Doubleclick (Google). The main business activity is: Doubleclick is Googles real time bidding advertising exchange
+Performance Cookies,banner,OneTrust,kampyleInvitePresented,p.iivt.com,,,,0 days,,,,,"Declared, not set",p.iivt.com,This cookie name is associated with nebula-cdn.kampyle.com which is used to track if an invite has been presented to the user.
+Performance Cookies,banner,OneTrust,kampyleUserPercentile,p.iivt.com,,,,0 days,,,,,"Declared, not set",p.iivt.com,"This cookie name is associated with Medallia which is used to collect statistics on the user's visits to the website, such as the number of visits, average time spent on the website and what pages have been read. It stores a number between 0-100 to show the percentage of targeted users."
+Performance Cookies,banner,OneTrust,md_isSurveySubmittedInSession,p.iivt.com,,,,0 days,,,,,"Declared, not set",p.iivt.com,
+Performance Cookies,banner,OneTrust,id,yieldlab.net,,,,365 days,,,,,"Declared, not set",yieldlab.net,"This domain is owned by Yieldlab, a German based online advertising planform provider."
+Performance Cookies,banner,OneTrust,fi_utm,secure.firstimpression.io,,,,0 days,,,,,"Declared, not set",secure.firstimpression.io,
+Functional Cookies,banner,OneTrust,DAPROPS,www.ladbrokes.com,,,,0 days,,,,,"Declared, not set",www.ladbrokes.com,This cookie name is used to detect a visitor's device in order to provide accurate device help content.
+Functional Cookies,banner,OneTrust,lang,www.ladbrokes.com,,,,Session,,,,,"Declared, not set",www.ladbrokes.com,"There are many different types of cookies associated with this name, and a more detailed look at how it is used on a particular website is generally recommended.  However, in most cases it will likely be used to store language preferences, potentially to serve up content in the stored language."
+Functional Cookies,banner,OneTrust,hq,ladbrokes.com,,,,364 days,,,,,"Declared, not set",ladbrokes.com,
+Functional Cookies,banner,OneTrust,deviceTimeZoneId,ladbrokes.com,,,,365 days,,,,,"Declared, not set",ladbrokes.com,
+Functional Cookies,banner,OneTrust,_sp_root_domain_test_xxxxxxxxxxxxx,com,,,,Session,,,,,"Declared, not set",com,simplybusiness.co.uk
+Functional Cookies,banner,OneTrust,lpTestCookie,payments.ladbrokes.com,,,,Session,,,,,"Declared, not set",payments.ladbrokes.com,This cookie name is associated with the LivePerson chat sofware used to enable live chat on a website.  It is a pattern type cookie which uses a unique identifier for each page.  It appears to test whether or not the browser is set to accept first party cookies.
+Functional Cookies,banner,OneTrust,RetUser,ladbrokes.com,,,,30 days,,,,,"Declared, not set",ladbrokes.com,
+Functional Cookies,banner,OneTrust,shell#lang,ladbrokes.com,,,,Session,,,,,"Declared, not set",ladbrokes.com,
+Functional Cookies,banner,OneTrust,renderCtx,help.galabingo.com,,,,Session,,,,,"Declared, not set",help.galabingo.com,rXXXXXXXXXX
+Functional Cookies,banner,OneTrust,x_qtag_599050,d3c3cq33003psk.cloudfront.net,,,,0 days,,,,,"Declared, not set",d3c3cq33003psk.cloudfront.net,
+Functional Cookies,banner,OneTrust,tq,ladbrokes.com,,,,Session,,,,,"Declared, not set",ladbrokes.com,
+Functional Cookies,banner,OneTrust,kampyleInvitePresented,ladbrokes.com,,,,365 days,,,,,"Declared, not set",ladbrokes.com,
+Functional Cookies,banner,OneTrust,kampyleUserSessionsCount,ladbrokes.com,,,,365 days,,,,,"Declared, not set",ladbrokes.com,"This cookie is commonly associated with customer survey and feedback functionality on a website, using software from Kampyle Ltd"
+Functional Cookies,banner,OneTrust,poker.coral.co.uk,ladbrokes.com,,,,Session,,,,,"Declared, not set",ladbrokes.com,
+Functional Cookies,banner,OneTrust,kampyleUserSession,ladbrokes.com,,,,365 days,,,,,"Declared, not set",ladbrokes.com,"This cookie is commonly associated with customer survey and feedback functionality on a website, using software from Kampyle Ltd"
+Functional Cookies,banner,OneTrust,PCGameData,ladbrokes.com,,,,Session,,,,,"Declared, not set",ladbrokes.com,
+Functional Cookies,banner,OneTrust,liveagent_sid,d.la1-c2-frf.salesforceliveagent.com,,,,Session,,,,,"Declared, not set",d.la1-c2-frf.salesforceliveagent.com,"This cookie name is associated with technology from LiveAgent, which provides online chat and customer support functionality."
+Functional Cookies,banner,OneTrust,LPVID,ladbrokes.com,,,,365 days,,,,,"Declared, not set",ladbrokes.com,
+Functional Cookies,banner,OneTrust,_qsst_s,thegrid.ladbrokes.com,,,,Session,,,,,"Declared, not set",thegrid.ladbrokes.com,
+Functional Cookies,banner,OneTrust,_qst_s,ladbrokes.com,,,,349 days,,,,,"Declared, not set",ladbrokes.com,
+Functional Cookies,banner,OneTrust,kampyleSessionPageCounter,ladbrokes.com,,,,365 days,,,,,"Declared, not set",ladbrokes.com,"This cookie is commonly associated with customer survey and feedback functionality on a website, using software from Kampyle Ltd"
+Functional Cookies,banner,OneTrust,skipUserLanguage,ladbrokes.com,,,,365 days,,,,,"Declared, not set",ladbrokes.com,
+Functional Cookies,banner,OneTrust,kampyleUserPercentile,ladbrokes.com,,,,365 days,,,,,"Declared, not set",ladbrokes.com,
+Functional Cookies,banner,OneTrust,DomRetUser,promo.ladbrokes.com,,,,29 days,,,,,"Declared, not set",promo.ladbrokes.com,
+Functional Cookies,banner,OneTrust,SOURCE,ladbrokes.com,,,,30 days,,,,,"Declared, not set",ladbrokes.com,
+Functional Cookies,banner,OneTrust,Cookie ValueShow URL-decoded,ladbrokes.com,,,,1 days,,,,,"Declared, not set",ladbrokes.com,
+Functional Cookies,banner,OneTrust,SessionRetUser,ladbrokes.com,,,,30 days,,,,,"Declared, not set",ladbrokes.com,
+Functional Cookies,banner,OneTrust,cookietest,ladbrokes.com,,,,Session,,,,,"Declared, not set",ladbrokes.com,"Common cookie name could have a number of different origins.  Where this is first party and a session cookie, its most likely to do with checking to see if the browser is set to block or allow cookies."
+Functional Cookies,banner,OneTrust,kampyle_userid,ladbrokes.com,,,,365 days,,,,,"Declared, not set",ladbrokes.com,"This cookie is commonly associated with customer survey and feedback functionality on a website, using software from Kampyle Ltd."
+Functional Cookies,banner,OneTrust,__tld_test__,ladbrokes.com,,,,Session,,,,,"Declared, not set",ladbrokes.com,
+Functional Cookies,banner,OneTrust,_qst,ladbrokes.com,,,,365 days,,,,,"Declared, not set",ladbrokes.com,
+Functional Cookies,banner,OneTrust,lpTestCookiennnnnnnn,lptag.liveperson.net,,,,Session,,,,,"Declared, not set",lptag.liveperson.net,This cookie name is associated with the LivePerson chat sofware used to enable live chat on a website.  It is a pattern type cookie which uses a unique identifier for each page.  It appears to test whether or not the browser is set to accept first party cookies.
+Functional Cookies,banner,OneTrust,__cf_bm,partygaming.com,,,,0 days,,,,,"Declared, not set",partygaming.com,This is a CloudFoundry cookie
+Functional Cookies,banner,OneTrust,UID,sporcle.com,,,,Session,,,,,"Declared, not set",sporcle.com,"This domain is owned by Sporcle, Inc. which provides a platform for user-generated quizzes and trivia games on various topics, as well as hosting live trivia events and private events for educational institutions, companies, and other organizations."
+Functional Cookies,banner,OneTrust,spnus,sporcle.com,,,,29 days,,,,,"Declared, not set",sporcle.com,"This domain is owned by Sporcle, Inc. which provides a platform for user-generated quizzes and trivia games on various topics, as well as hosting live trivia events and private events for educational institutions, companies, and other organizations."
+Functional Cookies,banner,OneTrust,vuid,.vimeo.com,,,,729 days,,,,,"Declared, not set",.vimeo.com,This domain is owned by Vimeo. The main business activity is: Video Hosting/Sharing
+Functional Cookies,banner,OneTrust,cookietest,static.goqubit.com,,,,Session,,,,,"Declared, not set",static.goqubit.com,"Common cookie name could have a number of different origins.  Where this is first party and a session cookie, its most likely to do with checking to see if the browser is set to block or allow cookies."
+Functional Cookies,banner,OneTrust,pb-tracking-id,app.ex.co,,,,30 days,,,,,"Declared, not set",app.ex.co,
+Functional Cookies,banner,OneTrust,liveagent_vc,c.la1-c2-frf.salesforceliveagent.com,,,,3653 days,,,,,"Declared, not set",c.la1-c2-frf.salesforceliveagent.com,"This cookie name is associated with technology from LiveAgent, which provides online chat and customer support functionality."
+Functional Cookies,banner,OneTrust,eId,www.rnengage.com,,,,7 days,,,,,"Declared, not set",www.rnengage.com,
+Functional Cookies,banner,OneTrust,x_qtag_861679,d3c3cq33003psk.cloudfront.net,,,,0 days,,,,,"Declared, not set",d3c3cq33003psk.cloudfront.net,
+Functional Cookies,banner,OneTrust,MBG_TAB,d3c3cq33003psk.cloudfront.net,,,,Session,,,,,"Declared, not set",d3c3cq33003psk.cloudfront.net,
+Functional Cookies,banner,OneTrust,_qsst_s,d3c3cq33003psk.cloudfront.net,,,,Session,,,,,"Declared, not set",d3c3cq33003psk.cloudfront.net,
+Functional Cookies,banner,OneTrust,pb_utm,www.playbuzz.com,,,,0 days,,,,,"Declared, not set",www.playbuzz.com,"This domain is owned by Play Buzz, which allows website create interactive stories."
+Functional Cookies,banner,OneTrust,pblikehandler,www.playbuzz.com,,,,Session,,,,,"Declared, not set",www.playbuzz.com,"This domain is owned by Play Buzz, which allows website create interactive stories."
+Functional Cookies,banner,OneTrust,pb_analytics,www.playbuzz.com,,,,Session,,,,,"Declared, not set",www.playbuzz.com,"This domain is owned by Play Buzz, which allows website create interactive stories."
+Functional Cookies,banner,OneTrust,pb-tracking-id,www.playbuzz.com,,,,0 days,,,,,"Declared, not set",www.playbuzz.com,"This domain is owned by Play Buzz, which allows website create interactive stories."
+Functional Cookies,banner,OneTrust,SessionRetUser,partypoker.com,,,,29 days,,,,,"Declared, not set",partypoker.com,Used to track usage of the embedded video player.
+Functional Cookies,banner,OneTrust,RetUser,partypoker.com,,,,29 days,,,,,"Declared, not set",partypoker.com,Used to track usage of the embedded video player.
+Functional Cookies,banner,OneTrust,SOURCE,partypoker.com,,,,29 days,,,,,"Declared, not set",partypoker.com,"This domain is associated with PartyPoker, an online gambling platform that offers poker games and tournaments, as well as casino games and betting services."
+Functional Cookies,banner,OneTrust,kampyleUserSessionsCount,p.iivt.com,,,,365 days,,,,,"Declared, not set",p.iivt.com,
+Functional Cookies,banner,OneTrust,kampyle_userid,p.iivt.com,,,,365 days,,,,,"Declared, not set",p.iivt.com,"This cookie is commonly associated with customer survey and feedback functionality on a website, using software from Kampyle Ltd."
+Functional Cookies,banner,OneTrust,kampyleUserSession,p.iivt.com,,,,365 days,,,,,"Declared, not set",p.iivt.com,
+Functional Cookies,banner,OneTrust,ONSITE_SESSION_TAB_XXXXXXXXXX,p.iivt.com,,,,0 days,,,,,"Declared, not set",p.iivt.com,These cookies help analyse how visitors engage with our Websites and to make improvements to your experience. They collect information on page visits and content viewed so we understand what is most important to you. If you are logged in this information may be added to a profile that helps personalise your visit to the site. If you do not allow these cookies your experience may be less relevant to you.
+Functional Cookies,banner,OneTrust,kampyleSessionPageCounter,p.iivt.com,,,,365 days,,,,,"Declared, not set",p.iivt.com,
+Functional Cookies,banner,OneTrust,ONSITE_SESSION_TAB_XXXXXXX,p.iivt.com,,,,362 days,,,,,"Declared, not set",p.iivt.com,These cookies help analyse how visitors engage with our Websites and to make improvements to your experience. They collect information on page visits and content viewed so we understand what is most important to you. If you are logged in this information may be added to a profile that helps personalise your visit to the site. If you do not allow these cookies your experience may be less relevant to you.
+Functional Cookies,banner,OneTrust,lpTestCookie,lpcdn.lpsnmedia.net,,,,Session,,,,,"Declared, not set",lpcdn.lpsnmedia.net,This cookie name is associated with the LivePerson chat sofware used to enable live chat on a website.  It is a pattern type cookie which uses a unique identifier for each page.  It appears to test whether or not the browser is set to accept first party cookies.
+Functional Cookies,banner,OneTrust,LPVisitorID,lo.v.liveperson.net,,,,730 days,,,,,"Declared, not set",lo.v.liveperson.net,This domain is owned by LivePerson. The main business activity is: Online Chat/Customer Data
+Functional Cookies,banner,OneTrust,LPSessionID,lo.v.liveperson.net,,,,Session,,,,,"Declared, not set",lo.v.liveperson.net,This domain is owned by LivePerson. The main business activity is: Online Chat/Customer Data
+Functional Cookies,banner,OneTrust,_cfuvid,embed.ly,,,,Session,,,,,"Declared, not set",embed.ly,"This domain is owned by Embedly which provides tools for embedding rich media into websites and apps, including analytics to understand and grow audiences."

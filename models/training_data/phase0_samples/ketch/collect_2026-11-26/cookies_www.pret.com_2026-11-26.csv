@@ -1,0 +1,100 @@
+category,categorySource,cmp,name,domain,path,party,expires,declaredDuration,httpOnly,secure,sameSite,partitioned,status,provider,description
+Strictly Necessary,banner,Ketch,_swb,.pret.com,/,First party,400.00 days,399 days,false,true,none,false,Declared & set,,Ketch
+Strictly Necessary,banner,Ketch,_ketch_consent_v1_,.pret.com,/,First party,400.00 days,399 days,false,true,none,false,Declared & set,,Ketch
+Performance,banner,Ketch,_ga,.pret.com,/,First party,400.00 days,400 days,false,false,unspecified,false,Declared & set,,Google Analytics
+Targeting,banner,Ketch,_gcl_au,.pret.com,/,First party,90.00 days,89 days,false,false,unspecified,false,Declared & set,,Google Ads
+Strictly Necessary,banner,Ketch,pret-session-id,www.pret.com,/,First party,0.02 days,,false,true,strict,false,Declared & set,,
+Strictly Necessary,banner,Ketch,usprivacy,.pret.com,/,First party,30.00 days,29 days,false,true,none,false,Declared & set,,IAB Tech Lab
+Strictly Necessary,banner,Ketch,us_privacy,.pret.com,/,First party,30.00 days,29 days,false,true,none,false,Declared & set,,IAB Tech Lab
+Targeting,banner,Ketch,_ttp,.tiktok.com,/,Third party,390.00 days,391 days,false,true,none,false,Declared & set,,Tiktok Ads
+Strictly Necessary,banner,Ketch,_tt_enable_cookie,.pret.com,/,First party,390.00 days,389 days,false,false,unspecified,false,Declared & set,,Tiktok Ads
+Targeting,banner,Ketch,_ttp,.pret.com,/,First party,390.00 days,391 days,false,false,unspecified,false,Declared & set,,Tiktok Ads
+Targeting,banner,Ketch,_fbp,.pret.com,/,First party,90.00 days,89 days,false,false,unspecified,false,Declared & set,,Facebook Ads
+Targeting,banner,Ketch,fr,.facebook.com,/,Third party,90.00 days,,true,true,none,false,Declared & set,,Facebook Ads
+Strictly Necessary,banner,Ketch,_swb_consent_,.pret.com,/,First party,7.00 days,6 days,false,true,none,false,Declared & set,,Ketch
+Performance,banner,Ketch,pret-anonymous-id,www.pret.com,/,First party,365.00 days,364 days,false,true,unspecified,false,Declared & set,,
+Unclassified,none,,_ga_NGV1FHEVNC,.pret.com,/,First party,400.00 days,,false,false,unspecified,false,Not declared,,
+Unclassified,none,,_dd_s_v2,www.pret.com,/,First party,365.00 days,,false,true,strict,false,Not declared,,
+Unclassified,none,,ttcsid_CDCGRIBC77U5C68096KG,.pret.com,/,First party,390.00 days,,false,false,unspecified,false,Not declared,,
+Unclassified,none,,ttcsid,.pret.com,/,First party,390.00 days,,false,false,unspecified,false,Not declared,,
+Functionality,banner,Ketch,auth-completion-url,,,,,,,,,,"Declared, not set",,
+Functionality,banner,Ketch,cfbm,,,,,,,,,,"Declared, not set",,
+Functionality,banner,Ketch,csrf,,,,,,,,,,"Declared, not set",,
+Functionality,banner,Ketch,did,,,,,365 days,,,,,"Declared, not set",,LiveRamp
+Functionality,banner,Ketch,didcompat,,,,,,,,,,"Declared, not set",,
+Functionality,banner,Ketch,pret-session-id1,,,,,,,,,,"Declared, not set",,
+Performance,banner,Ketch,AnalyticsSyncHistory,,,,,30 days,,,,,"Declared, not set",,LinkedIn  
+Performance,banner,Ketch,clck,,,,,,,,,,"Declared, not set",,
+Performance,banner,Ketch,_clck,,,,,364 days,,,,,"Declared, not set",,Microsoft Clarity
+Performance,banner,Ketch,CLID,,,,,364 days,,,,,"Declared, not set",,Microsoft Clarity
+Performance,banner,Ketch,_clsk,,,,,,,,,,"Declared, not set",,Microsoft Clarity
+Performance,banner,Ketch,cqcid,,,,,,,,,,"Declared, not set",,Salesforce Commerce Cloud
+Performance,banner,Ketch,_dd_s,,,,,,,,,,"Declared, not set",,Datadog
+Performance,banner,Ketch,_ga_*,,,,,400 days,,,,,"Declared, not set",,Google Analytics
+Performance,banner,Ketch,ga4,,,,,,,,,,"Declared, not set",,
+Performance,banner,Ketch,ga5,,,,,,,,,,"Declared, not set",,
+Performance,banner,Ketch,gatUA-,,,,,,,,,,"Declared, not set",,
+Performance,banner,Ketch,gclxxxx,,,,,,,,,,"Declared, not set",,
+Performance,banner,Ketch,gid,,,,,,,,,,"Declared, not set",,
+Performance,banner,Ketch,gid4,,,,,,,,,,"Declared, not set",,
+Performance,banner,Ketch,gid5,,,,,,,,,,"Declared, not set",,
+Performance,banner,Ketch,lnor,,,,,,,,,,"Declared, not set",,
+Performance,banner,Ketch,pret-anonymous-id1,,,,,,,,,,"Declared, not set",,
+Performance,banner,Ketch,_scid,,,,,395 days,,,,,"Declared, not set",,Snap
+Strictly Necessary,banner,Ketch,ANONCHK,,,,,,,,,,"Declared, not set",,Microsoft Ads
+Strictly Necessary,banner,Ketch,auth0,,,,,2 days,,,,,"Declared, not set",,Auth0 (by Okta)
+Strictly Necessary,banner,Ketch,auth0compat,,,,,,,,,,"Declared, not set",,
+Strictly Necessary,banner,Ketch,auth0_compat,,,,,2 days,,,,,"Declared, not set",,Auth0 (by Okta)
+Strictly Necessary,banner,Ketch,auth-completion-url,,,,,,,,,,"Declared, not set",,
+Strictly Necessary,banner,Ketch,bscookie,,,,,364 days,,,,,"Declared, not set",,LinkedIn  
+Strictly Necessary,banner,Ketch,__cf_bm,,,,,,,,,,"Declared, not set",,Cloudflare
+Strictly Necessary,banner,Ketch,cquid,,,,,,,,,,"Declared, not set",,Salesforce Commerce Cloud
+Strictly Necessary,banner,Ketch,_csrf,,,,,10 days,,,,,"Declared, not set",,
+Strictly Necessary,banner,Ketch,dd_cookie_test_*,,,,,,,,,,"Declared, not set",,Datadog
+Strictly Necessary,banner,Ketch,did_compat,,,,,365 days,,,,,"Declared, not set",,Auth0 (by Okta)
+Strictly Necessary,banner,Ketch,JSESSIONID,,,,,,,,,,"Declared, not set",,
+Strictly Necessary,banner,Ketch,lidc,,,,,,,,,,"Declared, not set",,LinkedIn  
+Strictly Necessary,banner,Ketch,OptanonConsent,,,,,,,,,,"Declared, not set",,OneTrust
+Strictly Necessary,banner,Ketch,pret-bag-id,,,,,,,,,,"Declared, not set",,
+Strictly Necessary,banner,Ketch,pret-subscription-bag-id,,,,,,,,,,"Declared, not set",,
+Strictly Necessary,banner,Ketch,receive-cookie-deprecation,,,,,180 days,,,,,"Declared, not set",,Google Privacy Sandbox
+Strictly Necessary,banner,Ketch,_schn1,,,,,,,,,,"Declared, not set",,Snap
+Strictly Necessary,banner,Ketch,_scid_r,,,,,395 days,,,,,"Declared, not set",,Snap
+Strictly Necessary,banner,Ketch,_screload,,,,,,,,,,"Declared, not set",,Snap
+Strictly Necessary,banner,Ketch,SESSION,,,,,,,,,,"Declared, not set",,
+Strictly Necessary,banner,Ketch,sid,,,,,,,,,,"Declared, not set",,Okta
+Strictly Necessary,banner,Ketch,SM,,,,,,,,,,"Declared, not set",,Microsoft Clarity
+Strictly Necessary,banner,Ketch,_swb_consent_*,,,,,6 days,,,,,"Declared, not set",,Ketch
+Strictly Necessary,banner,Ketch,testcookie,,,,,,,,,,"Declared, not set",,
+Strictly Necessary,banner,Ketch,test_cookie,,,,,,,,,,"Declared, not set",,Google Ads
+Targeting,banner,Ketch,ar_debug,,,,,30 days,,,,,"Declared, not set",,Google Privacy Sandbox
+Targeting,banner,Ketch,bcookie,,,,,364 days,,,,,"Declared, not set",,LinkedIn  
+Targeting,banner,Ketch,c,,,,,185 days,,,,,"Declared, not set",,tinuiti
+Targeting,banner,Ketch,did,,,,,365 days,,,,,"Declared, not set",,LiveRamp
+Targeting,banner,Ketch,fbp1,,,,,,,,,,"Declared, not set",,
+Targeting,banner,Ketch,fbp2,,,,,,,,,,"Declared, not set",,
+Targeting,banner,Ketch,IDE,,,,,729 days,,,,,"Declared, not set",,Google Ads
+Targeting,banner,Ketch,lidc,,,,,,,,,,"Declared, not set",,LinkedIn  
+Targeting,banner,Ketch,ligc,,,,,,,,,,"Declared, not set",,
+Targeting,banner,Ketch,li_sugr,,,,,90 days,,,,,"Declared, not set",,LinkedIn Ads
+Targeting,banner,Ketch,lnor,,,,,,,,,,"Declared, not set",,
+Targeting,banner,Ketch,MR,,,,,6 days,,,,,"Declared, not set",,Microsoft Clarity
+Targeting,banner,Ketch,mtmisc,,,,,,,,,,"Declared, not set",,
+Targeting,banner,Ketch,mt_misc,,,,,30 days,,,,,"Declared, not set",,
+Targeting,banner,Ketch,mtmop,,,,,,,,,,"Declared, not set",,
+Targeting,banner,Ketch,mucads,,,,,,,,,,"Declared, not set",,
+Targeting,banner,Ketch,MUID,,,,,389 days,,,,,"Declared, not set",,Microsoft Clarity
+Targeting,banner,Ketch,personalizationid,,,,,,,,,,"Declared, not set",,
+Targeting,banner,Ketch,scat,,,,,,,,,,"Declared, not set",,
+Targeting,banner,Ketch,sc_at,,,,,390 days,,,,,"Declared, not set",,Snap
+Targeting,banner,Ketch,schn,,,,,,,,,,"Declared, not set",,
+Targeting,banner,Ketch,SRM_B,,,,,389 days,,,,,"Declared, not set",,Microsoft Ads
+Targeting,banner,Ketch,TapAd_3WAY_SYNCS,,,,,59 days,,,,,"Declared, not set",,Tapad (by Experian)
+Targeting,banner,Ketch,TapAd_DID,,,,,59 days,,,,,"Declared, not set",,Tapad (by Experian)
+Targeting,banner,Ketch,TapAd_TS,,,,,59 days,,,,,"Declared, not set",,Tapad (by Experian)
+Targeting,banner,Ketch,testcookie,,,,,,,,,,"Declared, not set",,
+Targeting,banner,Ketch,ttcsid.*,,,,,389 days,,,,,"Declared, not set",,Tiktok Ads
+Targeting,banner,Ketch,ttp,,,,,,,,,,"Declared, not set",,
+Targeting,banner,Ketch,ttp0,,,,,,,,,,"Declared, not set",,
+Targeting,banner,Ketch,UserMatchHistory,,,,,30 days,,,,,"Declared, not set",,LinkedIn Ads
+Targeting,banner,Ketch,uuid,,,,,393 days,,,,,"Declared, not set",,MediaMath
