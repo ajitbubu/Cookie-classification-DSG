@@ -47,3 +47,17 @@ python -m backend.scripts.train_cookie_model ... \
 `metadata.json` then gets `metrics.internal_site_holdout.reviewed`: macro F1 and
 per-class scores against the reviewed labels, plus `website_label_agreement`
 (how often the website's own label matched the reviewer).
+
+## `review_sheet_external_functional_2026-11-26.csv`
+
+189 cookies from the external holdout (`banner/holdout_2026-11-26.csv`, 38 of its
+53 sites) where the website's label and the v7.2.0 candidate (seed 42) disagree
+about **Functional**: 125 the website calls Functional and the model doesn't, and
+64 the model calls Functional and the website doesn't. On the external set,
+Functional is the weakest category (F1 0.41).
+
+Blind in the same way as the sheet above, and filled in the same way. Once
+reviewed, it shows whether the website labels or the model are wrong on
+Functional. The trainer applies `--reviewed-labels` to the internal test only,
+so this sheet isn't scored by a training run yet. Compare it against the
+model's external predictions separately.

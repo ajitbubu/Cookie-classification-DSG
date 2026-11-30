@@ -1,0 +1,28 @@
+# External-holdout batch, 2026-11-26: kept out of training entirely (--external-holdout).
+# From 316 new candidates checked with find_banner_sites (candidates_holdout_2026-11-26_verified.csv):
+# 27 usable (8.5%; about 3,800 hosts were already checked in earlier rounds). Site = final_host. Dropped:
+#   already collected (redirect): zoom.us (www.zoom.com), notion.so (www.notion.com)
+#   already collected parent: nbcsports.com (Comcast; xfinity.com, nbc.com, peacocktv.com),
+#     braun.com (P&G; pg.com, gillette.com, oralb.com), cbssports.com (Paramount; cbs.com,
+#     paramountplus.com), ziggo.nl (VodafoneZiggo; vodafone.com)
+#   sister brands: hinge.co, okcupid.com (Match Group; match.com kept)
+# Columns: host vendor-folder
+www.bestwestern.com onetrust
+www.centurylink.com onetrust
+cricut.com onetrust
+www.directline.com onetrust
+www.dr.dk cookiebot
+www.engie.com onetrust
+www.evri.com onetrust
+www.generali.com onetrust
+www.greggs.com onetrust
+www.jaguar.com onetrust
+www.jdsports.co.uk onetrust
+www.match.com onetrust
+www.nationalgrid.com securiti
+www.ovoenergy.com onetrust
+www.pret.com ketch
+www.snapfish.com transcend
+www.stevemadden.com onetrust
+www.telia.se onetrust
+www.theglobeandmail.com ketch

@@ -1,0 +1,59 @@
+category,categorySource,cmp,name,domain,path,party,expires,declaredDuration,httpOnly,secure,sameSite,partitioned,status,provider,description
+Unclassified,none,,_cazoo_web_device_id,www.cazoo.co.uk,/,First party,365.00 days,,true,true,lax,false,Not declared,,
+Unclassified,none,,_cazoo_web_first_visit,www.cazoo.co.uk,/,First party,Session,,false,true,lax,false,Not declared,,
+Unclassified,none,,msal.cache.encryption,www.cazoo.co.uk,/,First party,Session,,false,true,none,false,Not declared,,
+Unclassified,none,,_hjSession_5065824,.cazoo.co.uk,/,First party,0.02 days,,false,true,none,false,Not declared,,
+Unclassified,none,,MR,.bat.bing.com,/,Third party,7.00 days,,false,true,none,false,Not declared,,
+Unclassified,none,,MUID,.bing.com,/,Third party,390.00 days,,false,true,none,false,Not declared,,
+Unclassified,none,,_cs_ex,.cazoo.co.uk,/,First party,30.00 days,,false,true,lax,false,Not declared,,
+Unclassified,none,,_cs_c,.cazoo.co.uk,/,First party,395.42 days,,false,true,lax,false,Not declared,,
+Strictly Necessary Cookies,banner,OneTrust,OptanonAlertBoxClosed,.cazoo.co.uk,/,First party,365.00 days,365 days,false,true,none,false,Declared & set,cazoo.co.uk,OneTrust Consent Management Platform - set after a visitor has seen the cookie information notice.
+Performance Cookies,banner,OneTrust,_ga,.cazoo.co.uk,/,First party,400.00 days,730 days,false,false,unspecified,false,Declared & set,cazoo.co.uk,"Google Analytics, used to distinguish users"
+Unclassified,none,,SAVED_SUMMARY,www.cazoo.co.uk,/,First party,365.00 days,,false,false,strict,false,Not declared,,
+Unclassified,none,,sa-user-id,tags.srv.stackadapt.com,/,Third party,365.00 days,,false,true,none,false,Not declared,,
+Unclassified,none,,sa-user-id,.srv.stackadapt.com,/,Third party,365.00 days,,false,true,none,false,Not declared,,
+Unclassified,none,,sa-user-id-v2,tags.srv.stackadapt.com,/,Third party,365.00 days,,false,true,none,false,Not declared,,
+Unclassified,none,,sa-user-id-v2,.srv.stackadapt.com,/,Third party,365.00 days,,false,true,none,false,Not declared,,
+Unclassified,none,,sa-user-id-v4,tags.srv.stackadapt.com,/,Third party,365.00 days,,false,true,none,false,Not declared,,
+Unclassified,none,,sa-user-id-v4,.srv.stackadapt.com,/,Third party,365.00 days,,false,true,none,false,Not declared,,
+Unclassified,none,,sa-user-id,www.cazoo.co.uk,/,First party,365.00 days,,false,true,unspecified,false,Not declared,,
+Unclassified,none,,sa-user-id-v2,www.cazoo.co.uk,/,First party,365.00 days,,false,true,unspecified,false,Not declared,,
+Unclassified,none,,sa-user-id-v4,www.cazoo.co.uk,/,First party,365.00 days,,false,true,unspecified,false,Not declared,,
+Unclassified,none,,_ttp,.tiktok.com,/,Third party,390.00 days,,false,true,none,false,Not declared,,
+Performance Cookies,banner,OneTrust,FPID,.cazoo.co.uk,/,First party,400.00 days,730 days,true,true,unspecified,false,Declared & set,cazoo.co.uk,Recognises and differentiates users between different sessions and visits on a website.
+Targeting Cookies,banner,OneTrust,FPGSID,.cazoo.co.uk,/,First party,0.02 days,90 days,false,true,strict,false,Declared & set,cazoo.co.uk,Identifies a user's interactions within a single visit to a website.
+Targeting Cookies,banner,OneTrust,FPLC,.cazoo.co.uk,/,First party,0.83 days,1 days,false,true,unspecified,false,Declared & set,cazoo.co.uk,Links user sessions across multiple websites or subdomains to facilitate server-side tracking.
+Targeting Cookies,banner,OneTrust,FPAU,.cazoo.co.uk,/,First party,90.00 days,90 days,false,true,unspecified,false,Declared & set,cazoo.co.uk,Use to track the number of visits a specific user has made to a website.
+Unclassified,none,,xnpe_ac187da0-2fde-11ef-b6ff-0a4a4a4bade6,api.uk.exponea.com,/,Third party,400.00 days,,false,true,none,false,Not declared,,
+Performance Cookies,banner,OneTrust,__exponea_etc__,.cazoo.co.uk,/,First party,400.00 days,1095 days,false,true,none,false,Declared & set,cazoo.co.uk,This cookie name is associated with Bloomreach Engagement which is used to store a unique user ID for marketing purposes and to determine which products the visitor has viewed to promote related products and optimize ad-efficiency.
+Targeting Cookies,banner,OneTrust,_fbp,.cazoo.co.uk,/,First party,90.00 days,90 days,false,false,unspecified,false,Declared & set,cazoo.co.uk,Used by Facebook to deliver a series of advertisement products such as real time bidding from third party advertisers
+Unclassified,none,,_dcid,.cazoo.co.uk,/,First party,400.00 days,,false,true,lax,false,Not declared,,
+Unclassified,none,,_tt_enable_cookie,.cazoo.co.uk,/,First party,390.00 days,,false,false,unspecified,false,Not declared,,
+Unclassified,none,,_ttp,.cazoo.co.uk,/,First party,390.00 days,,false,false,unspecified,false,Not declared,,
+Unclassified,none,,fr,.facebook.com,/,Third party,90.00 days,,true,true,none,false,Not declared,,
+Performance Cookies,banner,OneTrust,__exponea_time2__,.cazoo.co.uk,/,First party,0.04 days,1 days,false,true,none,false,Declared & set,cazoo.co.uk,This cookie name is used by Bloomreach to provide timezone functionality.
+Unclassified,none,,_gtmeec,.cazoo.co.uk,/,First party,90.00 days,,true,true,strict,false,Not declared,,
+Unclassified,none,,IDE,.doubleclick.net,/,Third party,400.00 days,,true,true,none,false,Not declared,,
+Unclassified,none,,_hjSessionUser_5065824,.cazoo.co.uk,/,First party,365.00 days,,false,true,none,false,Not declared,,
+Unclassified,none,,CLID,www.clarity.ms,/,Third party,365.00 days,,true,true,none,false,Not declared,,
+Unclassified,none,,_clck,.cazoo.co.uk,/,First party,365.00 days,,false,false,unspecified,false,Not declared,,
+Unclassified,none,,MR,.c.bing.com,/,Third party,7.00 days,,false,true,none,false,Not declared,,
+Unclassified,none,,SRM_B,.c.bing.com,/,Third party,390.00 days,,false,true,none,false,Not declared,,
+Unclassified,none,,SM,.c.clarity.ms,/,Third party,Session,,false,true,none,false,Not declared,,
+Unclassified,none,,MUID,.clarity.ms,/,Third party,390.00 days,,false,true,none,false,Not declared,,
+Unclassified,none,,MR,.c.clarity.ms,/,Third party,7.00 days,,false,true,none,false,Not declared,,
+Unclassified,none,,ANONCHK,.c.clarity.ms,/,Third party,0.01 days,,false,true,none,false,Not declared,,
+Unclassified,none,,srpid,www.cazoo.co.uk,/,First party,Session,,true,true,lax,false,Not declared,,
+Unclassified,none,,_uetsid,.cazoo.co.uk,/,First party,1.00 days,,false,false,unspecified,false,Not declared,,
+Strictly Necessary Cookies,banner,OneTrust,OptanonConsent,.cazoo.co.uk,/,First party,365.00 days,365 days,false,true,none,false,Declared & set,.cazoo.co.uk,"This cookie is set by the cookie compliance solution from OneTrust. It stores information about the categories of cookies the site uses and whether visitors have given or withdrawn consent for the use of each category. This enables site owners to prevent cookies in each category from being set in the users browser, when consent is not given. The cookie has a normal lifespan of one year, so that returning visitors to the site will have their preferences remembered. It contains no information that can identify the site visitor."
+Performance Cookies,banner,OneTrust,_ga_6CWD7WJRHC,.cazoo.co.uk,/,First party,400.00 days,730 days,false,false,unspecified,false,Declared & set,cazoo.co.uk,Used by Google Analytics to identify and track an individual session with your device.
+Unclassified,none,,_uetvid,.cazoo.co.uk,/,First party,390.00 days,,false,false,unspecified,false,Not declared,,
+Unclassified,none,,ttcsid_D0GR9LBC77U626LJG4JG,.cazoo.co.uk,/,First party,390.00 days,,false,false,unspecified,false,Not declared,,
+Unclassified,none,,_clsk,.cazoo.co.uk,/,First party,1.00 days,,false,false,unspecified,false,Not declared,,
+Unclassified,none,,ttcsid,.cazoo.co.uk,/,First party,390.00 days,,false,false,unspecified,false,Not declared,,
+Strictly Necessary Cookies,banner,OneTrust,_GRECAPTCHA,cazoo.co.uk,,,,180 days,,,,,"Declared, not set",cazoo.co.uk,The Google reCAPTCHA cookie helps to provide spam protection on forms that are on site. 
+Strictly Necessary Cookies,banner,OneTrust,cookieyes-consent,cazoo.co.uk,,,,364 days,,,,,"Declared, not set",cazoo.co.uk,This cookie name is associated with CookieYes which is used to remember users' consent preferences so that their preferences are respected on their subsequent visits to this site.
+Strictly Necessary Cookies,banner,OneTrust,__cf_bm,cazoo.co.uk,,,,0 days,,,,,"Declared, not set",cazoo.co.uk,"The __cf_bm cookie is a cookie necessary to support Cloudflare Bot Management, currently in private beta. As part of our bot management service, this cookie helps manage incoming traffic that matches criteria associated with bots.
+This is a CloudFoundry cookie"
+Functional Cookies,banner,OneTrust,RECENTLY_VIEWED,cazoo.co.uk,,,,Session,,,,,"Declared, not set",cazoo.co.uk,Cookie used to store the vehicle that has been viewed in the session to enable showing this on the homepage for easy access to recently viewed vehicles
+Targeting Cookies,banner,OneTrust,FPGCLAW,cazoo.co.uk,,,,90 days,,,,,"Declared, not set",cazoo.co.uk,Used to track campaign related information on the user.

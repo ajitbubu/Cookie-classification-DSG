@@ -1,0 +1,296 @@
+category,categorySource,cmp,name,domain,path,party,expires,declaredDuration,httpOnly,secure,sameSite,partitioned,status,provider,description
+Unclassified,none,,_GRECAPTCHA,www.google.com,/recaptcha,Third party,180.00 days,,true,true,none,false,Not declared,,
+Strictly Necessary Cookies,banner,OneTrust,_aid,www.tangerine.ca,/en,First party,Session,Session,false,true,unspecified,false,Declared & set,www.tangerine.ca,This cookie is generated and added as a fallback when there is neither orange key nor _ga is present. Used to pass a sessionid to campaign insights api.
+Strictly Necessary Cookies,banner,OneTrust,tng.insights.sessionId,www.tangerine.ca,/en,First party,Session,Session,false,true,unspecified,false,Declared & set,www.tangerine.ca,This cookie is a session cookie used by Interact Insights api.
+Unclassified,none,,affinity,www.tangerine.ca,/,First party,Session,,true,true,unspecified,false,Not declared,,
+Unclassified,none,,NID,.google.com,/,Third party,183.00 days,,true,true,none,false,Not declared,,
+Strictly Necessary Cookies,banner,OneTrust,demdex,.demdex.net,/,Third party,180.00 days,179 days,false,true,none,false,Declared & set,demdex.net,"This cookie helps Adobe Audience Manger perform basic functions such as visitor identification, ID synchronization, segmentation, modeling, reporting, etc."
+Strictly Necessary Cookies,banner,OneTrust,AMCVS_0AAF22CE52827A080A490D4D%40AdobeOrg,.tangerine.ca,/,First party,Session,Session,false,false,unspecified,false,Declared & set,tangerine.ca,"This is a pattern type cookie name associated with Adobe Marketing Cloud. It stores a unique visitor identifier, and uses an organisation identifier."
+Strictly Necessary Cookies,banner,OneTrust,AMCV_0AAF22CE52827A080A490D4D%40AdobeOrg,.tangerine.ca,/,First party,400.00 days,730 days,false,false,unspecified,false,Declared & set,tangerine.ca,"This is a pattern type cookie name associated with Adobe Marketing Cloud. It stores a unique visitor identifier, and uses an organisation identifier to allow a company to track users across their domains and services."
+Targeting Cookies,banner,OneTrust,everest_g_v2,.everesttech.net,/,Third party,365.00 days,364 days,false,true,none,false,Declared & set,everesttech.net,This domain is owned by Adobe. The main business activity is: Advertising
+Targeting Cookies,banner,OneTrust,uuid,.mathtag.com,/,Third party,393.00 days,392 days,false,true,none,false,Declared & set,mathtag.com,This domain is owned by MediaMath Inc. a US based digital advertising business.
+Strictly Necessary Cookies,banner,OneTrust,_ga,.tangerine.ca,/,First party,400.00 days,729 days,false,false,unspecified,false,Declared & set,tangerine.ca,"This cookie name is associated with Google Universal Analytics - which is a significant update to Google's more commonly used analytics service. This cookie is used to distinguish unique users by assigning a randomly generated number as a client identifier. It is included in each page request in a site and used to calculate visitor, session and campaign data for the sites analytics reports.  By default it is set to expire after 2 years, although this is customisable by website owners._ga"
+Targeting Cookies,banner,OneTrust,dpm,.dpm.demdex.net,/,Third party,180.00 days,179 days,false,true,none,false,Declared & set,dpm.demdex.net,This domain is owned by Adobe Audience Manager. The main business activity is online profiling for targeted marketing.
+Strictly Necessary Cookies,banner,OneTrust,OptanonAlertBoxClosed,.tangerine.ca,/,First party,270.00 days,365 days,false,false,lax,false,Declared & set,.tangerine.ca,This cookie is set by websites using certain versions of the cookie law compliance solution from OneTrust.  It is set after visitors have seen a cookie information notice and in some cases only when they actively close the notice down.  It enables the website not to show the message more than once to a user.  The cookie has a one year lifespan and contains no personal information.
+Unclassified,none,,XANDR_PANID,.adnxs.com,/,Third party,90.00 days,,false,true,none,true,Not declared,,
+Targeting Cookies,banner,OneTrust,uuid2,.adnxs.com,/,Third party,90.00 days,89 days,true,true,none,false,Declared & set,adnxs.com,This domain is owned by AppNexus Inc. The company provides a range of online advertising technology and services.
+Unclassified,none,,kndctr_0AAF22CE52827A080A490D4D_AdobeOrg_cluster,.tangerine.ca,/,First party,0.02 days,,false,true,none,false,Not declared,,
+Strictly Necessary Cookies,banner,OneTrust,kndctr_0AAF22CE52827A080A490D4D_AdobeOrg_identity,.tangerine.ca,/,First party,395.00 days,395 days,false,true,none,false,Declared & set,.tangerine.ca,"Used by Adobe Experience Platform to stores the ECID, as well as other information related to the ECID."
+Strictly Necessary Cookies,banner,OneTrust,kndctr_0AAF22CE52827A080A490D4D_AdobeOrg_consent,.tangerine.ca,/,First party,180.00 days,180 days,false,true,none,false,Declared & set,.tangerine.ca,Used by Adobe Experience Platform to store the user’s consent preference for the website.
+Targeting Cookies,banner,OneTrust,IDE,.doubleclick.net,/,Third party,400.00 days,389 days,true,true,none,false,Declared & set,doubleclick.net,This domain is owned by Doubleclick (Google). The main business activity is: Doubleclick is Googles real time bidding advertising exchange
+Targeting Cookies,banner,OneTrust,personalization_id,.twitter.com,/,Third party,400.00 days,399 days,false,true,none,false,Declared & set,twitter.com,"This domain is owned by Twitter. The main business activity is: Social Networking Services.  Where twitter acts as a third party host, it collects data through a range of plug-ins and integrations, that is primarily used for tracking and targeting."
+Unclassified,none,,__cf_bm,.twitter.com,/,Third party,0.02 days,,true,true,none,true,Not declared,,
+Strictly Necessary Cookies,banner,OneTrust,kampyle_userid,www.tangerine.ca,/,First party,365.00 days,364 days,false,true,none,false,Declared & set,secure.tangerine.ca,"This cookie is commonly associated with customer survey and feedback functionality on a website, using software from Kampyle Ltd."
+Targeting Cookies,banner,OneTrust,rud,.rfihub.com,/,Third party,390.00 days,389 days,false,true,none,false,Declared & set,rfihub.com,This domain is owned by Rocketfuel. The main business activity is: Advertising
+Targeting Cookies,banner,OneTrust,ruds,.rfihub.com,/,Third party,Session,Session,false,true,none,false,Declared & set,rfihub.com,This domain is owned by Rocketfuel. The main business activity is: Advertising
+Targeting Cookies,banner,OneTrust,eud,.rfihub.com,/,Third party,390.00 days,389 days,false,true,none,false,Declared & set,rfihub.com,This domain is owned by Rocketfuel. The main business activity is: Advertising
+Targeting Cookies,banner,OneTrust,TDID,.adsrvr.org,/,Third party,365.00 days,365 days,false,true,none,false,Declared & set,adsrvr.org,This domain is owned by TheTradeDesk. The main business activity is: Ad Serving Platform. This cookie carries out information about how the end user uses the website and any advertising that the end user may have seen before visiting the said website.
+Targeting Cookies,banner,OneTrust,TDCPM,.adsrvr.org,/,Third party,365.00 days,365 days,false,true,none,false,Declared & set,adsrvr.org,This domain is owned by TheTradeDesk. The main business activity is: Ad Serving Platform. This cookie carries out information about how the end user uses the website and any advertising that the end user may have seen before visiting the said website.
+Targeting Cookies,banner,OneTrust,mc,.quantserve.com,/,Third party,395.00 days,395 days,false,true,none,false,Declared & set,quantserve.com,"This domain is owned by Quantcast. The main business activity is: Market and Audience Segmentation, Targeted advertising services"
+Unclassified,none,,sp,.quantserve.com,/,Third party,90.00 days,,false,true,none,false,Not declared,,
+Targeting Cookies,banner,OneTrust,A3,.yahoo.com,/,Third party,365.25 days,365 days,true,true,none,false,Declared & set,yahoo.com,This domain is owned by Yahoo. The main business activity is: Search / Advertising
+Unclassified,none,,IDSYNC,.analytics.yahoo.com,/,Third party,365.00 days,,false,true,none,false,Not declared,,
+Unclassified,none,,audit_p,.rubiconproject.com,/,Third party,365.00 days,,false,true,none,true,Not declared,,
+Unclassified,none,,khaos,.rubiconproject.com,/,Third party,365.00 days,,false,true,none,false,Not declared,,
+Unclassified,none,,khaos_p,.rubiconproject.com,/,Third party,365.00 days,,false,true,none,true,Not declared,,
+Unclassified,none,,audit,.rubiconproject.com,/,Third party,365.00 days,,false,true,none,false,Not declared,,
+Unclassified,none,,receive-cookie-deprecation,.rubiconproject.com,/,Third party,90.00 days,,true,true,none,true,Not declared,,
+Targeting Cookies,banner,OneTrust,CMID,.casalemedia.com,/,Third party,365.00 days,362 days,false,true,none,false,Declared & set,casalemedia.com,This domain is owned by Casale Media. The main business activity is: Advertising
+Targeting Cookies,banner,OneTrust,CMPS,.casalemedia.com,/,Third party,90.00 days,87 days,false,true,none,false,Declared & set,casalemedia.com,This domain is owned by Casale Media. The main business activity is: Advertising
+Targeting Cookies,banner,OneTrust,CMPRO,.casalemedia.com,/,Third party,90.00 days,87 days,false,true,none,false,Declared & set,casalemedia.com,This domain is owned by Casale Media. The main business activity is: Advertising
+Targeting Cookies,banner,OneTrust,anj,.adnxs.com,/,Third party,90.00 days,89 days,true,true,none,false,Declared & set,adnxs.com,This domain is owned by AppNexus Inc. The company provides a range of online advertising technology and services.
+Unclassified,none,,i,.openx.net,/,Third party,365.00 days,,false,true,none,false,Not declared,,
+Targeting Cookies,banner,OneTrust,KRTBCOOKIE_218,.pubmatic.com,/,Third party,90.00 days,87 days,false,true,none,false,Declared & set,pubmatic.com,This cookie is used to correlate IDs with those of Pubmatic partners (such as demand side platform clients or other advertising technology companies). Pubmatic passes information stored by the partner in this cookie to the partner when it is considering whether to purchase advertisements. This enables the partner to make better decisions about whether to display an advertisement to you.
+Targeting Cookies,banner,OneTrust,PugT,.pubmatic.com,/,Third party,30.00 days,27 days,false,true,none,false,Declared & set,pubmatic.com,This domain is owned by Pubmatic. It operates an advertising exchange platform where online publishers can sell targeted advertising space to media buyers using real time bidding.
+Targeting Cookies,banner,OneTrust,dextp,.demdex.net,/,Third party,180.00 days,179 days,false,true,none,false,Declared & set,demdex.net,"This domain is owned by Adobe - Audience Manager.
+The main business activity is: Online profiling for targeted marketing"
+Targeting Cookies,banner,OneTrust,ad-id,.amazon-adsystem.com,/,Third party,217.00 days,272 days,true,true,none,false,Declared & set,amazon-adsystem.com,This domain is owned by online retailer Amazon and is used as part of its affiliate marketing programme.
+Targeting Cookies,banner,OneTrust,ad-privacy,.amazon-adsystem.com,/,Third party,400.00 days,399 days,true,true,none,false,Declared & set,amazon-adsystem.com,This domain is owned by online retailer Amazon and is used as part of its affiliate marketing programme.
+Targeting Cookies,banner,OneTrust,_switch_session_id,.tangerine.ca,/,First party,7.00 days,8 days,false,false,unspecified,false,Declared & set,.tangerine.ca,Used by SwithGrowth(MarTech vendor) which captures conversion interactions in this pixel to enable capabilities of the Conversion API. This pixel enables session_scoped interaction tracking. 
+Unclassified,none,,aatSession,.tangerine.ca,/,First party,30.00 days,,false,true,lax,false,Not declared,,
+Targeting Cookies,banner,OneTrust,_gcl_au,.tangerine.ca,/,First party,90.00 days,80 days,false,false,unspecified,false,Declared & set,tangerine.ca,Used by Google AdSense for experimenting with advertisement efficiency across websites using their services
+Targeting Cookies,banner,OneTrust,_fbp,.tangerine.ca,/,First party,90.00 days,89 days,false,false,unspecified,false,Declared & set,tangerine.ca,Used by Facebook to deliver a series of advertisement products such as real time bidding from third party advertisers
+Unclassified,none,,fr,.facebook.com,/,Third party,90.00 days,,true,true,none,false,Not declared,,
+Targeting Cookies,banner,OneTrust,_pin_unauth,.tangerine.ca,/,First party,365.00 days,365 days,false,false,unspecified,false,Declared & set,.tangerine.ca,_pin_unauth is a first party cookie placed by the Pinterest tag when we are unable to match the user. It contains a unique UUID to group actions across pages.
+Strictly Necessary Cookies,banner,OneTrust,bm_sz,.tangerine.ca,/,First party,0.17 days,0 days,false,false,unspecified,false,Declared & set,tangerine.ca,Cookie used by ​Akamai​ Botman Manager to help differentiate between web requests generated by humans and web requests generated by bots or other automated processes.
+Strictly Necessary Cookies,banner,OneTrust,_abck,.tangerine.ca,/,First party,365.00 days,364 days,false,true,unspecified,false,Declared & set,tangerine.ca,This cookie is associated with Akamai and is used to differentiate between traffic from humans and bots.
+Strictly Necessary Cookies,banner,OneTrust,OptanonConsent,.tangerine.ca,/,First party,270.00 days,365 days,false,false,lax,false,Declared & set,.tangerine.ca,"This cookie is set by the cookie compliance solution from OneTrust. It stores information about the categories of cookies the site uses and whether visitors have given or withdrawn consent for the use of each category. This enables site owners to prevent cookies in each category from being set in the users browser, when consent is not given. The cookie has a normal lifespan of one year, so that returning visitors to the site will have their preferences remembered. It contains no information that can identify the site visitor."
+Strictly Necessary Cookies,banner,OneTrust,_ga_RFBV4QJDD5,.tangerine.ca,/,First party,400.00 days,729 days,false,false,unspecified,false,Declared & set,tangerine.ca,"This cookie name is associated with Google Universal Analytics - which is a significant update to Google's more commonly used analytics service. This cookie is used to distinguish unique users by assigning a randomly generated number as a client identifier. It is included in each page request in a site and used to calculate visitor, session and campaign data for the sites analytics reports.  By default it is set to expire after 2 years, although this is customisable by website owners._ga"
+Targeting Cookies,banner,OneTrust,_pinterest_ct_ua,.ct.pinterest.com,/,Third party,365.00 days,364 days,false,true,none,false,Declared & set,ct.pinterest.com,This cookie is associated with Pinterest. It is used to track the usage of services.
+Strictly Necessary Cookies,banner,OneTrust,kampyleUserSession,www.tangerine.ca,/,First party,365.00 days,364 days,false,true,none,false,Declared & set,secure.tangerine.ca,"This cookie is commonly associated with customer survey and feedback functionality on a website, using software from Kampyle Ltd
+"
+Strictly Necessary Cookies,banner,OneTrust,kampyleUserSessionsCount,www.tangerine.ca,/,First party,365.00 days,364 days,false,true,none,false,Declared & set,www.tangerine.ca,"This cookie is commonly associated with customer survey and feedback functionality on a website, using software from Kampyle Ltd
+"
+Strictly Necessary Cookies,banner,OneTrust,kampyleUserPercentile,www.tangerine.ca,/,First party,365.00 days,364 days,false,true,none,false,Declared & set,www.tangerine.ca,"This cookie is commonly associated with customer survey and feedback functionality on a website, using software from Kampyle Ltd."
+Strictly Necessary Cookies,banner,OneTrust,kampyleSessionPageCounter,www.tangerine.ca,/,First party,365.00 days,364 days,false,true,none,false,Declared & set,secure.tangerine.ca,"This cookie is commonly associated with customer survey and feedback functionality on a website, using software from Kampyle Ltd"
+Strictly Necessary Cookies,banner,OneTrust,test,tangerine.ca,,,,Session,,,,,"Declared, not set",tangerine.ca,This cookie is associated with Adobe Analytics. It checks to see if cookies are enabled.
+Strictly Necessary Cookies,banner,OneTrust,fp_token_7c6a6574-f011-4c9a-abdd-9894a102ccef,secure.tangerine.ca,,,,364 days,,,,,"Declared, not set",secure.tangerine.ca,"Secure site session token
+"
+Strictly Necessary Cookies,banner,OneTrust,dtPC,tangerine.ca,,,,Session,,,,,"Declared, not set",tangerine.ca,"This cookie name is associated with, software from Dynatrace, an application performance management (APM) software company.
+Their software manages the availability and performance of software applications and the impact on user experience in the form of deep transaction tracing, synthetic monitoring, real user monitoring, and network monitoring.
+"
+Strictly Necessary Cookies,banner,OneTrust,Affinity,secure.tangerine.ca,,,,Session,,,,,"Declared, not set",secure.tangerine.ca,"The ""Affinity"" cookie is used for session affinity in AEM as a Cloud Service. It ensures that requests from the same user are routed to the same backend pod to provide a consistent user experience. This is especially important in a distributed environment where multiple instances are involved."
+Strictly Necessary Cookies,banner,OneTrust,langpref,tangerine.ca,,,,365 days,,,,,"Declared, not set",tangerine.ca,This cookie is used to set the default page language based on users previous selection.
+Strictly Necessary Cookies,banner,OneTrust,APweb,secure.tangerine.ca,,,,Session,,,,,"Declared, not set",secure.tangerine.ca,
+Strictly Necessary Cookies,banner,OneTrust,Name,secure.tangerine.ca,,,,Session,,,,,"Declared, not set",secure.tangerine.ca,
+Strictly Necessary Cookies,banner,OneTrust,s_sq,ta,,,,36135 days,,,,,"Declared, not set",ta,"Adobe Site Catalyst cookie, stores information about the previous link clicked within the site"
+Strictly Necessary Cookies,banner,OneTrust,JSESSIONID,secure.tangerine.ca,,,,Session,,,,,"Declared, not set",secure.tangerine.ca,"General purpose platform session cookie, used by sites written in JSP. Usually used to maintain an anonymous user session by the server."
+Strictly Necessary Cookies,banner,OneTrust,dtLatC,tangerine.ca,,,,Session,,,,,"Declared, not set",tangerine.ca,"This cookie name is associated with, software from Dynatrace, an application performance management (APM) software company.
+Their software manages the availability and performance of software applications and the impact on user experience in the form of deep transaction tracing, synthetic monitoring, real user monitoring, and network monitoring.
+"
+Strictly Necessary Cookies,banner,OneTrust,BCSI-CS-****,live3aem.tqa.can,,,,365 days,,,,,"Declared, not set",live3aem.tqa.can,STC IB Proxy cookie
+Strictly Necessary Cookies,banner,OneTrust,dtSa,tangerine.ca,,,,Session,,,,,"Declared, not set",tangerine.ca,"This cookie is used to save action names across pages so that performance can be monitored across pages.
+"
+Strictly Necessary Cookies,banner,OneTrust,FPLC,tangerine.ca,,,,1 days,,,,,"Declared, not set",tangerine.ca,"This FPLC cookie is the cross-domain linker cookie hashed from the FPID cookie.
+"
+Strictly Necessary Cookies,banner,OneTrust,DECLINED_DATE,www.tangerine.ca,,,,365 days,,,,,"Declared, not set",www.tangerine.ca,Records information about when surveys are presented and declined. Used for analytics and to customize frequency of survey presentation.
+Strictly Necessary Cookies,banner,OneTrust,gtmok,www.tangerine.ca,,,,28 days,,,,,"Declared, not set",www.tangerine.ca,"This cookie is used to pass a user ID to the analytics service
+"
+Strictly Necessary Cookies,banner,OneTrust,ak_bmsc,tangerine.ca,,,,0 days,,,,,"Declared, not set",tangerine.ca,This cookie is associated with Akamai and is used to differentiate between traffic from humans and bots.
+Strictly Necessary Cookies,banner,OneTrust,kampylePageLoadedTimestamp,www.tangerine.ca,,,,364 days,,,,,"Declared, not set",www.tangerine.ca,"This cookie is commonly associated with customer survey and feedback functionality on a website, using software from Kampyle Ltd."
+Strictly Necessary Cookies,banner,OneTrust,BCSI-CS-38b031c246e20cd5,tangerine.ca,,,,36135 days,,,,,"Declared, not set",tangerine.ca,"STC IB Proxy cookie
+"
+Strictly Necessary Cookies,banner,OneTrust,ga4_shared_info,tangerine.ca,,,,36135 days,,,,,"Declared, not set",tangerine.ca,"This cookie is associated with our Google Analytics 4 platform
+"
+Strictly Necessary Cookies,banner,OneTrust,_gaexp,tangerine.ca,,,,77 days,,,,,"Declared, not set",tangerine.ca,"Used to determine a user's inclusion in an experiment and the expiry of experiments a user has been included in.
+"
+Strictly Necessary Cookies,banner,OneTrust,CONSENT,tangerine.ca,,,,7300 days,,,,,"Declared, not set",tangerine.ca,"Used by Google Ads Optimization,to store cookie consent preferences.
+"
+Strictly Necessary Cookies,banner,OneTrust,IDV,secure.tangerine.ca,,,,Session,,,,,"Declared, not set",secure.tangerine.ca,Mobile device name.
+Strictly Necessary Cookies,banner,OneTrust,_gid,tangerine.ca,,,,0 days,,,,,"Declared, not set",tangerine.ca,This cookie name is associated with Google Universal Analytics. This appears to be a new cookie and as of Spring 2017 no information is available from Google.  It appears to store and update a unique value for each page visited._gid
+Strictly Necessary Cookies,banner,OneTrust,LAST_INVITATION_VIEW,live3aem.tqa.can,,,,365 days,,,,,"Declared, not set",live3aem.tqa.can,Records information about when surveys are presented and declined. Used for analytics and to customize frequency of survey presentation.
+Strictly Necessary Cookies,banner,OneTrust,kampyleSessionPageCounter,live3aem.tqa.can,,,,364 days,,,,,"Declared, not set",live3aem.tqa.can,"This cookie is commonly associated with customer survey and feedback functionality on a website, using software from Kampyle Ltd"
+Strictly Necessary Cookies,banner,OneTrust,rxVisitor,tangerine.ca,,,,Session,,,,,"Declared, not set",tangerine.ca,"This cookie is used to store an anonymous ID for the user to correlate across sessions on the world service.
+"
+Strictly Necessary Cookies,banner,OneTrust,PMData,secure.tangerine.ca,,,,365 days,,,,,"Declared, not set",secure.tangerine.ca,"Mobile device cookie
+"
+Strictly Necessary Cookies,banner,OneTrust,LG,tangerine.ca,,,,0 days,,,,,"Declared, not set",tangerine.ca,"This cookie is used to determine if a user is logged in.
+"
+Strictly Necessary Cookies,banner,OneTrust,CONSENT,live3aem.tqa.can,,,,7300 days,,,,,"Declared, not set",live3aem.tqa.can,"Used by Google Ads Optimization,to store cookie consent preferences."
+Strictly Necessary Cookies,banner,OneTrust,JSESSIONID,www.tangerine.ca,,,,Session,,,,,"Declared, not set",www.tangerine.ca,"General purpose platform session cookie, used by sites written in JSP. Usually used to maintain an anonymous user session by the server."
+Strictly Necessary Cookies,banner,OneTrust,tng.insights.sessionId,live3aem.tqa.can,,,,Session,,,,,"Declared, not set",live3aem.tqa.can,
+Strictly Necessary Cookies,banner,OneTrust,plaid_link_persistent_id%3Atest,cdn.plaid.com,,,,36135 days,,,,,"Declared, not set",cdn.plaid.com,"This cookie is used by Plaid third party as part of Account Aggregation functionality.
+"
+Strictly Necessary Cookies,banner,OneTrust,kampyleUserPercentile,live3aem.tqa.can,,,,364 days,,,,,"Declared, not set",live3aem.tqa.can,
+Strictly Necessary Cookies,banner,OneTrust,IFL,secure.tangerine.ca,,,,Session,,,,,"Declared, not set",secure.tangerine.ca,Mobile Device Type.
+Strictly Necessary Cookies,banner,OneTrust,Affinity,tangerine.ca,,,,Session,,,,,"Declared, not set",tangerine.ca,"The ""Affinity"" cookie is used for session affinity in AEM as a Cloud Service. It ensures that requests from the same user are routed to the same backend pod to provide a consistent user experience. This is especially important in a distributed environment where multiple instances are involved."
+Strictly Necessary Cookies,banner,OneTrust,dtCookie,tangerine.ca,,,,Session,,,,,"Declared, not set",tangerine.ca,"This cookie name is associated with, software from Dynatrace, an application performance management (APM) software company.
+Their software manages the availability and performance of software applications and the impact on user experience in the form of deep transaction tracing, synthetic monitoring, real user monitoring, and network monitoring.
+"
+Strictly Necessary Cookies,banner,OneTrust,_aid,tqa.can,,,,Session,,,,,"Declared, not set",tqa.can,
+Strictly Necessary Cookies,banner,OneTrust,bm_mi,tangerine.ca,,,,0 days,,,,,"Declared, not set",tangerine.ca,This cookie is associated with Akamai. It is used to analyse traffic to determine if it is automated traffic generated by bots or a human user.
+Strictly Necessary Cookies,banner,OneTrust,gtmcsd,www.tangerine.ca,,,,28 days,,,,,"Declared, not set",www.tangerine.ca,"This cookie is used to pass a user ID to the analytics service
+"
+Strictly Necessary Cookies,banner,OneTrust,kampyle_userid,live3aem.tqa.can,,,,364 days,,,,,"Declared, not set",live3aem.tqa.can,"This cookie is commonly associated with customer survey and feedback functionality on a website, using software from Kampyle Ltd."
+Strictly Necessary Cookies,banner,OneTrust,kampyleUserSessionsCount,live3aem.tqa.can,,,,364 days,,,,,"Declared, not set",live3aem.tqa.can,"This cookie is commonly associated with customer survey and feedback functionality on a website, using software from Kampyle Ltd"
+Strictly Necessary Cookies,banner,OneTrust,langpref,www.tangerine.ca,,,,365 days,,,,,"Declared, not set",www.tangerine.ca,This cookie is used to set the default page language based on users previous selection.
+Strictly Necessary Cookies,banner,OneTrust,BCSI-CS-****,tangerine.ca,,,,365 days,,,,,"Declared, not set",tangerine.ca,"STC IB Proxy cookie
+"
+Strictly Necessary Cookies,banner,OneTrust,kndctr_0AAF22CE52827A080A490D4D_AdobeOrg_consent,.tqa.can,,,,180 days,,,,,"Declared, not set",.tqa.can,Used by Adobe Experience Platform to store the user’s consent preference for the website.
+Strictly Necessary Cookies,banner,OneTrust,TRANSACTION_TOKEN,secure.tangerine.ca,,,,Session,,,,,"Declared, not set",secure.tangerine.ca,"Secure site session token created by TPW
+"
+Strictly Necessary Cookies,banner,OneTrust,LAST_INVITATION_VIEW,www.tangerine.ca,,,,365 days,,,,,"Declared, not set",www.tangerine.ca,Records information about when surveys are presented and declined. Used for analytics and to customize frequency of survey presentation.
+Strictly Necessary Cookies,banner,OneTrust,_gat,tangerine.ca,,,,0 days,,,,,"Declared, not set",tangerine.ca,"This cookie name is associated with Google Universal Analytics, according to documentation it is used to throttle the request rate - limiting the collection of data on high traffic sites. It expires after 10 minutes."
+Strictly Necessary Cookies,banner,OneTrust,kampylePageLoadedTimestamp,live3aem.tqa.can,,,,364 days,,,,,"Declared, not set",live3aem.tqa.can,
+Strictly Necessary Cookies,banner,OneTrust,bm_sv,tangerine.ca,,,,0 days,,,,,"Declared, not set",tangerine.ca,This cookie is associated with Akamai and is used to differentiate between traffic from humans and bots.
+Strictly Necessary Cookies,banner,OneTrust,TngWeb,secure.tangerine.ca,,,,Session,,,,,"Declared, not set",secure.tangerine.ca,
+Strictly Necessary Cookies,banner,OneTrust,CTOK,tangerine.ca,,,,0 days,,,,,"Declared, not set",tangerine.ca,This cookie stores orangeKey.
+Strictly Necessary Cookies,banner,OneTrust,SURVEYDATA,secure.tangerine.ca,,,,Session,,,,,"Declared, not set",secure.tangerine.ca,"Secure site session tracking parameter created by TPW
+"
+Strictly Necessary Cookies,banner,OneTrust,DECLINED_DATE,live3aem.tqa.can,,,,365 days,,,,,"Declared, not set",live3aem.tqa.can,Records information about when surveys are presented and declined. Used for analytics and to customize frequency of survey presentation.
+Strictly Necessary Cookies,banner,OneTrust,kampyleUserSession,live3aem.tqa.can,,,,364 days,,,,,"Declared, not set",live3aem.tqa.can,"This cookie is commonly associated with customer survey and feedback functionality on a website, using software from Kampyle Ltd"
+Strictly Necessary Cookies,banner,OneTrust,rxvt,tangerine.ca,,,,Session,,,,,"Declared, not set",tangerine.ca,"This cookie is used to store two timestamps to determine session length and the end of a session.
+"
+Strictly Necessary Cookies,banner,OneTrust,kndctr_0AAF22CE52827A080A490D4D_AdobeOrg_identity,.tqa.can,,,,395 days,,,,,"Declared, not set",.tqa.can,"Used by Adobe Experience Platform to stores the ECID, as well as other information related to the ECID."
+Strictly Necessary Cookies,banner,OneTrust,io_token_7c6a6574-f011-4c9a-abdd-9894a102ccef,mpsnare.iesnare.com,,,,364 days,,,,,"Declared, not set",mpsnare.iesnare.com,"This domain is used by Iovation solution. Iovation is a solution working to prevent fraud on the secure site.
+"
+Strictly Necessary Cookies,banner,OneTrust,mdLogger,nebula-cdn.kampyle.com,,,,364 days,,,,,"Declared, not set",nebula-cdn.kampyle.com,"This cookie is commonly associated with customer survey and feedback functionality on a website, using software from Kampyle Ltd"
+Strictly Necessary Cookies,banner,OneTrust,kampyleUserPercentile,nebula-cdn.kampyle.com,,,,364 days,,,,,"Declared, not set",nebula-cdn.kampyle.com,"This cookie is commonly associated with customer survey and feedback functionality on a website, using software from Kampyle Ltd."
+Strictly Necessary Cookies,banner,OneTrust,kampyle_userid,nebula-cdn.kampyle.com,,,,364 days,,,,,"Declared, not set",nebula-cdn.kampyle.com,"This cookie is commonly associated with customer survey and feedback functionality on a website, using software from Kampyle Ltd."
+Strictly Necessary Cookies,banner,OneTrust,kampyleSessionPageCounter,nebula-cdn.kampyle.com,,,,364 days,,,,,"Declared, not set",nebula-cdn.kampyle.com,"This cookie is commonly associated with customer survey and feedback functionality on a website, using software from Kampyle Ltd"
+Strictly Necessary Cookies,banner,OneTrust,kampylePageLoadedTimestamp,nebula-cdn.kampyle.com,,,,364 days,,,,,"Declared, not set",nebula-cdn.kampyle.com,"This cookie is commonly associated with customer survey and feedback functionality on a website, using software from Kampyle Ltd."
+Strictly Necessary Cookies,banner,OneTrust,kampyleUserSession,nebula-cdn.kampyle.com,,,,364 days,,,,,"Declared, not set",nebula-cdn.kampyle.com,"This cookie is commonly associated with customer survey and feedback functionality on a website, using software from Kampyle Ltd
+"
+Strictly Necessary Cookies,banner,OneTrust,kampyleInvitePresented,nebula-cdn.kampyle.com,,,,365 days,,,,,"Declared, not set",nebula-cdn.kampyle.com,"This cookie is commonly associated with customer survey and feedback functionality on a website, using software from Kampyle Ltd."
+Strictly Necessary Cookies,banner,OneTrust,md_isSurveySubmittedInSession,nebula-cdn.kampyle.com,,,,365 days,,,,,"Declared, not set",nebula-cdn.kampyle.com,"This cookie is commonly associated with customer survey and feedback functionality on a website, using software from Kampyle Ltd"
+Strictly Necessary Cookies,banner,OneTrust,kampyleUserSessionsCount,nebula-cdn.kampyle.com,,,,364 days,,,,,"Declared, not set",nebula-cdn.kampyle.com,"This cookie is commonly associated with customer survey and feedback functionality on a website, using software from Kampyle Ltd
+"
+Functional Cookies,banner,OneTrust,sbCloseClicked,live3aem.tqa.can,,,,15 days,,,,,"Declared, not set",live3aem.tqa.can,"These cookies are placed by the smart banner feature of the Secure Site. To trigger it, visit the secure site (e.g. login screen) on a mobile browser. At the top you’ll see a banner appear that prompts you to download the mobile app. The banner impression and closing the banner will place these cookies
+"
+Functional Cookies,banner,OneTrust,PREF,youtube.com,,,,727 days,,,,,"Declared, not set",youtube.com,"This cookie, which may be set by Google or Doubleclick, may be used by advertising partners to build a profile of interests to show relevant ads on other sites. It works by uniquely identifying your browser and device."
+Functional Cookies,banner,OneTrust,laravel_session,laravel.com,,,,Session,,,,,"Declared, not set",laravel.com,"A cookie used by Laravel that stores session data, such as data for age verification and more."
+Functional Cookies,banner,OneTrust,rocketchatscreenshare,live3aem.tqa.can,,,,Session,,,,,"Declared, not set",live3aem.tqa.can,"This cookie us used by Rocket.Chat to enable or manage screen-sharing functionality during chats,calls or meetings.
+"
+Functional Cookies,banner,OneTrust,laravel_session_XXX,live3aem.tqa.can,,,,Session,,,,,"Declared, not set",live3aem.tqa.can,"A cookie used by Laravel that stores session data, such as data for age verification and more.
+"
+Functional Cookies,banner,OneTrust,XSRF-TOKEN,tangerine.ca,,,,1 days,,,,,"Declared, not set",tangerine.ca,"This cookie is written to help with site security in preventing Cross-Site Request Forgery attacks.
+"
+Functional Cookies,banner,OneTrust,rocketchatscreenshare,tangerine.ca,,,,Session,,,,,"Declared, not set",tangerine.ca,"This cookie us used by Rocket.Chat to enable or manage screen-sharing functionality during chats,calls or meetings."
+Functional Cookies,banner,OneTrust,mdLogger,secure.tangerine.ca,,,,364 days,,,,,"Declared, not set",secure.tangerine.ca,"This cookie is commonly associated with customer survey and feedback functionality on a website, using software from Kampyle Ltd"
+Functional Cookies,banner,OneTrust,offerBarDismissed,live3aem.tqa.can,,,,30 days,,,,,"Declared, not set",live3aem.tqa.can,"This cookie is set to 'true' if the persistent offer bar is dismissed by the user. Otherwise it's not set.
+"
+Functional Cookies,banner,OneTrust,XSRF-TOKEN,live3aem.tqa.can,,,,1 days,,,,,"Declared, not set",live3aem.tqa.can,"This cookie is written to help with site security in preventing Cross-Site Request Forgery attacks.
+"
+Functional Cookies,banner,OneTrust,mdLogger,www.tangerine.ca,,,,364 days,,,,,"Declared, not set",www.tangerine.ca,"This cookie is commonly associated with customer survey and feedback functionality on a website, using software from Kampyle Ltd"
+Functional Cookies,banner,OneTrust,sbViewClicked,live3aem.tqa.can,,,,90 days,,,,,"Declared, not set",live3aem.tqa.can,"These cookies are placed by the smart banner feature of the Secure Site. To trigger it, visit the secure site (e.g. login screen) on a mobile browser. At the top you’ll see a banner appear that prompts you to download the mobile app. The banner impression and closing the banner will place these cookies
+"
+Functional Cookies,banner,OneTrust,OutlookSession,tangerine.ca,,,,Session,,,,,"Declared, not set",tangerine.ca,The Outlook Session cookie is used by Microsoft Outlook or related Microsoft Services
+Functional Cookies,banner,OneTrust,_upscope__region,tangerine.ca,,,,30 days,,,,,"Declared, not set",tangerine.ca,"This cookie is a bolt on for whoson (live chat provider) and allows our agents to help customers navigate the site.
+"
+Functional Cookies,banner,OneTrust,_upscope__region,live3aem.tqa.can,,,,30 days,,,,,"Declared, not set",live3aem.tqa.can,This cookie is a bolt on for whoson (live chat provider) and allows our agents to help customers navigate the site.
+Functional Cookies,banner,OneTrust,offerBarDismissed,tangerine.ca,,,,30 days,,,,,"Declared, not set",tangerine.ca,This cookie is set to 'true' if the persistent offer bar is dismissed by the user. Otherwise it's not set.
+Functional Cookies,banner,OneTrust,laravel_session_XXX,tangerine.ca,,,,Session,,,,,"Declared, not set",tangerine.ca,"A cookie used by Laravel that stores session data, such as data for age verification and more."
+Functional Cookies,banner,OneTrust,X-OBG-EXPERIENCE,live3aem.tqa.can,,,,Session,,,,,"Declared, not set",live3aem.tqa.can,"A/B testing or Personalization
+"
+Functional Cookies,banner,OneTrust,X-OBG-EXPERIENCE,tangerine.ca,,,,Session,,,,,"Declared, not set",tangerine.ca,"A/B testing or Personalization
+"
+Functional Cookies,banner,OneTrust,s_cc,tangerine.ca,,,,Session,,,,,"Declared, not set",tangerine.ca,This cookie used to store information about cookies that have been detected on the site.
+Functional Cookies,banner,OneTrust,sbCloseClicked,secure.tangerine.ca,,,,15 days,,,,,"Declared, not set",secure.tangerine.ca,"These cookies are placed by the smart banner feature of the Secure Site. To trigger it, visit the secure site (e.g. login screen) on a mobile browser. At the top you’ll see a banner appear that prompts you to download the mobile app. The banner impression and closing the banner will place these cookies"
+Functional Cookies,banner,OneTrust,mdLogger,live3aem.tqa.can,,,,364 days,,,,,"Declared, not set",live3aem.tqa.can,
+Functional Cookies,banner,OneTrust,s_cc,live3aem.tqa.can,,,,Session,,,,,"Declared, not set",live3aem.tqa.can,"This cookie used to store information about cookies that have been detected on the site.
+"
+Functional Cookies,banner,OneTrust,OutlookSession,live3aem.tqa.can,,,,Session,,,,,"Declared, not set",live3aem.tqa.can,"The OutlookSession cookie is used by Microsoft Outlook or related Microsoft Services
+"
+Functional Cookies,banner,OneTrust,sbViewClicked,secure.tangerine.ca,,,,90 days,,,,,"Declared, not set",secure.tangerine.ca,"These cookies are placed by the smart banner feature of the Secure Site. To trigger it, visit the secure site (e.g. login screen) on a mobile browser. At the top you’ll see a banner appear that prompts you to download the mobile app. The banner impression and closing the banner will place these cookies"
+Functional Cookies,banner,OneTrust,SOCS,google.com,,,,180 days,,,,,"Declared, not set",google.com,This cookie is associated with Google Services.
+Functional Cookies,banner,OneTrust,YSC,youtube.com,,,,Session,,,,,"Declared, not set",youtube.com,"YouTube is a Google owned platform for hosting and sharing videos. YouTube collects user data through videos embedded in websites, which is aggregated with profile data from other Google services in order to display targeted advertising to web visitors across a broad range of their own and other websites."
+Functional Cookies,banner,OneTrust,VISITOR_INFO1_LIVE,youtube.com,,,,179 days,,,,,"Declared, not set",youtube.com,This cookie is used as a unique identifier to track viewing of videos
+Functional Cookies,banner,OneTrust,VISITOR_PRIVACY_METADATA,youtube.com,,,,179 days,,,,,"Declared, not set",youtube.com,"YouTube is a Google owned platform for hosting and sharing videos. YouTube collects user data through videos embedded in websites, which is aggregated with profile data from other Google services in order to display targeted advertising to web visitors across a broad range of their own and other websites."
+Functional Cookies,banner,OneTrust,__cfduid,cloudflare.com,,,,30 days,,,,,"Declared, not set",cloudflare.com,This cookie is to provide the identification of trusted web traffic.
+Functional Cookies,banner,OneTrust,fbsr_1701006430172891,connect.facebook.net,,,,365 days,,,,,"Declared, not set",connect.facebook.net,This domain is owned by Facebook. The main business activity is: Social Media
+Performance Cookies,banner,OneTrust,SL_G_WPT_TO,live3aem.tqa.can,,,,180 days,,,,,"Declared, not set",live3aem.tqa.can,"This cookie is associated with Smartlook, a session recording and user behavior analytics tool.
+"
+Performance Cookies,banner,OneTrust,ab.storage.deviceId.240e177d-4779-41c2-b484-3af37ffa8685,live3aem.tqa.can,,,,400 days,,,,,"Declared, not set",live3aem.tqa.can,"Randomly-generated string used to identify anonymous users, and to differentiate users’ devices and enables device-based messaging."
+Performance Cookies,banner,OneTrust,__mh_tt_s,tangerine.ca,,,,4629 days,,,,,"Declared, not set",tangerine.ca,We use this cookie to gather analytics on how you may use all of our social media platforms to return to our site.
+Performance Cookies,banner,OneTrust,SL_G_WPT_TO,tangerine.ca,,,,180 days,,,,,"Declared, not set",tangerine.ca,"This cookie is associated with Smartlook, a session recording and user behavior analytics tool."
+Performance Cookies,banner,OneTrust,WT_FPC,secure.tangerine.ca,,,,364 days,,,,,"Declared, not set",secure.tangerine.ca,"Cookie set by WebTrends analytics service, used to track and report on visitor behaviour on a site for performanceimprovement"
+Performance Cookies,banner,OneTrust,WT_FPC,tqa.can,,,,364 days,,,,,"Declared, not set",tqa.can,"Cookie set by WebTrends analytics service, used to track and report on visitor behaviour on a site for performanceimprovement"
+Performance Cookies,banner,OneTrust,SLG_G_WPT_TO,tangerine.ca,,,,180 days,,,,,"Declared, not set",tangerine.ca,"This cookie is associated with Smartlook, a session recording and user behavior analytics tool."
+Performance Cookies,banner,OneTrust,SLG_G_WPT_TO,live3aem.tqa.can,,,,180 days,,,,,"Declared, not set",live3aem.tqa.can,"This cookie is associated with Smartlook, a session recording and user behavior analytics tool.
+"
+Performance Cookies,banner,OneTrust,dtAdkSettings,dynatrace.com,,,,Session,,,,,"Declared, not set",dynatrace.com,"For hybrid applications, the dtAdk cookie allows to join a session from OneAgent for Mobile and a session from the RUM JavaScript so that these sessions appear as a single session, while the dtAdkSettings cookie is used for syncing settings between OneAgent for Mobile and the RUM JavaScript.
+"
+Performance Cookies,banner,OneTrust,dtAdk,dynatrace.com,,,,Session,,,,,"Declared, not set",dynatrace.com,"For hybrid applications, the dtAdk cookie allows to join a session from OneAgent for Mobile and a session from the RUM JavaScript so that these sessions appear as a single session, while the dtAdkSettings cookie is used for syncing settings between OneAgent for Mobile and the RUM JavaScript.
+"
+Targeting Cookies,banner,OneTrust,remote_sid,youtube.com,,,,36135 days,,,,,"Declared, not set",youtube.com,"This cookie is a so-called session cookie that enables basic functions of Youtube Video.
+"
+Targeting Cookies,banner,OneTrust,_gcl_dc,.tqa.can,,,,90 days,,,,,"Declared, not set",.tqa.can,Used by Google AdSense for experimenting with advertisement efficiency across websites using their services
+Targeting Cookies,banner,OneTrust,_gcl_gs,.tangerine.ca,,,,90 days,,,,,"Declared, not set",.tangerine.ca,Used by Google AdSense for experimenting with advertisement efficiency across websites using their services
+Targeting Cookies,banner,OneTrust,LAST_RESULT_ENTRY_KEY,www.youtube.com,,,,36135 days,,,,,"Declared, not set",www.youtube.com,"Stores the user's video player preferences using an embedded YouTube video.
+"
+Targeting Cookies,banner,OneTrust,_gcl_au,tqa.can,,,,80 days,,,,,"Declared, not set",tqa.can,Used by Google AdSense for experimenting with advertisement efficiency across websites using their services
+Targeting Cookies,banner,OneTrust,_gclxxxx,tqa.can,,,,89 days,,,,,"Declared, not set",tqa.can,
+Targeting Cookies,banner,OneTrust,_pin_unauth,.tqa.can,,,,365 days,,,,,"Declared, not set",.tqa.can,_pin_unauth is a first party cookie placed by the Pinterest tag when we are unable to match the user. It contains a unique UUID to group actions across pages.
+Targeting Cookies,banner,OneTrust,__Secure-3PSIDCC,google.com,,,,365 days,,,,,"Declared, not set",google.com,"Used to create a user profile and display relevant and personalized Google Ads to the user.
+"
+Targeting Cookies,banner,OneTrust,tngres,tqa.can,,,,13 days,,,,,"Declared, not set",tqa.can,
+Targeting Cookies,banner,OneTrust,shrres,tangerine.ca,,,,14 days,,,,,"Declared, not set",tangerine.ca,"This cookies is used by affiliate tracking
+"
+Targeting Cookies,banner,OneTrust,aamUniqueUser,tqa.can,,,,715 days,,,,,"Declared, not set",tqa.can,
+Targeting Cookies,banner,OneTrust,tngres,www.tangerine.ca,,,,13 days,,,,,"Declared, not set",www.tangerine.ca,This is a tracking cookie set when a user clicks on any insights cards.
+Targeting Cookies,banner,OneTrust,extres,tqa.can,,,,14 days,,,,,"Declared, not set",tqa.can,
+Targeting Cookies,banner,OneTrust,_gcl_dc,.tangerine.ca,,,,90 days,,,,,"Declared, not set",.tangerine.ca,Used by Google AdSense for experimenting with advertisement efficiency across websites using their services
+Targeting Cookies,banner,OneTrust,test_cookie,doubleclick.net,,,,0 days,,,,,"Declared, not set",doubleclick.net,This cookie is set by DoubleClick (which is owned by Google) to determine if the website visitor's browser supports cookies.
+Targeting Cookies,banner,OneTrust,_switch_session_id,.tqa.can,,,,8 days,,,,,"Declared, not set",.tqa.can,Used by SwithGrowth(MarTech vendor) which captures conversion interactions in this pixel to enable capabilities of the Conversion API. This pixel enables session_scoped interaction tracking. 
+Targeting Cookies,banner,OneTrust,afflres,tqa.can,,,,14 days,,,,,"Declared, not set",tqa.can,
+Targeting Cookies,banner,OneTrust,shrres,tqa.can,,,,14 days,,,,,"Declared, not set",tqa.can,
+Targeting Cookies,banner,OneTrust,extres,tangerine.ca,,,,14 days,,,,,"Declared, not set",tangerine.ca,"This cookies is used by affiliate tracking
+"
+Targeting Cookies,banner,OneTrust,ev_sync_dd,everesttech.net,,,,99 days,,,,,"Declared, not set",everesttech.net,"Advertising Cloud uses cookies to map ad engagement events to conversion events and, potentially, to use that information to optimize ad bids.
+"
+Targeting Cookies,banner,OneTrust,_switch_session,.tqa.can,,,,7 days,,,,,"Declared, not set",.tqa.can,Used by SwithGrowth(MarTech vendor) which captures conversion interactions in this pixel to enable capabilities of the Conversion API 
+Targeting Cookies,banner,OneTrust,aamUniqueUser,tangerine.ca,,,,715 days,,,,,"Declared, not set",tangerine.ca,"Adobe web tracking ID - DGW
+"
+Targeting Cookies,banner,OneTrust,_fbp,tqa.can,,,,89 days,,,,,"Declared, not set",tqa.can,Used by Facebook to deliver a series of advertisement products such as real time bidding from third party advertisers
+Targeting Cookies,banner,OneTrust,afflres,tangerine.ca,,,,14 days,,,,,"Declared, not set",tangerine.ca,"This cookies is used by affiliate tracking
+"
+Targeting Cookies,banner,OneTrust,_switch_session,.tangerine.ca,,,,7 days,,,,,"Declared, not set",.tangerine.ca,Used by SwithGrowth(MarTech vendor) which captures conversion interactions in this pixel to enable capabilities of the Conversion API 
+Targeting Cookies,banner,OneTrust,_gcl_aw,.tqa.can,,,,90 days,,,,,"Declared, not set",.tqa.can,Used by Google AdSense for experimenting with advertisement efficiency across websites using their services
+Targeting Cookies,banner,OneTrust,_gcl_aw,.tangerine.ca,,,,90 days,,,,,"Declared, not set",.tangerine.ca,Used by Google AdSense for experimenting with advertisement efficiency across websites using their services
+Targeting Cookies,banner,OneTrust,__Secure-3PSIDCC,youtube.com,,,,365 days,,,,,"Declared, not set",youtube.com,"Used to create a user profile and display relevant and personalized Google Ads to the user.
+"
+Targeting Cookies,banner,OneTrust,_gcl_gs,.tqa.can,,,,90 days,,,,,"Declared, not set",.tqa.can,Used by Google AdSense for experimenting with advertisement efficiency across websites using their services
+Targeting Cookies,banner,OneTrust,ndat,ninthdecimal.com,,,,364 days,,,,,"Declared, not set",ninthdecimal.com,"This domain is owned by ninthdecimal.com. The main business activity is: Marketing and Audience segmentation  powered by location data that build a precise understanding of consumers' physical world behavior. 
+"
+Targeting Cookies,banner,OneTrust,mics_lts,mediarithmics.com,,,,364 days,,,,,"Declared, not set",mediarithmics.com,"This domain is owned by mediarrithmics.com. They are an EU based company who provide solutions around retail (offline to online conversion attribution) and Media to help attribute campaign performance in post cookieless world
+"
+Targeting Cookies,banner,OneTrust,mics_uaid,mediarithmics.com,,,,364 days,,,,,"Declared, not set",mediarithmics.com,This domain is owned by mediarrithmics.com. They are an EU based company who provide solutions around retail (offline to online coversion attribution) and Media to help attribute campaign performance in post cookieless world.
+Targeting Cookies,banner,OneTrust,mics_vid,mediarithmics.com,,,,364 days,,,,,"Declared, not set",mediarithmics.com,This domain is owned by mediarrithmics.com. They are an EU based company who provide solutions around retail (offline to online conversion attribution) and Media to help attribute campaign performance in post cookieless world
+Targeting Cookies,banner,OneTrust,CONSENT,youtube.com,,,,729 days,,,,,"Declared, not set",youtube.com,"YouTube is a Google owned platform for hosting and sharing videos. YouTube collects user data through videos embedded in websites, which is aggregated with profile data from other Google services in order to display targeted advertising to web visitors across a broad range of their own and other websites."
+Targeting Cookies,banner,OneTrust,pt,ispot.tv,,,,729 days,,,,,"Declared, not set",ispot.tv,"This domain is owned by Ispot.tv. The main business activity is: real time TV data and analytics to enable TV advertising attribution
+"
+Targeting Cookies,banner,OneTrust,um,360yield.com,,,,87 days,,,,,"Declared, not set",360yield.com,"This domain is owned by Improve Digital, a company based in the Netherlands with offices in various EU locations. Improve Digital is itself majority owned by Swiss-based PubliGroupe. The company provides a technology platform to enable website owners to manage online third party advertising through their websites."
+Targeting Cookies,banner,OneTrust,tuuid,360yield.com,,,,87 days,,,,,"Declared, not set",360yield.com,"This domain is owned by Improve Digital, a company based in the Netherlands with offices in various EU locations. Improve Digital is itself majority owned by Swiss-based PubliGroupe. The company provides a technology platform to enable website owners to manage online third party advertising through their websites."
+Targeting Cookies,banner,OneTrust,umeh,360yield.com,,,,87 days,,,,,"Declared, not set",360yield.com,"This domain is owned by Improve Digital, a company based in the Netherlands with offices in various EU locations. Improve Digital is itself majority owned by Swiss-based PubliGroupe. The company provides a technology platform to enable website owners to manage online third party advertising through their websites."
+Targeting Cookies,banner,OneTrust,tuuid_lu,360yield.com,,,,87 days,,,,,"Declared, not set",360yield.com,"This domain is owned by Improve Digital, a company based in the Netherlands with offices in various EU locations. Improve Digital is itself majority owned by Swiss-based PubliGroupe. The company provides a technology platform to enable website owners to manage online third party advertising through their websites."
+Targeting Cookies,banner,OneTrust,A1,yahoo.com,,,,365 days,,,,,"Declared, not set",yahoo.com,This domain is owned by Yahoo. The main business activity is: Search / Advertising
+Targeting Cookies,banner,OneTrust,B,yahoo.com,,,,365 days,,,,,"Declared, not set",yahoo.com,This domain is owned by Yahoo. The main business activity is: Search / Advertising
+Targeting Cookies,banner,OneTrust,A1S,yahoo.com,,,,Session,,,,,"Declared, not set",yahoo.com,This domain is owned by Yahoo. The main business activity is: Search / Advertising
+Targeting Cookies,banner,OneTrust,cnx_userId,connatix.com,,,,29 days,,,,,"Declared, not set",connatix.com,"This domain is owned by Connatix. The main business activity: Video experience, advertising purpose."
+Targeting Cookies,banner,OneTrust,r1,bs.serving-sys.com,,,,Session,,,,,"Declared, not set",bs.serving-sys.com,This domain is owned by Sizmek (formerly DG MediaMind). They provide multi-platform targeted advertising services.
+Targeting Cookies,banner,OneTrust,_fbc,facebook.com,,,,90 days,,,,,"Declared, not set",facebook.com,This cookie is used to store last visit on Facebook.
+Targeting Cookies,banner,OneTrust,eyeblaster,serving-sys.com,,,,0 days,,,,,"Declared, not set",serving-sys.com,This domain is owned by Sizmek (formerly DG MediaMind). They provide multi-platform targeted advertising services.
+Targeting Cookies,banner,OneTrust,u2,serving-sys.com,,,,29 days,,,,,"Declared, not set",serving-sys.com,This domain is owned by Sizmek (formerly DG MediaMind). They provide multi-platform targeted advertising services.
+Targeting Cookies,banner,OneTrust,SERVERID,eyeota.net,,,,0 days,,,,,"Declared, not set",eyeota.net,"This domain is owned by Eyeota, a global company specialising in audience data to enable targeting of advertising based on visitor profiling."
+Targeting Cookies,banner,OneTrust,_ttp,tiktok.com,,,,389 days,,,,,"Declared, not set",tiktok.com,"This domain is owned by Tik Tok. The main business activity is: Market and Audience Segmentation, Targeted advertising services."
+Targeting Cookies,banner,OneTrust,UID,ads.stickyadstv.com,,,,27 days,,,,,"Declared, not set",ads.stickyadstv.com,"This domain is owned by StickyAdsTV, a French company providing online video advertising services."
+Targeting Cookies,banner,OneTrust,uid-bp-xxxxx,ads.stickyadstv.com,,,,13 days,,,,,"Declared, not set",ads.stickyadstv.com,"This domain is owned by StickyAdsTV, a French company providing online video advertising services."
+Targeting Cookies,banner,OneTrust,SEUNCY,semasio.net,,,,362 days,,,,,"Declared, not set",semasio.net,"This domain is owned by Semasio, a German business specialising in profiling and behavioural targeting of consumers. "
+Targeting Cookies,banner,OneTrust,C,adform.net,,,,29 days,,,,,"Declared, not set",adform.net,This domain is owned by Adform. The main business activity is: Real time bidding for display advertising to targeted audiences.
+Targeting Cookies,banner,OneTrust,everest_session_v2,everesttech.net,,,,Session,,,,,"Declared, not set",everesttech.net,This domain is owned by Adobe. The main business activity is: Advertising
+Targeting Cookies,banner,OneTrust,_kuid_,krxd.net,,,,177 days,,,,,"Declared, not set",krxd.net,Cookie used by NetworkAd.net for purpose of targeting.
+Targeting Cookies,banner,OneTrust,ab,agkn.com,,,,362 days,,,,,"Declared, not set",agkn.com,"This domain is owned by Aggregate Knowledge, which has been acquired by Neustar Inc. Aggregate Knowledge provides a data management platform which enables real time targeting and consumer profiling functionality. "
+Targeting Cookies,banner,OneTrust,u,agkn.com,,,,362 days,,,,,"Declared, not set",agkn.com,"This domain is owned by Aggregate Knowledge, which has been acquired by Neustar Inc. Aggregate Knowledge provides a data management platform which enables real time targeting and consumer profiling functionality. "
+Targeting Cookies,banner,OneTrust,,www.facebook.com,,,,Session,,,,,"Declared, not set",www.facebook.com,"This domain is owned by Facebook, which is the world's largest social networking service. As a third party host provider, it mostly collects data on the interests of users via widgets such as the 'Like' button found on many websites. This is used to serve targeted advertising to its users when logged into its services. In 2014 it also started serving up behaviourally targeted advertising on other websites, similar to most dedicated online marketing companies."
+Targeting Cookies,banner,OneTrust,c,bidswitch.net,,,,362 days,,,,,"Declared, not set",bidswitch.net,This domain is owned by IPONWEB and is used to provide a real time bidding platform for online advertising.
+Targeting Cookies,banner,OneTrust,tuuid_lu,bidswitch.net,,,,362 days,,,,,"Declared, not set",bidswitch.net,This domain is owned by IPONWEB and is used to provide a real time bidding platform for online advertising.
+Targeting Cookies,banner,OneTrust,tuuid,bidswitch.net,,,,362 days,,,,,"Declared, not set",bidswitch.net,This domain is owned by IPONWEB and is used to provide a real time bidding platform for online advertising.
+Targeting Cookies,banner,OneTrust,bkpa,bluekai.com,,,,180 days,,,,,"Declared, not set",bluekai.com,This domain is owned by Blue Kai. The main business activity is: Advertising/Audience Targeting
+Targeting Cookies,banner,OneTrust,bku,bluekai.com,,,,180 days,,,,,"Declared, not set",bluekai.com,This domain is owned by Blue Kai. The main business activity is: Advertising/Audience Targeting
+Targeting Cookies,banner,OneTrust,tvid,tremorhub.com,,,,365 days,,,,,"Declared, not set",tremorhub.com,This domain is owned by Tremor Video which provides a marketplace for online video based cross-device advertising.
+Targeting Cookies,banner,OneTrust,tv_UIAM,tremorhub.com,,,,730 days,,,,,"Declared, not set",tremorhub.com,This domain is owned by Tremor Video which provides a marketplace for online video based cross-device advertising.
+Targeting Cookies,banner,OneTrust,UID,scorecardresearch.com,,,,719 days,,,,,"Declared, not set",scorecardresearch.com,This domain is owned by ScorecardResearch (comScore). The main business activity is: Advertising. The cookies in this domain have lifespans of 2 years.
+Targeting Cookies,banner,OneTrust,KTPCACOOKIE,pubmatic.com,,,,0 days,,,,,"Declared, not set",pubmatic.com,This domain is owned by Pubmatic. It operates an advertising exchange platform where online publishers can sell targeted advertising space to media buyers using real time bidding.
+Targeting Cookies,banner,OneTrust,d,quantserve.com,,,,89 days,,,,,"Declared, not set",quantserve.com,"This domain is owned by Quantcast. The main business activity is: Market and Audience Segmentation, Targeted advertising services"
+Targeting Cookies,banner,OneTrust,sambapxid,ads.samba.tv,,,,395 days,,,,,"Declared, not set",ads.samba.tv,"This domain is owned by Samba TV. The main business activity is: Market and Audience Segmentation, Targeted advertising services, enabling personalization
+"

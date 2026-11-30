@@ -1,0 +1,47 @@
+# External-holdout batch 2, 2026-11-26: kept out of training entirely (--external-holdout), with batch 1
+# (banner_sites_holdout_2026-11-26.txt). From 341 new candidates (candidates_holdout2_2026-11-26_verified.csv):
+# 46 usable (13%). Site = final_host. Dropped:
+#   already collected (redirect): ikea.se (www.ikea.com), lufthansa.de (www.lufthansa.com), puma.de (eu.puma.com; puma.com)
+#   sister brands: coral.co.uk (Entain; ladbrokes.com kept), jyllands-posten.dk (JP/Politikens Hus; politiken.dk kept)
+# Columns: host vendor-folder
+www.20min.ch onetrust
+www.apollo.de onetrust
+www.auchan.fr onetrust
+www.aviva.com onetrust
+www.belfius.be onetrust
+betway.com onetrust
+www.blick.ch onetrust
+www.brooklinen.com onetrust
+www.butlins.com onetrust
+www.centerparcs.co.uk onetrust
+www.colruyt.be onetrust
+www.conad.it onetrust
+www.ctvnews.ca onetrust
+us.dollarshaveclub.com ketch
+www.ergo.de onetrust
+it.finecobank.com onetrust
+www.firstbus.co.uk onetrust
+www.grab.com onetrust
+www.greenhouse.com onetrust
+www.ilsole24ore.com onetrust
+www.koodomobile.com onetrust
+help.ladbrokes.com onetrust
+later.com transcend
+www.cazoo.co.uk onetrust
+www.national-lottery.co.uk onetrust
+www.orange.es onetrust
+www.paylocity.com onetrust
+politiken.dk cookiebot
+prezzo.co.uk cookiebot
+www.priceline.com.au ketch
+rothys.com onetrust
+www.rtve.es onetrust
+www.seasaltcornwall.com onetrust
+www.tangerine.ca onetrust
+www.tele2.se onetrust
+www.theaa.com onetrust
+www.thetrainline.com onetrust
+www.tuftandneedle.com onetrust
+tv2.dk onetrust
+wagamama.com onetrust
+zip.co onetrust

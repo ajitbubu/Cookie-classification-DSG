@@ -1,0 +1,448 @@
+category,categorySource,cmp,name,domain,path,party,expires,declaredDuration,httpOnly,secure,sameSite,partitioned,status,provider,description
+Strictly Necessary Cookies,banner,OneTrust,GlobalE_Analytics,rothys.com,/collections,First party,Session,Session,false,false,unspecified,false,Declared & set,rothys.com,This cookie name is associated with Global-E which is used to store cookie policies and privacy policies across multiple sessions and websites.
+Strictly Necessary Cookies,banner,OneTrust,__apex_test__,.rothys.com,/collections,First party,Session,Session,false,false,unspecified,false,Declared & set,rothys.com,This cookie name __apex_test__ is used to check whether cookies can be placed for various purposes.
+Strictly Necessary Cookies,banner,OneTrust,GlobalE_Analytics,rothys.com,/pages,First party,Session,Session,false,false,unspecified,false,Declared & set,rothys.com,This cookie name is associated with Global-E which is used to store cookie policies and privacy policies across multiple sessions and websites.
+Strictly Necessary Cookies,banner,OneTrust,__apex_test__,.rothys.com,/pages,First party,Session,Session,false,false,unspecified,false,Declared & set,rothys.com,This cookie name __apex_test__ is used to check whether cookies can be placed for various purposes.
+Strictly Necessary Cookies,banner,OneTrust,_shopify_essential,rothys.com,/,First party,365.00 days,364 days,true,true,lax,false,Declared & set,rothys.com,This cookie name is associated with Shopify which is used to contain essential information for the correct functionality of a store such as session and checkout information and anti-tampering data.
+Functional Cookies,banner,OneTrust,_shopify_analytics,rothys.com,/,First party,365.00 days,0 days,true,true,lax,false,Declared & set,rothys.com,
+Targeting Cookies,banner,OneTrust,_shopify_marketing,rothys.com,/,First party,365.00 days,0 days,true,true,lax,false,Declared & set,rothys.com,This cookie name is associated with Shopify which is used to contain marketing data for buyer surfaces such as the storefront or checkout.
+Functional Cookies,banner,OneTrust,localization,rothys.com,/,First party,365.00 days,364 days,false,false,lax,false,Declared & set,rothys.com,"These cookies are set on pages with the Flickr widget.
+"
+Strictly Necessary Cookies,banner,OneTrust,cart_currency,rothys.com,/,First party,14.00 days,13 days,false,false,lax,false,Declared & set,rothys.com,"Used by Shopify, set after a checkout is completed to ensure that new carts are in the same currency as the last checkout."
+Targeting Cookies,banner,OneTrust,_ld_ss,rothys.com,/,First party,Session,Session,false,false,unspecified,false,Declared & set,rothys.com,
+Functional Cookies,banner,OneTrust,_shop_app_essential,.shop.app,/,Third party,365.00 days,364 days,true,true,none,false,Declared & set,shop.app,"This domain is associated with Shopify's Shop app, which provides a shopping assistant experience for users, including personalized recommendations and order tracking."
+Functional Cookies,banner,OneTrust,ConstructorioID_client_id,.rothys.com,/,First party,365.00 days,364 days,false,false,unspecified,false,Declared & set,rothys.com,
+Unclassified,none,,storefront_url,rothys.com,/,First party,30.00 days,,false,true,lax,false,Not declared,,
+Targeting Cookies,banner,OneTrust,ppid,rothys.com,/,First party,6.79 days,6 days,false,false,unspecified,false,Declared & set,rothys.com,
+Performance Cookies,banner,OneTrust,_ga,.rothys.com,/,First party,400.00 days,399 days,false,false,unspecified,false,Declared & set,rothys.com,"This cookie name is associated with Google Universal Analytics - which is a significant update to Google's more commonly used analytics service. This cookie is used to distinguish unique users by assigning a randomly generated number as a client identifier. It is included in each page request in a site and used to calculate visitor, session and campaign data for the sites analytics reports.  By default it is set to expire after 2 years, although this is customisable by website owners."
+Functional Cookies,banner,OneTrust,swym-session-id,.rothys.com,/,First party,0.02 days,0 days,false,true,none,false,Declared & set,rothys.com,
+Functional Cookies,banner,OneTrust,swym-pid,.rothys.com,/,First party,365.00 days,364 days,false,true,none,false,Declared & set,rothys.com,
+Targeting Cookies,banner,OneTrust,_ttp,.tiktok.com,/,Third party,390.00 days,89 days,false,true,none,false,Declared & set,com,"This cookie is typically associated with the use of Taptap Digital, a company specializing in digital advertising. It is used for tracking and ad personalization purposes."
+Unclassified,none,,_gcl_au,.rothys.com,/,First party,90.00 days,,false,false,unspecified,false,"Declared, conflicting",,
+Targeting Cookies,banner,OneTrust,MUID,.bing.com,/,Third party,390.00 days,389 days,false,true,none,false,Declared & set,bing.com,This domain is owned by Mircosoft - it is the site for the search engine Bing.
+Targeting Cookies,banner,OneTrust,MR,.bat.bing.com,/,Third party,7.00 days,6 days,false,true,none,false,Declared & set,bat.bing.com,This domain is owned by Microsoft - it is the site for the search engine Bing.
+Targeting Cookies,banner,OneTrust,ab,.agkn.com,/,Third party,365.00 days,364 days,false,true,none,false,Declared & set,agkn.com,"This domain is owned by Aggregate Knowledge, which has been acquired by Neustar Inc. Aggregate Knowledge provides a data management platform which enables real time targeting and consumer profiling functionality. "
+Targeting Cookies,banner,OneTrust,IDE,.doubleclick.net,/,Third party,400.00 days,389 days,true,true,none,false,Declared & set,doubleclick.net,This domain is owned by Doubleclick (Google). The main business activity is: Doubleclick is Googles real time bidding advertising exchange
+Strictly Necessary Cookies,banner,OneTrust,ajs_anonymous_id,.rothys.com,/,First party,365.00 days,364 days,false,false,lax,false,Declared & set,rothys.com,These cookies are generally used for Analytics and help count how many people visit a certain site by tracking if you have visited before. This cookie has a lifespan of 1 year.
+Performance Cookies,banner,OneTrust,analytics_session_id,.rothys.com,/,First party,365.00 days,364 days,false,false,lax,false,Declared & set,rothys.com,
+Targeting Cookies,banner,OneTrust,_tt_enable_cookie,.rothys.com,/,First party,390.00 days,89 days,false,false,unspecified,false,Declared & set,com,This cookie name is associated with TikTok which is used to collect data about behavior and purchases on the website and to measure the effect of advertising. It is also used to track website activity to help optimize advertising efforts.
+Targeting Cookies,banner,OneTrust,_ttp,.rothys.com,/,First party,395.72 days,89 days,false,true,lax,false,Declared & set,com,"This cookie is typically associated with the use of Taptap Digital, a company specializing in digital advertising. It is used for tracking and ad personalization purposes."
+Functional Cookies,banner,OneTrust,_pin_unauth,.rothys.com,/,First party,365.00 days,364 days,false,false,unspecified,false,Declared & set,rothys.com,"This cookie is assocate with pinterest.  It is used to track the usage of services.
+"
+Functional Cookies,banner,OneTrust,ometria_consent,.rothys.com,/,First party,365.00 days,364 days,false,false,unspecified,false,Declared & set,rothys.com,
+Functional Cookies,banner,OneTrust,swym-v-ckd,.rothys.com,/,First party,0.02 days,0 days,false,true,none,false,Declared & set,rothys.com,
+Functional Cookies,banner,OneTrust,swym-swymRegid,.rothys.com,/,First party,365.00 days,364 days,false,true,none,false,Declared & set,rothys.com,
+Targeting Cookies,banner,OneTrust,_fbp,.rothys.com,/,First party,90.00 days,89 days,false,true,lax,false,Declared & set,rothys.com,Used by Facebook to deliver a series of advertisement products such as real time bidding from third party advertisers
+Targeting Cookies,banner,OneTrust,AMP_MKTG_1fce28d127,.rothys.com,/,First party,365.00 days,364 days,false,false,lax,false,Declared & set,rothys.com,Supports Amplitude product analytics.
+Targeting Cookies,banner,OneTrust,__ps_r,.rothys.com,/,First party,365.00 days,364 days,false,true,none,false,Declared & set,rothys.com,This cookie name is associated with Amazon which is used to capture referral information to attribute traffic sources and optimize marketing campaigns.
+Strictly Necessary Cookies,banner,OneTrust,__ps_sr,.rothys.com,/,First party,0.02 days,0 days,false,true,none,false,Declared & set,rothys.com,This cookie name is used to manage user opt-out preferences for non-functional cookies.
+Functional Cookies,banner,OneTrust,__ps_lu,.rothys.com,/,First party,365.00 days,364 days,false,true,none,false,Declared & set,rothys.com,This cookie name is associated with Amazon which is used to record the last user interaction or visit to help tailor marketing messages and improve user experience.
+Strictly Necessary Cookies,banner,OneTrust,__ps_slu,.rothys.com,/,First party,0.02 days,0 days,false,true,none,false,Declared & set,rothys.com,This cookie name is used to manage user's opt-out preferences for non-functional cookies and show a pop-up with an explanation about cookies when visiting the website for the first time.
+Targeting Cookies,banner,OneTrust,__ps_did,.rothys.com,/,First party,365.00 days,364 days,false,true,none,false,Declared & set,rothys.com,"This cookie name __ps_did is associated with services like Saxo Services, Amazon, ICAEW, Microsoft Clarity and Microsoft Advertising which is used for tracking user interactions and advertising purposes."
+Strictly Necessary Cookies,banner,OneTrust,__ps_fva,.rothys.com,/,First party,365.00 days,364 days,false,true,none,false,Declared & set,rothys.com,This cookie name is associated with storing user preferences and consent regarding the use of cookies on the website.
+Strictly Necessary Cookies,banner,OneTrust,__attn_eat_id,.rothys.com,/,First party,390.00 days,389 days,false,true,lax,true,Declared & set,rothys.com,This cookie name is associated with naturalcycles.com which is used to maintain pending HTTP requests over a period of one year.
+Targeting Cookies,banner,OneTrust,fr,.facebook.com,/,Third party,90.00 days,90 days,true,true,none,false,Declared & set,facebook.com,"Contains browser and user unique ID combination, used for targeted advertising."
+Strictly Necessary Cookies,banner,OneTrust,__cf_bm,.global-e.com,/,Third party,0.02 days,0 days,true,true,none,true,Declared & set,global-e.com,This is a CloudFoundry cookie
+Targeting Cookies,banner,OneTrust,__attentive_id,.rothys.com,/,First party,390.00 days,389 days,false,true,unspecified,false,Declared & set,rothys.com,
+Strictly Necessary Cookies,banner,OneTrust,__attentive_session_id,.rothys.com,/,First party,0.02 days,0 days,false,true,unspecified,false,Declared & set,rothys.com,This cookie name is associated with cdn.attn.tv which is used to maintain session state across pages.
+Targeting Cookies,banner,OneTrust,__attentive_cco,.rothys.com,/,First party,390.00 days,389 days,false,true,unspecified,false,Declared & set,rothys.com,
+Strictly Necessary Cookies,banner,OneTrust,_attn_bopd_,.rothys.com,/,First party,390.00 days,389 days,false,true,unspecified,false,Declared & set,rothys.com,This cookie name is associated with managing user opt-out preferences and consent for non-functional cookies.
+Functional Cookies,banner,OneTrust,GlobalE_Consent,.rothys.com,/,First party,Session,364 days,false,false,unspecified,false,Declared & set,rothys.com,
+Targeting Cookies,banner,OneTrust,__attentive_ss_referrer,.rothys.com,/,First party,0.02 days,389 days,false,true,unspecified,false,Declared & set,rothys.com,
+Targeting Cookies,banner,OneTrust,__attentive_dv,.rothys.com,/,First party,1.00 days,389 days,false,true,unspecified,false,Declared & set,rothys.com,
+Targeting Cookies,banner,OneTrust,_dcid,.rothys.com,/,First party,400.00 days,399 days,false,true,lax,false,Declared & set,rothys.com,
+Unclassified,none,,__attn_shp_cid,rothys.com,/,First party,365.00 days,,false,true,lax,false,Not declared,,
+Strictly Necessary Cookies,banner,OneTrust,cart,rothys.com,/,First party,91.00 days,30 days,false,false,lax,false,Declared & set,rothys.com,Used by Shopify in connection with shopping cart.
+Functional Cookies,banner,OneTrust,language,rothys.com,/,First party,1.00 days,0 days,false,false,unspecified,false,Declared & set,rothys.com,"There are many different types of cookies associated with this name, and a more detailed look at how it is used on a particular website is generally recommended.  However, in most cases it will likely be used to store language preferences, potentially to serve up content in the stored language. The ICC category given here is based on this usage."
+Unclassified,none,,ledgerCurrency,rothys.com,/,First party,1.00 days,,false,false,unspecified,false,Not declared,,
+Functional Cookies,banner,OneTrust,session-token,.amazon.com,/,Third party,365.00 days,364 days,false,true,none,false,Declared & set,amazon.com,"Identifies the current session, the user and their shopping cart."
+Functional Cookies,banner,OneTrust,session-id,.amazon.com,/,Third party,365.00 days,364 days,false,true,none,false,Declared & set,amazon.com,"Identifies the current session, the user and their shopping cart."
+Functional Cookies,banner,OneTrust,session-id-time,.amazon.com,/,Third party,365.00 days,364 days,false,true,none,false,Declared & set,amazon.com,"Identifies the current session, the user and their shopping cart."
+Functional Cookies,banner,OneTrust,session-id-apay,.amazon.com,/,Third party,365.00 days,364 days,false,true,none,false,Declared & set,amazon.com,"Identifies the current session, the user and their shopping cart."
+Strictly Necessary Cookies,banner,OneTrust,apay-session-set,rothys.com,/,First party,365.00 days,364 days,false,true,none,false,Declared & set,rothys.com,
+Strictly Necessary Cookies,banner,OneTrust,OptanonAlertBoxClosed,.rothys.com,/,First party,365.00 days,364 days,false,false,lax,false,Declared & set,rothys.com,This cookie is set by websites using certain versions of the cookie law compliance solution from OneTrust.  It is set after visitors have seen a cookie information notice and in some cases only when they actively close the notice down.  It enables the website not to show the message more than once to a user.  The cookie has a one year lifespan and contains no personal information.
+Functional Cookies,banner,OneTrust,swym-o_s,.rothys.com,/,First party,0.02 days,0 days,false,true,none,false,Declared & set,rothys.com,
+Targeting Cookies,banner,OneTrust,first_pla_call,rothys.com,/,First party,30.00 days,29 days,false,true,lax,false,Declared & set,rothys.com,This cookie name is associated with Google which is used to target cookies for advertising purposes.
+Unclassified,none,,__attentive_vf,.rothys.com,/,First party,1.00 days,,false,true,unspecified,false,Not declared,,
+Strictly Necessary Cookies,banner,OneTrust,__apex_test__,.rothys.com,/,First party,Session,Session,false,false,unspecified,false,Declared & set,rothys.com,This cookie name __apex_test__ is used to check whether cookies can be placed for various purposes.
+Strictly Necessary Cookies,banner,OneTrust,GlobalE_Analytics,rothys.com,/,First party,Session,Session,false,false,unspecified,false,Declared & set,rothys.com,This cookie name is associated with Global-E which is used to store cookie policies and privacy policies across multiple sessions and websites.
+Functional Cookies,banner,OneTrust,ConstructorioID_client_id,rothys.com,/,First party,365.00 days,364 days,false,false,unspecified,false,Declared & set,rothys.com,
+Unclassified,none,,_shopify_cmp,.rothys.com,/,First party,365.25 days,,false,true,lax,false,Not declared,,
+Performance Cookies,banner,OneTrust,_ga_JHPJVTQNV6,.rothys.com,/,First party,400.00 days,729 days,false,false,unspecified,false,Declared & set,rothys.com,_ga
+Targeting Cookies,banner,OneTrust,_uetsid,.rothys.com,/,First party,1.00 days,0 days,false,false,unspecified,false,Declared & set,rothys.com,This cookie is used by Bing to determine what ads should be shown that may be relevant to the end user perusing the site. 
+Targeting Cookies,banner,OneTrust,_uetvid,.rothys.com,/,First party,390.00 days,389 days,false,false,unspecified,false,Declared & set,rothys.com,Used by Bing Ads to store and track visits across websites
+Performance Cookies,banner,OneTrust,_ga_H7273PJ5GF,.rothys.com,/,First party,400.00 days,729 days,false,false,unspecified,false,Declared & set,rothys.com,_ga
+Strictly Necessary Cookies,banner,OneTrust,OptanonConsent,.rothys.com,/,First party,365.00 days,364 days,false,false,lax,false,Declared & set,rothys.com,"This cookie is set by the cookie compliance solution from OneTrust. It stores information about the categories of cookies the site uses and whether visitors have given or withdrawn consent for the use of each category. This enables site owners to prevent cookies in each category from being set in the users browser, when consent is not given. The cookie has a normal lifespan of one year, so that returning visitors to the site will have their preferences remembered. It contains no information that can identify the site visitor."
+Performance Cookies,banner,OneTrust,ometria,.rothys.com,/,First party,365.00 days,364 days,false,false,unspecified,false,Declared & set,rothys.com,"This cookie name is associated with Ometria which is used to identify contacts on a website, track sessions, and re-identify returning contacts using a first-party cookie hosted on the user's domain."
+Strictly Necessary Cookies,banner,OneTrust,GLBE_SESS_ID,.rothys.com,/,First party,400.00 days,399 days,false,false,lax,false,Declared & set,rothys.com,
+Performance Cookies,banner,OneTrust,analytics_session_id.last_access,.rothys.com,/,First party,365.00 days,364 days,false,false,lax,false,Declared & set,rothys.com,
+Targeting Cookies,banner,OneTrust,ttcsid_CAUVUTRC77U5NQUHGVVG,.rothys.com,/,First party,390.00 days,89 days,false,false,unspecified,false,Declared & set,rothys.com,"This cookie name is associated with TikTok which is used to enable TikTok Ads session tracking by assigning a unique session ID to users who click on TikTok ads, allowing for the attribution of user behavior and conversions within the same session.This cookie is associated with TikTok. It helps track your activity on the platform, including how you interact with their embedded services on other websites."
+Targeting Cookies,banner,OneTrust,ttcsid,.rothys.com,/,First party,390.00 days,89 days,false,false,unspecified,false,Declared & set,rothys.com,"This cookie name is associated with TikTok which is used to enable TikTok Ads session tracking by assigning a unique session ID to users who click on TikTok ads, allowing for the attribution of user behavior and conversions within the same session.This cookie is associated with TikTok. It helps track your activity on the platform, including how you interact with their embedded services on other websites."
+Targeting Cookies,banner,OneTrust,AMP_1fce28d127,.rothys.com,/,First party,365.00 days,364 days,false,false,lax,false,Declared & set,rothys.com,Supports Amplitude product analytics.
+Targeting Cookies,banner,OneTrust,_attn_,.rothys.com,/,First party,390.00 days,389 days,false,true,strict,false,Declared & set,rothys.com,
+Targeting Cookies,banner,OneTrust,_pinterest_ct_ua,.ct.pinterest.com,/,Third party,365.00 days,364 days,false,true,none,false,Declared & set,ct.pinterest.com,
+Targeting Cookies,banner,OneTrust,__attentive_pv,.rothys.com,/,First party,0.02 days,389 days,false,true,unspecified,false,Declared & set,rothys.com,
+Functional Cookies,banner,OneTrust,__stripe_mid,returns.rothys.com,,,,364 days,,,,,"Declared, not set",returns.rothys.com,Stripe is used to making credit card payments. Stripe uses a cookie to remember who you are and to enable the website to process payments without storing any credit card information on its own servers.
+Functional Cookies,banner,OneTrust,__stripe_sid,returns.rothys.com,,,,0 days,,,,,"Declared, not set",returns.rothys.com,Stripe is used to making credit card payments. Stripe uses a cookie to remember who you are and to enable the website to process payments without storing any credit card information on its own servers.
+Functional Cookies,banner,OneTrust,__tld__,rothys.com,,,,Session,,,,,"Declared, not set",rothys.com,__tld__
+Functional Cookies,banner,OneTrust,__verify,rothys.com,,,,364 days,,,,,"Declared, not set",rothys.com,
+Functional Cookies,banner,OneTrust,_hjIncludedInPageviewSample,rothys.com,,,,0 days,,,,,"Declared, not set",rothys.com,
+Functional Cookies,banner,OneTrust,_hjIncludedInSessionSample,rothys.com,,,,0 days,,,,,"Declared, not set",rothys.com,
+Functional Cookies,banner,OneTrust,_hjIncludedInSessionSample,shop.rothys.com,,,,0 days,,,,,"Declared, not set",shop.rothys.com,
+Functional Cookies,banner,OneTrust,_sp_id.xxxx,rothys.com,,,,Session,,,,,"Declared, not set",rothys.com,simplybusiness.co.uk
+Functional Cookies,banner,OneTrust,_sp_ses.xxxx,rothys.com,,,,0 days,,,,,"Declared, not set",rothys.com,simplybusiness.co.uk
+Functional Cookies,banner,OneTrust,_sp_xxxxxxxxxx,rothys.com,,,,0 days,,,,,"Declared, not set",rothys.com,simplybusiness.co.uk
+Functional Cookies,banner,OneTrust,_sp_xxxxxxxxxx,shop.rothys.com,,,,0 days,,,,,"Declared, not set",shop.rothys.com,simplybusiness.co.uk
+Functional Cookies,banner,OneTrust,ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789+/,rothys.com,,,,Session,,,,,"Declared, not set",rothys.com,ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789+/
+Functional Cookies,banner,OneTrust,ajs%3Acookies,rothys.com,,,,365 days,,,,,"Declared, not set",rothys.com,"This cookie supports use, service performance, and functionality of websites. Cookies in this domain have lifespan of 1 year."
+Functional Cookies,banner,OneTrust,ajs%3Atest,rothys.com,,,,365 days,,,,,"Declared, not set",rothys.com,This performance cookie counts visits and tracks other website traffic-related metrics. Cookies in this domain have lifespan of 1 year.
+Functional Cookies,banner,OneTrust,cookietest,rothys.com,,,,Session,,,,,"Declared, not set",rothys.com,"Common cookie name could have a number of different origins.  Where this is first party and a session cookie, its most likely to do with checking to see if the browser is set to block or allow cookies."
+Functional Cookies,banner,OneTrust,dropahintCallToAction,rothys.com,,,,6 days,,,,,"Declared, not set",rothys.com,"Used by ""Drop a Hint 2.0"" Shopify app"
+Functional Cookies,banner,OneTrust,dropahintid,rothys.com,,,,364 days,,,,,"Declared, not set",rothys.com,"Used by ""Drop a Hint 2.0"" Shopify app"
+Functional Cookies,banner,OneTrust,FPID,rothys.com,,,,730 days,,,,,"Declared, not set",rothys.com,"When using this particular Client for proxying Google Analytics requests, the Server container introduces a new cookie that is only accessible to the webserver and not to browser JavaScript. This cookie is named FPID (First Party Identifier) by default. The value stored in FPID will be used for setting the Client ID in the request to Google’s servers."
+Functional Cookies,banner,OneTrust,FPLC,rothys.com,,,,0 days,,,,,"Declared, not set",rothys.com,Server-side GTM -- This FPLC cookie is the cross-domain linker cookie hashed from the FPID cookie.
+Functional Cookies,banner,OneTrust,glbe-country-promt,rothys.com,,,,Session,,,,,"Declared, not set",rothys.com,
+Functional Cookies,banner,OneTrust,ig-fv,rothys.com,,,,364 days,,,,,"Declared, not set",rothys.com,
+Functional Cookies,banner,OneTrust,ig-id,rothys.com,,,,364 days,,,,,"Declared, not set",rothys.com,
+Functional Cookies,banner,OneTrust,ig-ignored,rothys.com,,,,0 days,,,,,"Declared, not set",rothys.com,
+Functional Cookies,banner,OneTrust,ig-pv,rothys.com,,,,364 days,,,,,"Declared, not set",rothys.com,
+Functional Cookies,banner,OneTrust,ig-vars,rothys.com,,,,364 days,,,,,"Declared, not set",rothys.com,
+Functional Cookies,banner,OneTrust,ipstack-location,rothys.com,,,,Session,,,,,"Declared, not set",rothys.com,Geolocation API
+Functional Cookies,banner,OneTrust,ipstack-location,shop.rothys.com,,,,Session,,,,,"Declared, not set",shop.rothys.com,Geolocation API
+Functional Cookies,banner,OneTrust,locale_bar_accepted,rothys.com,,,,Session,,,,,"Declared, not set",rothys.com,N/A
+Functional Cookies,banner,OneTrust,optimizelyOptOut,rothys.com,,,,365 days,,,,,"Declared, not set",rothys.com,
+Functional Cookies,banner,OneTrust,optimizelyOptOut,shop.rothys.com,,,,2914184 days,,,,,"Declared, not set",shop.rothys.com,
+Functional Cookies,banner,OneTrust,swym-cu_ct,rothys.com,,,,364 days,,,,,"Declared, not set",rothys.com,
+Functional Cookies,banner,OneTrust,swym-email,rothys.com,,,,364 days,,,,,"Declared, not set",rothys.com,
+Functional Cookies,banner,OneTrust,swym-instrumentMap,rothys.com,,,,364 days,,,,,"Declared, not set",rothys.com,
+Functional Cookies,banner,OneTrust,swym-sms-config,rothys.com,,,,0 days,,,,,"Declared, not set",rothys.com,
+Functional Cookies,banner,OneTrust,tkbl_cvuuid,rothys.com,,,,7300 days,,,,,"Declared, not set",rothys.com,
+Functional Cookies,banner,OneTrust,tkbl_cvuuid,share.rothys.com,,,,7305 days,,,,,"Declared, not set",share.rothys.com,
+Functional Cookies,banner,OneTrust,wpm-test-cookie,rothys.com,,,,364 days,,,,,"Declared, not set",rothys.com,
+Functional Cookies,banner,OneTrust,cf_use_ob,getrockerbox.com,,,,0 days,,,,,"Declared, not set",getrockerbox.com,This cookie is associated with sites using CloudFlare.  It is used to improve page load times and to override any security restrictions based on the visitors IP address.  It does not contain any user identification information. 
+Functional Cookies,banner,OneTrust,thx_guid,imgs.signifyd.com,,,,1800 days,,,,,"Declared, not set",imgs.signifyd.com,Used by LexisNexis for fraud prevention
+Functional Cookies,banner,OneTrust,X-AB,sc-static.net,,,,1 days,,,,,"Declared, not set",sc-static.net,
+Functional Cookies,banner,OneTrust,pixel,yotpo.com,,,,364 days,,,,,"Declared, not set",yotpo.com,
+Functional Cookies,banner,OneTrust,AWSALB,services.sheerid.com,,,,7 days,,,,,"Declared, not set",services.sheerid.com,AWS ELB application load balancer
+Functional Cookies,banner,OneTrust,AWSALBCORS,services.sheerid.com,,,,7 days,,,,,"Declared, not set",services.sheerid.com,This cookie is managed by AWS and is used for load balancing.
+Functional Cookies,banner,OneTrust,_shopify_essential,rothys.myshopify.com,,,,364 days,,,,,"Declared, not set",rothys.myshopify.com,This cookie name is associated with Shopify which is used to contain essential information for the correct functionality of a store such as session and checkout information and anti-tampering data.
+Functional Cookies,banner,OneTrust,receive-cookie-deprecation,rothys.myshopify.com,,,,364 days,,,,,"Declared, not set",rothys.myshopify.com,This cookie name is associated with Google which is used to collect information on user behavior on multiple websites in order to optimize the relevance of advertisement on the website.
+Functional Cookies,banner,OneTrust,AMP_*,cdn.amplitude.com,,,,Session,,,,,"Declared, not set",cdn.amplitude.com,Supports Amplitude product analytics.
+Functional Cookies,banner,OneTrust,AMP_TEST,cdn.amplitude.com,,,,Session,,,,,"Declared, not set",cdn.amplitude.com,Supports Amplitude product analytics.
+Functional Cookies,banner,OneTrust,icts,linksynergy.com,,,,365 days,,,,,"Declared, not set",linksynergy.com,
+Functional Cookies,banner,OneTrust,AWSELBCORS,rum.optimizely.com,,,,Session,,,,,"Declared, not set",rum.optimizely.com,"Used by Optimizely for AWS load balancing.
+
+The load balancer uses a special cookie, AWSELB, to track the instance for each request to each listener. When the load balancer receives a request, it first checks to see if this cookie is present in the request. If so, the request is sent to the instance specified in the cookie. If there is no cookie, the load balancer chooses an instance based on the existing load balancing algorithm. A cookie is inserted into the response for binding subsequent requests from the same user to that instance. The stickiness policy configuration defines a cookie expi"
+Functional Cookies,banner,OneTrust,ConstructorioID_client_id,cnstrc.com,,,,0 days,,,,,"Declared, not set",cnstrc.com,This domain is owned by Constructor.io which provides search as a service and machine learning powered search technologies.
+Functional Cookies,banner,OneTrust,tkbl_cvuuid,www.talkable.com,,,,7305 days,,,,,"Declared, not set",www.talkable.com,
+Functional Cookies,banner,OneTrust,irclickid,js.narvar.com,,,,29 days,,,,,"Declared, not set",js.narvar.com,
+Functional Cookies,banner,OneTrust,cookietest,cdn.shopify.com,,,,Session,,,,,"Declared, not set",cdn.shopify.com,"Common cookie name could have a number of different origins.  Where this is first party and a session cookie, its most likely to do with checking to see if the browser is set to block or allow cookies."
+Functional Cookies,banner,OneTrust,ipstack-location,cdn.shopify.com,,,,Session,,,,,"Declared, not set",cdn.shopify.com,Geolocation API
+Functional Cookies,banner,OneTrust,dropahintButton,dropahint.love,,,,6 days,,,,,"Declared, not set",dropahint.love,"Used by ""Drop a Hint 2.0"" Shopify app"
+Functional Cookies,banner,OneTrust,dropahintid,dropahint.love,,,,364 days,,,,,"Declared, not set",dropahint.love,"Used by ""Drop a Hint 2.0"" Shopify app"
+Functional Cookies,banner,OneTrust,__cfduid,bootstrapcdn.com,,,,30 days,,,,,"Declared, not set",bootstrapcdn.com,"Cookie associated with sites using CloudFlare, used to speed up page load times. According to CloudFlare it is used to override any security restrictions based on the IP address the visitor is coming from. It does not contain any user identification information.    "
+Functional Cookies,banner,OneTrust,tkbl_cvuuid,d2jjzw81hqbuqv.cloudfront.net,,,,7300 days,,,,,"Declared, not set",d2jjzw81hqbuqv.cloudfront.net,
+Functional Cookies,banner,OneTrust,ig-location,cdn.intelligems.io,,,,Session,,,,,"Declared, not set",cdn.intelligems.io,This cookie name is associated with advanced targeting which is used to identify and assign particular audiences to specific groups based on their location.
+Functional Cookies,banner,OneTrust,_TAG_ASSISTANT,rothys.com,,,,Session,,,,,"Declared, not set",rothys.com,
+Functional Cookies,banner,OneTrust,_TAG_ASSISTANT,.rothys.com,,,,Session,,,,,"Declared, not set",.rothys.com,
+Functional Cookies,banner,OneTrust,__cflb,api2.hcaptcha.com,,,,0 days,,,,,"Declared, not set",api2.hcaptcha.com,Testing
+Functional Cookies,banner,OneTrust,m,m.stripe.com,,,,729 days,,,,,"Declared, not set",m.stripe.com,
+Functional Cookies,banner,OneTrust,dropahintButton,static-us.afterpay.com,,,,6 days,,,,,"Declared, not set",static-us.afterpay.com,
+Strictly Necessary Cookies,banner,OneTrust,__cf_bm,rothys.com,,,,0 days,,,,,"Declared, not set",rothys.com,"The __cf_bm cookie is a cookie necessary to support Cloudflare Bot Management, currently in private beta. As part of our bot management service, this cookie helps manage incoming traffic that matches criteria associated with bots.
+This is a CloudFoundry cookie"
+Strictly Necessary Cookies,banner,OneTrust,__TAG_ASSISTANT,rothys.com,,,,Session,,,,,"Declared, not set",rothys.com,
+Strictly Necessary Cookies,banner,OneTrust,_cmp_a,rothys.com,,,,0 days,,,,,"Declared, not set",rothys.com,Used by Shopify to manage customer privacy settings.	
+Strictly Necessary Cookies,banner,OneTrust,_orig_referrer,rothys.com,,,,13 days,,,,,"Declared, not set",rothys.com,"This cookie is generally provided by Shopify and is used in connection with a shopping part.
+"
+Strictly Necessary Cookies,banner,OneTrust,_secure_session_id,rothys.com,,,,Session,,,,,"Declared, not set",rothys.com,"This cookie is generally provided by Shopify and is used in connection with navigation through a storefront.
+"
+Strictly Necessary Cookies,banner,OneTrust,_secure_session_id,shop.rothys.com,,,,1 days,,,,,"Declared, not set",shop.rothys.com,"This cookie is generally provided by Shopify and is used in connection with navigation through a storefront.
+"
+Strictly Necessary Cookies,banner,OneTrust,_shopify_country,rothys.com,,,,0 days,,,,,"Declared, not set",rothys.com,"Used by Shopify on shops where pricing currency/country set from GeoIP, that cookie stores the country we've detected. This cookie helps avoid doing GeoIP lookups after the first request.	"
+Strictly Necessary Cookies,banner,OneTrust,_shopify_country,shop.rothys.com,,,,0 days,,,,,"Declared, not set",shop.rothys.com,Used in connection with checkout.
+Strictly Necessary Cookies,banner,OneTrust,_shopify_test,com,,,,Session,,,,,"Declared, not set",com,This cookie name is associated with Shopify which is used to manage sessions on various Shopify websites.
+Strictly Necessary Cookies,banner,OneTrust,_shopify_test,rothys.com,,,,Session,,,,,"Declared, not set",rothys.com,This cookie name is associated with Shopify which is used to manage sessions on various Shopify websites.
+Strictly Necessary Cookies,banner,OneTrust,_tracking_consent,rothys.com,,,,0 days,,,,,"Declared, not set",rothys.com,
+Strictly Necessary Cookies,banner,OneTrust,amazon-pay-connectedAuth,rothys.com,,,,0 days,,,,,"Declared, not set",rothys.com,
+Strictly Necessary Cookies,banner,OneTrust,amazon-pay-cors-blocked-status,rothys.com,,,,0 days,,,,,"Declared, not set",rothys.com,
+Strictly Necessary Cookies,banner,OneTrust,cart_sig,rothys.com,,,,30 days,,,,,"Declared, not set",rothys.com,"This cookie is generally provided by Shopify and is used in connection with checkout.
+"
+Strictly Necessary Cookies,banner,OneTrust,cart_sig,shop.rothys.com,,,,14 days,,,,,"Declared, not set",shop.rothys.com,A hash of the contents of a cart. This is used by Shopify to verify the integrity of the cart and to ensure performance of some cart operations
+Strictly Necessary Cookies,banner,OneTrust,cart_ts,rothys.com,,,,30 days,,,,,"Declared, not set",rothys.com,"This cookie is generally provided by Shopify and is used in connection with checkout.
+"
+Strictly Necessary Cookies,banner,OneTrust,cart_ts,shop.rothys.com,,,,14 days,,,,,"Declared, not set",shop.rothys.com,"This cookie is generally provided by Shopify and is used in connection with checkout.
+"
+Strictly Necessary Cookies,banner,OneTrust,cart_ver,rothys.com,,,,11 days,,,,,"Declared, not set",rothys.com,Used by Shopify in connection with shopping cart.
+Strictly Necessary Cookies,banner,OneTrust,cf_use_ob,rothys.com,,,,0 days,,,,,"Declared, not set",rothys.com,This cookie is associated with sites using CloudFlare.  It is used to improve page load times and to override any security restrictions based on the visitors IP address.  It does not contain any user identification information. 
+Strictly Necessary Cookies,banner,OneTrust,dd_cookie_test_,returns.rothys.com,,,,0 days,,,,,"Declared, not set",returns.rothys.com,dd_cookie_test
+Strictly Necessary Cookies,banner,OneTrust,forterToken,rothys.com,,,,399 days,,,,,"Declared, not set",rothys.com,This cookie stores the Forter-generated device identifier and is used to identify the browser between browsing sessions and to aid in fraud detection.
+Strictly Necessary Cookies,banner,OneTrust,ftr_ncd,rothys.com,,,,399 days,,,,,"Declared, not set",rothys.com,This cookie name is associated with Forter which is used to make sure data is not sent more than once per predefined timeframe.
+Strictly Necessary Cookies,banner,OneTrust,loop_sid_d1bed62d-47d7-4118-a8c5-6a824ad4620f,rothys.com,,,,0 days,,,,,"Declared, not set",rothys.com,Travel Tripper Cookies
+Strictly Necessary Cookies,banner,OneTrust,secure_customer_sig,rothys.com,,,,364 days,,,,,"Declared, not set",rothys.com,"This cookie is generally provided by Shopify and is used in connection with a customer login.
+"
+Strictly Necessary Cookies,banner,OneTrust,secure_customer_sig,shop.rothys.com,,,,7305 days,,,,,"Declared, not set",shop.rothys.com,"This cookie is generally provided by Shopify and is used in connection with a customer login.
+"
+Strictly Necessary Cookies,banner,OneTrust,session_pages,rothys.com,,,,0 days,,,,,"Declared, not set",rothys.com,This cookie is generated as part of the sign-in process and used to defend against Cross Site Request Forgery (CSRF)
+Strictly Necessary Cookies,banner,OneTrust,shopify_pay_redirect,rothys.com,,,,0 days,,,,,"Declared, not set",rothys.com,Shopify payments
+Strictly Necessary Cookies,banner,OneTrust,shopify_pay_redirect,shop.rothys.com,,,,0 days,,,,,"Declared, not set",shop.rothys.com,
+Strictly Necessary Cookies,banner,OneTrust,test,rothys.com,,,,Session,,,,,"Declared, not set",rothys.com,This cookie is associated with Adobe Analytics. It checks to see if cookies are enabled.
+Strictly Necessary Cookies,banner,OneTrust,wpm-domain-test,rothys.com,,,,Session,,,,,"Declared, not set",rothys.com,
+Strictly Necessary Cookies,banner,OneTrust,__cfduid,getrockerbox.com,,,,1122 days,,,,,"Declared, not set",getrockerbox.com,
+Strictly Necessary Cookies,banner,OneTrust,__cf_bm,geolocation-recommendations.shopifyapps.com,,,,0 days,,,,,"Declared, not set",geolocation-recommendations.shopifyapps.com,This is a CloudFoundry cookie
+Strictly Necessary Cookies,banner,OneTrust,__cf_bm,hcaptcha.com,,,,0 days,,,,,"Declared, not set",hcaptcha.com,"The __cf_bm cookie is a cookie necessary to support Cloudflare Bot Management, currently in private beta. As part of our bot management service, this cookie helps manage incoming traffic that matches criteria associated with bots."
+Strictly Necessary Cookies,banner,OneTrust,nsid,www.paypal.com,,,,Session,,,,,"Declared, not set",www.paypal.com,This domain is owned by Paypal. The main business activity is: E-commerce Provision
+Strictly Necessary Cookies,banner,OneTrust,eupubconsent,cdn.cookielaw.org,,,,2914184 days,,,,,"Declared, not set",cdn.cookielaw.org,This cookie is used by the IAB Europe Transparency & Consent Framework to store the user's consent to the data collection Purposes. The cookie holds an encrypted consent string that vendors participating in the framework can read and determine the user's consent. 
+Strictly Necessary Cookies,banner,OneTrust,OptanonAlertBoxClosed,cdn.cookielaw.org,,,,365 days,,,,,"Declared, not set",cdn.cookielaw.org,This cookie is set by websites using certain versions of the cookie law compliance solution from OneTrust.  It is set after visitors have seen a cookie information notice and in some cases only when they actively close the notice down.  It enables the website not to show the message more than once to a user.  The cookie has a one year lifespan and contains no personal information.
+Strictly Necessary Cookies,banner,OneTrust,__cf_bm,cdn.shopify.com,,,,0 days,,,,,"Declared, not set",cdn.shopify.com,This is a CloudFoundry cookie
+Strictly Necessary Cookies,banner,OneTrust,shopify_pay_redirect,cdn.shopify.com,,,,0 days,,,,,"Declared, not set",cdn.shopify.com,
+Strictly Necessary Cookies,banner,OneTrust,__cfduid,accentuate.io,,,,30 days,,,,,"Declared, not set",accentuate.io,"Cookie associated with sites using CloudFlare, used to speed up page load times. According to CloudFlare it is used to override any security restrictions based on the IP address the visitor is coming from. It does not contain any user identification information.    "
+Strictly Necessary Cookies,banner,OneTrust,__cf_bm,pay.shopify.com,,,,0 days,,,,,"Declared, not set",pay.shopify.com,This is a CloudFoundry cookie
+Strictly Necessary Cookies,banner,OneTrust,_pay_session,pay.shopify.com,,,,Session,,,,,"Declared, not set",pay.shopify.com,
+Strictly Necessary Cookies,banner,OneTrust,_shop_app_essential,pay.shopify.com,,,,364 days,,,,,"Declared, not set",pay.shopify.com,"This domain is associated with Shopify, an e-commerce platform that allows merchants to set up their own online shops. It is used for processing payments."
+Strictly Necessary Cookies,banner,OneTrust,amazon-pay-connectedAuth,static-na.payments-amazon.com,,,,0 days,,,,,"Declared, not set",static-na.payments-amazon.com,
+Strictly Necessary Cookies,banner,OneTrust,amazon-pay-cors-blocked-status,static-na.payments-amazon.com,,,,0 days,,,,,"Declared, not set",static-na.payments-amazon.com,
+Strictly Necessary Cookies,banner,OneTrust,apay-session-set,static-na.payments-amazon.com,,,,364 days,,,,,"Declared, not set",static-na.payments-amazon.com,
+Strictly Necessary Cookies,banner,OneTrust,language,static-na.payments-amazon.com,,,,0 days,,,,,"Declared, not set",static-na.payments-amazon.com,"There are many different types of cookies associated with this name, and a more detailed look at how it is used on a particular website is generally recommended.  However, in most cases it will likely be used to store language preferences, potentially to serve up content in the stored language. The ICC category given here is based on this usage."
+Strictly Necessary Cookies,banner,OneTrust,enforce_policy,paypal.com,,,,364 days,,,,,"Declared, not set",paypal.com,This domain is owned by Paypal. The main business activity is: E-commerce Provision
+Strictly Necessary Cookies,banner,OneTrust,l7_az,paypal.com,,,,0 days,,,,,"Declared, not set",paypal.com,This domain is owned by Paypal. The main business activity is: E-commerce Provision
+Strictly Necessary Cookies,banner,OneTrust,LANG,paypal.com,,,,0 days,,,,,"Declared, not set",paypal.com,This domain is owned by Paypal. The main business activity is: E-commerce Provision
+Strictly Necessary Cookies,banner,OneTrust,ts,paypal.com,,,,1094 days,,,,,"Declared, not set",paypal.com,This domain is owned by Paypal. The main business activity is: E-commerce Provision
+Strictly Necessary Cookies,banner,OneTrust,ts_c,paypal.com,,,,1094 days,,,,,"Declared, not set",paypal.com,This domain is owned by Paypal. The main business activity is: E-commerce Provision
+Strictly Necessary Cookies,banner,OneTrust,tsrce,paypal.com,,,,2 days,,,,,"Declared, not set",paypal.com,This domain is owned by Paypal. The main business activity is: E-commerce Provision
+Strictly Necessary Cookies,banner,OneTrust,x-csrf-jwt,paypal.com,,,,6 days,,,,,"Declared, not set",paypal.com,This domain is owned by Paypal. The main business activity is: E-commerce Provision
+Strictly Necessary Cookies,banner,OneTrust,x-pp-s,paypal.com,,,,Session,,,,,"Declared, not set",paypal.com,This domain is owned by Paypal. The main business activity is: E-commerce Provision
+Strictly Necessary Cookies,banner,OneTrust,__cf_bm,cookielaw.org,,,,0 days,,,,,"Declared, not set",cookielaw.org,This is a CloudFoundry cookie
+Strictly Necessary Cookies,banner,OneTrust,__cfduid,cookielaw.org,,,,30 days,,,,,"Declared, not set",cookielaw.org,This host is used by OneTrust for hosting the Cookie Consent tool script. It is used to manage cookies on websites.
+Strictly Necessary Cookies,banner,OneTrust,ASP.NET_SessionId,transportr.io,,,,Session,,,,,"Declared, not set",transportr.io,"Shopify redirects. General purpose platform session cookie, used by sites written with Miscrosoft .NET based technologies. Usually used to maintain an anonymised user session by the server."
+Strictly Necessary Cookies,banner,OneTrust,__cf_bm,shop.app,,,,0 days,,,,,"Declared, not set",shop.app,This is a CloudFoundry cookie
+Strictly Necessary Cookies,banner,OneTrust,_pay_session,shop.app,,,,364 days,,,,,"Declared, not set",shop.app,"This domain is associated with Shopify's Shop app, which provides a shopping assistant experience for users, including personalized recommendations and order tracking."
+Performance Cookies,banner,OneTrust,__idcontext,rothys.com,,,,394 days,,,,,"Declared, not set",rothys.com,"Used for device identification
+"
+Performance Cookies,banner,OneTrust,__th-sid,rothys.com,,,,Session,,,,,"Declared, not set",rothys.com,
+Performance Cookies,banner,OneTrust,_dd_s,returns.rothys.com,,,,0 days,,,,,"Declared, not set",returns.rothys.com,"Datadog -- Cookie used to group all events generated from a unique user session across multiple pages. It contains the current session ID, whether the session is excluded due to sampling, and the expiration date of the session. The cookie is extended for an extra 15 minutes every time the user interacts with the website, up to the maximum user session duration (4 hours)."
+Performance Cookies,banner,OneTrust,_gac_UA-55130811-1,rothys.com,,,,89 days,,,,,"Declared, not set",rothys.com,
+Performance Cookies,banner,OneTrust,_gat,rothys.com,,,,0 days,,,,,"Declared, not set",rothys.com,"This cookie name is associated with Google Universal Analytics, according to documentation it is used to throttle the request rate - limiting the collection of data on high traffic sites. It expires after 10 minutes."
+Performance Cookies,banner,OneTrust,_gat_gtag_xxxxxxxxxxxxxxxxxxxxxxxxxxx,rothys.com,,,,0 days,,,,,"Declared, not set",rothys.com,Google Analytics
+Performance Cookies,banner,OneTrust,_gat_UA-,rothys.com,,,,0 days,,,,,"Declared, not set",rothys.com,"This is a pattern type cookie set by Google Analytics, where the pattern element on the name contains the unique identity number of the account or website it relates to. It appears to be a variation of the _gat cookie which is used to limit the amount of data recorded by Google on high traffic volume websites."
+Performance Cookies,banner,OneTrust,_gid,rothys.com,,,,1 days,,,,,"Declared, not set",rothys.com,This cookie name is associated with Google Universal Analytics. This appears to be a new cookie and as of Spring 2017 no information is available from Google.  It appears to store and update a unique value for each page visited.
+Performance Cookies,banner,OneTrust,_hjAbsoluteSessionInProgress,rothys.com,,,,0 days,,,,,"Declared, not set",rothys.com,
+Performance Cookies,banner,OneTrust,_hjFirstSeen,rothys.com,,,,0 days,,,,,"Declared, not set",rothys.com,"Identifies a new user's first session on a website, indicating whether or not Hotjar's seeing this user for the first time."
+Performance Cookies,banner,OneTrust,_hjid,rothys.com,,,,365 days,,,,,"Declared, not set",rothys.com,"Hotjar cookie. This cookie is set when the customer first lands on a page with the Hotjar script. It is used to persist the random user ID, unique to that site on the browser. This ensures that behavior in subsequent visits to the same site will be attributed to the same user ID."
+Performance Cookies,banner,OneTrust,_landing_page,rothys.com,,,,0 days,,,,,"Declared, not set",rothys.com,"This cookie is used to track, report, and analyze on landing pages.
+"
+Performance Cookies,banner,OneTrust,_s,rothys.com,,,,0 days,,,,,"Declared, not set",rothys.com,"This cookie is associated with Shopify's analytics suite.
+"
+Performance Cookies,banner,OneTrust,_schn,rothys.com,,,,Session,,,,,"Declared, not set",rothys.com,Adobe Analytics site tracking
+Performance Cookies,banner,OneTrust,_shopify_d,rothys.com,,,,Session,,,,,"Declared, not set",rothys.com,Shopify analytics.
+Performance Cookies,banner,OneTrust,_shopify_evids,rothys.com,,,,0 days,,,,,"Declared, not set",rothys.com,Shopify analytics.
+Performance Cookies,banner,OneTrust,_shopify_fs,rothys.com,,,,365 days,,,,,"Declared, not set",rothys.com,"This cookie is associated with Shopify's analytics suite.
+"
+Performance Cookies,banner,OneTrust,_shopify_s,com,,,,0 days,,,,,"Declared, not set",com,"This cookie is associated with Shopify's analytics suite.
+"
+Performance Cookies,banner,OneTrust,_shopify_s,rothys.com,,,,0 days,,,,,"Declared, not set",rothys.com,"This cookie is associated with Shopify's analytics suite.
+"
+Performance Cookies,banner,OneTrust,_shopify_sa_p,rothys.com,,,,0 days,,,,,"Declared, not set",rothys.com,"This cookie is associated with Shopify's analytics suite concerning marketing and referrals.
+"
+Performance Cookies,banner,OneTrust,_shopify_sa_t,rothys.com,,,,0 days,,,,,"Declared, not set",rothys.com,"This cookie is associated with Shopify's analytics suite concerning marketing and referrals.
+"
+Performance Cookies,banner,OneTrust,_shopify_y,rothys.com,,,,364 days,,,,,"Declared, not set",rothys.com,"This cookie is associated with Shopify's analytics suite.
+"
+Performance Cookies,banner,OneTrust,_y,rothys.com,,,,365 days,,,,,"Declared, not set",rothys.com,"This cookie is associated with Shopify's analytics suite.
+"
+Performance Cookies,banner,OneTrust,ajs_group_id,rothys.com,,,,0 days,,,,,"Declared, not set",rothys.com,These cookies track visitor usage and events within the website. Cookies in this domain have lifespan of 1 year.
+Performance Cookies,banner,OneTrust,ajs_user_id,rothys.com,,,,0 days,,,,,"Declared, not set",rothys.com,"This cookie helps track visitor usage, events, target marketing, and can also measure application performance and stability. Cookies in this domain have lifespan of 1 year."
+Performance Cookies,banner,OneTrust,loop_cid_2e5beedf-16c4-4c94-a026-04b94292a8f0,rothys.com,,,,364 days,,,,,"Declared, not set",rothys.com,This cookie is used for detection and prevention of fraudulent website traffic (bots).
+Performance Cookies,banner,OneTrust,loop_cid_4e40b241-fd6d-4ee0-9ab9-3ca0f9a9e1f0,rothys.com,,,,364 days,,,,,"Declared, not set",rothys.com,This cookie is used for detection and prevention of fraudulent website traffic (bots).
+Performance Cookies,banner,OneTrust,loop_sid_096d3cf6-73e4-4115-ade6-3108c04040f0,rothys.com,,,,0 days,,,,,"Declared, not set",rothys.com,This cookie is used for detection and prevention of fraudulent website traffic (bots).
+Performance Cookies,banner,OneTrust,loop_sid_dedbac62-f132-4ae2-8f07-26027697d1f0,rothys.com,,,,0 days,,,,,"Declared, not set",rothys.com,This cookie is used for detection and prevention of fraudulent website traffic (bots).
+Performance Cookies,banner,OneTrust,loop_sid_f2bb7019-f907-4573-a8df-e058c812e8f0,rothys.com,,,,0 days,,,,,"Declared, not set",rothys.com,This cookie is used for detection and prevention of fraudulent website traffic (bots).
+Performance Cookies,banner,OneTrust,mp_a6c0abcb7b5e56fdacf7220338c4ae0c_mixpanel,rothys.com,,,,364 days,,,,,"Declared, not set",rothys.com,Mixpanel
+Performance Cookies,banner,OneTrust,optimizelyDomainTestCookie,rothys.com,,,,180 days,,,,,"Declared, not set",rothys.com,These Optimizely cookies allow us to test different versions of website pages to different users at the same time and to track how users navigate around our website. We use this information to test new features and make the website easier to use.
+Performance Cookies,banner,OneTrust,optimizelyEndUserId,rothys.com,,,,180 days,,,,,"Declared, not set",rothys.com,Cookie set by the Optimizely website optimisation plaftform. This cookie is a unique user identifier
+Performance Cookies,banner,OneTrust,optimizelyPPID,rothys.com,,,,365 days,,,,,"Declared, not set",rothys.com,"Optimizely cookies are used to compare two versions of the same website page, allowing to improve the websites performance. "
+Performance Cookies,banner,OneTrust,rothys_new_visit,rothys.com,,,,Session,,,,,"Declared, not set",rothys.com,This cookie is set by rothys.com to help determine the visit type.
+Performance Cookies,banner,OneTrust,rothys_new_visit,shop.rothys.com,,,,Session,,,,,"Declared, not set",shop.rothys.com,This cookie is set by rothys.com to help determine the visit type.
+Performance Cookies,banner,OneTrust,s_xxxx,rothys.com,,,,0 days,,,,,"Declared, not set",rothys.com,This domain is owned by Adobe/Omniture. The main business activity is: Analytics
+Performance Cookies,banner,OneTrust,_sp_id.xxxx,cdnjs.cloudflare.com,,,,727 days,,,,,"Declared, not set",cdnjs.cloudflare.com,simplybusiness.co.uk
+Performance Cookies,banner,OneTrust,_sp_ses.xxxx,cdnjs.cloudflare.com,,,,0 days,,,,,"Declared, not set",cdnjs.cloudflare.com,simplybusiness.co.uk
+Performance Cookies,banner,OneTrust,_dd_s,d1nnh0c8uc313v.cloudfront.net,,,,0 days,,,,,"Declared, not set",d1nnh0c8uc313v.cloudfront.net,
+Performance Cookies,banner,OneTrust,dd_cookie_test_,d1nnh0c8uc313v.cloudfront.net,,,,0 days,,,,,"Declared, not set",d1nnh0c8uc313v.cloudfront.net,dd_cookie_test
+Performance Cookies,banner,OneTrust,_sp_id.xxxx,cdn.gladly.com,,,,727 days,,,,,"Declared, not set",cdn.gladly.com,simplybusiness.co.uk
+Performance Cookies,banner,OneTrust,_sp_ses.xxxx,cdn.gladly.com,,,,0 days,,,,,"Declared, not set",cdn.gladly.com,simplybusiness.co.uk
+Performance Cookies,banner,OneTrust,AWSELB,rum.optimizely.com,,,,Session,,,,,"Declared, not set",rum.optimizely.com,
+Performance Cookies,banner,OneTrust,optimizelyRumLB,rum.optimizely.com,,,,Session,,,,,"Declared, not set",rum.optimizely.com,
+Performance Cookies,banner,OneTrust,_ga,foursixty.com,,,,730 days,,,,,"Declared, not set",foursixty.com,_ga
+Performance Cookies,banner,OneTrust,_gid,foursixty.com,,,,0 days,,,,,"Declared, not set",foursixty.com,_gid
+Performance Cookies,banner,OneTrust,__verify,cdn.shopify.com,,,,0 days,,,,,"Declared, not set",cdn.shopify.com,"This domain is part of the content delivery network of Shopify, which is used to host website content and deliver it efficiently to users."
+Performance Cookies,banner,OneTrust,_hjIncludedInPageviewSample,cdn.shopify.com,,,,0 days,,,,,"Declared, not set",cdn.shopify.com,This cookie is set to let Hotjar know whether that visitor is included in the data sampling defined by your site's pageview limit.
+Performance Cookies,banner,OneTrust,_ld_ss,cdn.shopify.com,,,,Session,,,,,"Declared, not set",cdn.shopify.com,"This domain is part of the content delivery network of Shopify, which is used to host website content and deliver it efficiently to users."
+Performance Cookies,banner,OneTrust,_shopify_evids,cdn.shopify.com,,,,2913990 days,,,,,"Declared, not set",cdn.shopify.com,Shopify analytics.
+Performance Cookies,banner,OneTrust,_sp_id.xxxx,cdn.shopify.com,,,,729 days,,,,,"Declared, not set",cdn.shopify.com,simplybusiness.co.uk
+Performance Cookies,banner,OneTrust,_hjIncludedInPageviewSample,script.hotjar.com,,,,0 days,,,,,"Declared, not set",script.hotjar.com,
+Performance Cookies,banner,OneTrust,_hjIncludedInSessionSample,script.hotjar.com,,,,0 days,,,,,"Declared, not set",script.hotjar.com,
+Performance Cookies,banner,OneTrust,sp,analytics.gladly.com,,,,364 days,,,,,"Declared, not set",analytics.gladly.com,This cookie is associated with Eventbrite and is used to deliver content tailored to the end user's interests and improve content creation. This cookie is also used for event-booking purposes.
+Performance Cookies,banner,OneTrust,_sp_id.xxxx,staticw2.yotpo.com,,,,727 days,,,,,"Declared, not set",staticw2.yotpo.com,simplybusiness.co.uk
+Performance Cookies,banner,OneTrust,_sp_ses.xxxx,staticw2.yotpo.com,,,,0 days,,,,,"Declared, not set",staticw2.yotpo.com,simplybusiness.co.uk
+Targeting Cookies,banner,OneTrust,__attentive_utm_param_campaign,rothys.com,,,,Session,,,,,"Declared, not set",rothys.com,
+Targeting Cookies,banner,OneTrust,__attentive_utm_param_medium,rothys.com,,,,Session,,,,,"Declared, not set",rothys.com,
+Targeting Cookies,banner,OneTrust,__attentive_utm_param_source,rothys.com,,,,Session,,,,,"Declared, not set",rothys.com,
+Targeting Cookies,banner,OneTrust,__pdst,rothys.com,,,,365 days,,,,,"Declared, not set",rothys.com,Podsights cookie used to track Hubspots podcast advertising results.
+Targeting Cookies,banner,OneTrust,__pdst,shop.rothys.com,,,,365 days,,,,,"Declared, not set",shop.rothys.com,Podsights cookie used to track Hubspots podcast advertising results.
+Targeting Cookies,banner,OneTrust,__rmc__,rothys.com,,,,3647 days,,,,,"Declared, not set",rothys.com,
+Targeting Cookies,banner,OneTrust,__wknd_4183e,rothys.com,,,,364 days,,,,,"Declared, not set",rothys.com,
+Targeting Cookies,banner,OneTrust,_clck,rothys.com,,,,364 days,,,,,"Declared, not set",rothys.com,MS Clarity (Bing UET)
+Targeting Cookies,banner,OneTrust,_gat_UA-XXXXXX-X,rothys.com,,,,0 days,,,,,"Declared, not set",rothys.com,Google Analytics Cookies
+Targeting Cookies,banner,OneTrust,_gcl_aw,rothys.com,,,,89 days,,,,,"Declared, not set",rothys.com,Used by Google AdWords for experimenting with advertisement efficiency across websites using their servicesUsed to attribute commission to affiliates when you arrive at the website from an affiliate referral link. It is set when you click on one of our links and used to let the advertiser and us know the website from which you came.
+Targeting Cookies,banner,OneTrust,_lc2_fpi,rothys.com,,,,730 days,,,,,"Declared, not set",rothys.com,"This cookie is set by LiveIntent. A random, unique, device identifier, stored as a 1st party cookie, to enable targeted advertising"
+Targeting Cookies,banner,OneTrust,_li_dcdm_c,rothys.com,,,,Session,,,,,"Declared, not set",rothys.com,
+Targeting Cookies,banner,OneTrust,_mibhv,rothys.com,,,,365 days,,,,,"Declared, not set",rothys.com,Movable Ink
+Targeting Cookies,banner,OneTrust,_nccapi_url,rothys.com,,,,364 days,,,,,"Declared, not set",rothys.com,
+Targeting Cookies,banner,OneTrust,_pin_aem,rothys.com,,,,364 days,,,,,"Declared, not set",rothys.com,This cookie name is associated with Pinterest which is used to store the hashed customer information collected through automatic enhanced match.
+Targeting Cookies,banner,OneTrust,_schn1,rothys.com,,,,0 days,,,,,"Declared, not set",rothys.com,
+Targeting Cookies,banner,OneTrust,_scid,rothys.com,,,,395 days,,,,,"Declared, not set",rothys.com,"Cookie associated with Snapchat. Sets a unique ID for the visitor, that allows third party advertisers to target the visitor with relevant advertisement. This pairing service is provided by third party advertisement hubs, which facilitates realtime bidding for advertisers."
+Targeting Cookies,banner,OneTrust,_scid_r,rothys.com,,,,395 days,,,,,"Declared, not set",rothys.com,
+Targeting Cookies,banner,OneTrust,_screload,rothys.com,,,,0 days,,,,,"Declared, not set",rothys.com,
+Targeting Cookies,banner,OneTrust,_sctr,rothys.com,,,,395 days,,,,,"Declared, not set",rothys.com,
+Targeting Cookies,banner,OneTrust,AMP_*,rothys.com,,,,364 days,,,,,"Declared, not set",rothys.com,Supports Amplitude product analytics.
+Targeting Cookies,banner,OneTrust,AMP_TEST,rothys.com,,,,Session,,,,,"Declared, not set",rothys.com,"This cookie name AMP_TEST is used for internal analytics by the website operator, necessary for the functionality of the website's chat-box function, and to check whether the cookie storage is working properly.Supports Amplitude product analytics."
+Targeting Cookies,banner,OneTrust,AMP_TLDTEST,rothys.com,,,,Session,,,,,"Declared, not set",rothys.com,Supports Amplitude product analytics.
+Targeting Cookies,banner,OneTrust,bounceClientVisit4183,rothys.com,,,,365 days,,,,,"Declared, not set",rothys.com,
+Targeting Cookies,banner,OneTrust,bounceClientVisit4183v,rothys.com,,,,1 days,,,,,"Declared, not set",rothys.com,
+Targeting Cookies,banner,OneTrust,bounceClientVisitxxxxx,rothys.com,,,,362 days,,,,,"Declared, not set",rothys.com,
+Targeting Cookies,banner,OneTrust,ig-location,rothys.com,,,,0 days,,,,,"Declared, not set",rothys.com,This cookie name is associated with advanced targeting which is used to identify and assign particular audiences to specific groups based on their location.
+Targeting Cookies,banner,OneTrust,IR_17533,rothys.com,,,,Session,,,,,"Declared, not set",rothys.com,
+Targeting Cookies,banner,OneTrust,IR_gbd,rothys.com,,,,Session,,,,,"Declared, not set",rothys.com,
+Targeting Cookies,banner,OneTrust,IR_PI,rothys.com,,,,719 days,,,,,"Declared, not set",rothys.com,
+Targeting Cookies,banner,OneTrust,irclickid,rothys.com,,,,29 days,,,,,"Declared, not set",rothys.com,
+Targeting Cookies,banner,OneTrust,keep_alive,rothys.com,,,,0 days,,,,,"Declared, not set",rothys.com,
+Targeting Cookies,banner,OneTrust,lm_ct,rothys.com,,,,0 days,,,,,"Declared, not set",rothys.com,
+Targeting Cookies,banner,OneTrust,outbrain_cid_fetch,rothys.com,,,,0 days,,,,,"Declared, not set",rothys.com,
+Targeting Cookies,banner,OneTrust,outbrain_cid_fetch,shop.rothys.com,,,,0 days,,,,,"Declared, not set",shop.rothys.com,
+Targeting Cookies,banner,OneTrust,pt_,rothys.com,,,,0 days,,,,,"Declared, not set",rothys.com,NA
+Targeting Cookies,banner,OneTrust,rbuid,rothys.com,,,,30 days,,,,,"Declared, not set",rothys.com,
+Targeting Cookies,banner,OneTrust,receive-cookie-deprecation,rothys.com,,,,364 days,,,,,"Declared, not set",rothys.com,This cookie name is associated with Google which is used to collect information on user behavior on multiple websites in order to optimize the relevance of advertisement on the website.
+Targeting Cookies,banner,OneTrust,rmStore,rothys.com,,,,0 days,,,,,"Declared, not set",rothys.com,Rakuten marketing
+Targeting Cookies,banner,OneTrust,stc119918,rothys.com,,,,365 days,,,,,"Declared, not set",rothys.com,Rakuten
+Targeting Cookies,banner,OneTrust,tatari-cookie-test,rothys.com,,,,3560 days,,,,,"Declared, not set",rothys.com,
+Targeting Cookies,banner,OneTrust,tatari-cookie-test,shop.rothys.com,,,,3560 days,,,,,"Declared, not set",shop.rothys.com,
+Targeting Cookies,banner,OneTrust,t-ip,rothys.com,,,,0 days,,,,,"Declared, not set",rothys.com,Tatari TV advertising
+Targeting Cookies,banner,OneTrust,tpc_a,rothys.com,,,,729 days,,,,,"Declared, not set",rothys.com,
+Targeting Cookies,banner,OneTrust,ttcsid_XXXXXXXXXXXXXXXXXXXXCategory,rothys.com,,,,89 days,,,,,"Declared, not set",rothys.com,"This cookie name is associated with TikTok which is used to track your activity on the platform, including how you interact with their embedded services on other websites.This cookie is associated with TikTok. It helps track your activity on the platform, including how you interact with their embedded services on other websites."
+Targeting Cookies,banner,OneTrust,uuid,share.rothys.com,,,,7305 days,,,,,"Declared, not set",share.rothys.com,"This cookie is used to optimize ad relevance by collecting visitor data from multiple websites – this exchange of visitor data is normally provided by a third-party data-center or ad-exchange.
+"
+Targeting Cookies,banner,OneTrust,viewer_token,rothys.com,,,,3649 days,,,,,"Declared, not set",rothys.com,
+Targeting Cookies,banner,OneTrust,yotpo_pixel,rothys.com,,,,1 days,,,,,"Declared, not set",rothys.com,
+Targeting Cookies,banner,OneTrust,TDCPM,adsrvr.org,,,,365 days,,,,,"Declared, not set",adsrvr.org,This domain is owned by TheTradeDesk. The main business activity is: Ad Serving Platform
+Targeting Cookies,banner,OneTrust,TDID,adsrvr.org,,,,365 days,,,,,"Declared, not set",adsrvr.org,This domain is owned by TheTradeDesk. The main business activity is: Ad Serving Platform
+Targeting Cookies,banner,OneTrust,uuid,getrockerbox.com,,,,30 days,,,,,"Declared, not set",getrockerbox.com,
+Targeting Cookies,banner,OneTrust,sc_at,snapchat.com,,,,390 days,,,,,"Declared, not set",snapchat.com,Cookie associated with embedding content from Snapchat.
+Targeting Cookies,banner,OneTrust,__wknd_4183e,assets.bounceexchange.com,,,,0 days,,,,,"Declared, not set",assets.bounceexchange.com,
+Targeting Cookies,banner,OneTrust,bounceClientVisitxxxxx,assets.bounceexchange.com,,,,0 days,,,,,"Declared, not set",assets.bounceexchange.com,
+Targeting Cookies,banner,OneTrust,uuid,ads.avct.cloud,,,,362 days,,,,,"Declared, not set",ads.avct.cloud,"This cookie is used to optimize ad relevance by collecting visitor data from multiple websites – this exchange of visitor data is normally provided by a third-party data-center or ad-exchange.
+"
+Targeting Cookies,banner,OneTrust,_auth,www.pinterest.ie,,,,359 days,,,,,"Declared, not set",www.pinterest.ie,
+Targeting Cookies,banner,OneTrust,_pinterest_referrer,www.pinterest.ie,,,,0 days,,,,,"Declared, not set",www.pinterest.ie,"These cookies allow users to share pictures via Pinterest / the ""Pin It"" button, and Pinterest can collect statistical information about usage of their service.
+"
+Targeting Cookies,banner,OneTrust,_pinterest_sess,www.pinterest.ie,,,,359 days,,,,,"Declared, not set",www.pinterest.ie,"the Pinterest login cookie. It contains user ID(s), authentication token(s) and timestamps. If the person is logged out, authentication tokens are deleted but we leave the cookie present. We use the logged out user ID(s) to optimize the person’s experience and measurement."
+Targeting Cookies,banner,OneTrust,_routing_id,www.pinterest.ie,,,,0 days,,,,,"Declared, not set",www.pinterest.ie,A first party cookie that helps ensure that our website users are being directed to the latest version of Pinterest.com. 
+Targeting Cookies,banner,OneTrust,csrftoken,www.pinterest.ie,,,,364 days,,,,,"Declared, not set",www.pinterest.ie,This cookie is associated with the Django web development platform for Python. It is designed to help protect a site against at particular type of software attack on web forms.
+Targeting Cookies,banner,OneTrust,bito,bidr.io,,,,394 days,,,,,"Declared, not set",bidr.io,This domain appears to be registered privately in the US.  The purpose of its cookies is unclear. In the absence of further information they are classified in the most intrusive category.
+Targeting Cookies,banner,OneTrust,bitoIsSecure,bidr.io,,,,394 days,,,,,"Declared, not set",bidr.io,This domain appears to be registered privately in the US.  The purpose of its cookies is unclear. In the absence of further information they are classified in the most intrusive category.
+Targeting Cookies,banner,OneTrust,checkForPermission,bidr.io,,,,0 days,,,,,"Declared, not set",bidr.io,This domain appears to be registered privately in the US.  The purpose of its cookies is unclear. In the absence of further information they are classified in the most intrusive category.
+Targeting Cookies,banner,OneTrust,GCLB,trkapi.impact.com,,,,0 days,,,,,"Declared, not set",trkapi.impact.com,"This domain is owned by Impact Tech, Inc. which provides partnership automation and affiliate marketing services."
+Targeting Cookies,banner,OneTrust,_schn,sc-static.net,,,,0 days,,,,,"Declared, not set",sc-static.net,"This cookie is associated with Snapchat. It tracks individual sessions on the website, allowing the website to compile statistical data from multiple visits. This data can also be used to create leads for marketing purposes."
+Targeting Cookies,banner,OneTrust,__rmc__,tag.measured.com,,,,3647 days,,,,,"Declared, not set",tag.measured.com,
+Targeting Cookies,banner,OneTrust,did,pippio.com,,,,364 days,,,,,"Declared, not set",pippio.com,"This domain appears to be owned by Arbor Technologies, a USA based company providing user tracking and data services for online advertising."
+Targeting Cookies,banner,OneTrust,didts,pippio.com,,,,364 days,,,,,"Declared, not set",pippio.com,"This domain appears to be owned by Arbor Technologies, a USA based company providing user tracking and data services for online advertising."
+Targeting Cookies,banner,OneTrust,nnls,pippio.com,,,,59 days,,,,,"Declared, not set",pippio.com,"This domain appears to be owned by Arbor Technologies, a USA based company providing user tracking and data services for online advertising."
+Targeting Cookies,banner,OneTrust,pxrc,pippio.com,,,,59 days,,,,,"Declared, not set",pippio.com,"This domain appears to be owned by Arbor Technologies, a USA based company providing user tracking and data services for online advertising."
+Targeting Cookies,banner,OneTrust,outbrain_cid_fetch,tr.outbrain.com,,,,0 days,,,,,"Declared, not set",tr.outbrain.com,
+Targeting Cookies,banner,OneTrust,_GRECAPTCHA,google.com,,,,180 days,,,,,"Declared, not set",google.com,"This domain is owned by Google Inc. Although Google is primarily known as a search engine, the company provides a diverse range of products and services. Its main source of revenue however is advertising. Google tracks users extensively both through its own products and sites, and the numerous technologies embedded into many millions of websites around the world. It uses the data gathered from most of these services to profile the interests of web users and sell advertising space to organisations based on such interest profiles as well as aligning adverts to the content on the pages where its "
+Targeting Cookies,banner,OneTrust,GCL_AW_P,google.com,,,,89 days,,,,,"Declared, not set",google.com,"This domain is owned by Google Inc. Although Google is primarily known as a search engine, the company provides a diverse range of products and services. Its main source of revenue however is advertising. Google tracks users extensively both through its own products and sites, and the numerous technologies embedded into many millions of websites around the world. It uses the data gathered from most of these services to profile the interests of web users and sell advertising space to organisations based on such interest profiles as well as aligning adverts to the content on the pages where its "
+Targeting Cookies,banner,OneTrust,NID,google.com,,,,183 days,,,,,"Declared, not set",google.com,"This domain is owned by Google Inc. Although Google is primarily known as a search engine, the company provides a diverse range of products and services. Its main source of revenue however is advertising. Google tracks users extensively both through its own products and sites, and the numerous technologies embedded into many millions of websites around the world. It uses the data gathered from most of these services to profile the interests of web users and sell advertising space to organisations based on such interest profiles as well as aligning adverts to the content on the pages where its "
+Targeting Cookies,banner,OneTrust,tpc_b_hP-,attentivemobile.com,,,,729 days,,,,,"Declared, not set",attentivemobile.com,
+Targeting Cookies,banner,OneTrust,tpc_b_npX,attentivemobile.com,,,,729 days,,,,,"Declared, not set",attentivemobile.com,
+Targeting Cookies,banner,OneTrust,tpc_c_hP-,attentivemobile.com,,,,729 days,,,,,"Declared, not set",attentivemobile.com,
+Targeting Cookies,banner,OneTrust,tpc_c_npX,attentivemobile.com,,,,729 days,,,,,"Declared, not set",attentivemobile.com,
+Targeting Cookies,banner,OneTrust,_GRECAPTCHA,www.google.com,,,,179 days,,,,,"Declared, not set",www.google.com,"This domain is owned by Google Inc. Although Google is primarily known as a search engine, the company provides a diverse range of products and services. Its main source of revenue however is advertising. Google tracks users extensively both through its own products and sites, and the numerous technologies embedded into many millions of websites around the world. It uses the data gathered from most of these services to profile the interests of web users and sell advertising space to organisations based on such interest profiles as well as aligning adverts to the content on the pages where its "
+Targeting Cookies,banner,OneTrust,pxrc,rlcdn.com,,,,60 days,,,,,"Declared, not set",rlcdn.com,"This domain is owned by Live Ramp Inc, providers of a platform for targeted marketing and profiling."
+Targeting Cookies,banner,OneTrust,rlas3,rlcdn.com,,,,365 days,,,,,"Declared, not set",rlcdn.com,"This domain is owned by Live Ramp Inc, providers of a platform for targeted marketing and profiling."
+Targeting Cookies,banner,OneTrust,TapAd_3WAY_SYNCS,tapad.com,,,,59 days,,,,,"Declared, not set",tapad.com,This domain is owned by Tapad Inc. a US based company that provides technology to track users across devices to enhance targeting capabilities.
+Targeting Cookies,banner,OneTrust,TapAd_DID,tapad.com,,,,59 days,,,,,"Declared, not set",tapad.com,This domain is owned by Tapad Inc. a US based company that provides technology to track users across devices to enhance targeting capabilities.
+Targeting Cookies,banner,OneTrust,TapAd_TS,tapad.com,,,,59 days,,,,,"Declared, not set",tapad.com,TS
+Targeting Cookies,banner,OneTrust,ad-id,amazon-adsystem.com,,,,191 days,,,,,"Declared, not set",amazon-adsystem.com,This domain is owned by online retailer Amazon and is used as part of its affiliate marketing programme.
+Targeting Cookies,banner,OneTrust,ad-privacy,amazon-adsystem.com,,,,1835 days,,,,,"Declared, not set",amazon-adsystem.com,This domain is owned by online retailer Amazon and is used as part of its affiliate marketing programme.
+Targeting Cookies,banner,OneTrust,__attentive_*,cdn.attn.tv,,,,0 days,,,,,"Declared, not set",cdn.attn.tv,"This domain is associated with the technology provided by Attention Interactive, Inc for hosting video content and tracking video interactions."
+Targeting Cookies,banner,OneTrust,__attentive_cco,cdn.attn.tv,,,,21899 days,,,,,"Declared, not set",cdn.attn.tv,
+Targeting Cookies,banner,OneTrust,__attentive_dv,cdn.attn.tv,,,,0 days,,,,,"Declared, not set",cdn.attn.tv,
+Targeting Cookies,banner,OneTrust,__attentive_id,cdn.attn.tv,,,,21899 days,,,,,"Declared, not set",cdn.attn.tv,
+Targeting Cookies,banner,OneTrust,__attentive_pv,cdn.attn.tv,,,,0 days,,,,,"Declared, not set",cdn.attn.tv,
+Targeting Cookies,banner,OneTrust,__attentive_ss_referrer,cdn.attn.tv,,,,0 days,,,,,"Declared, not set",cdn.attn.tv,
+Targeting Cookies,banner,OneTrust,__attentive_utm_param_campaign,cdn.attn.tv,,,,0 days,,,,,"Declared, not set",cdn.attn.tv,
+Targeting Cookies,banner,OneTrust,__attentive_utm_param_medium,cdn.attn.tv,,,,0 days,,,,,"Declared, not set",cdn.attn.tv,
+Targeting Cookies,banner,OneTrust,__attentive_utm_param_source,cdn.attn.tv,,,,0 days,,,,,"Declared, not set",cdn.attn.tv,
+Targeting Cookies,banner,OneTrust,_attn_,cdn.attn.tv,,,,3649 days,,,,,"Declared, not set",cdn.attn.tv,
+Targeting Cookies,banner,OneTrust,_attn_bopd_,cdn.attn.tv,,,,0 days,,,,,"Declared, not set",cdn.attn.tv,"This domain is associated with the technology provided by Attention Interactive, Inc for hosting video content and tracking video interactions."
+Targeting Cookies,banner,OneTrust,tpc_a,cdn.attn.tv,,,,729 days,,,,,"Declared, not set",cdn.attn.tv,
+Targeting Cookies,banner,OneTrust,_mibhv,emp8ajne.micpn.com,,,,365 days,,,,,"Declared, not set",emp8ajne.micpn.com,Movable Ink
+Targeting Cookies,banner,OneTrust,_midat,emp8ajne.micpn.com,,,,2913990 days,,,,,"Declared, not set",emp8ajne.micpn.com,Movable Ink
+Targeting Cookies,banner,OneTrust,icts,rmp.rakuten.com,,,,365 days,,,,,"Declared, not set",rmp.rakuten.com,
+Targeting Cookies,banner,OneTrust,rmuid,rmp.rakuten.com,,,,365 days,,,,,"Declared, not set",rmp.rakuten.com,"This cookie is generally provided by linsynergy.com and is used for advertising purposes.
+"
+Targeting Cookies,banner,OneTrust,muc_ads,t.co,,,,729 days,,,,,"Declared, not set",t.co,Used by Twitter to collect data on user behavior and interaction in order to optimize the website and make advertisement on the website more relevant.
+Targeting Cookies,banner,OneTrust,bscookie,www.linkedin.com,,,,731 days,,,,,"Declared, not set",www.linkedin.com,"This domain is owned by LinkedIn, the business networking platform. It typically acts as a third party host where website owners have placed one of its content sharing buttons in their pages, although its content and services can be embedded in other ways. Although such buttons add functionality to the website they are on, cookies are set regardless of whether or not the visitor has an active Linkedin profile, or agreed to their terms and conditions.  For this reason it is classified as a primarily tracking/targeting domain."
+Targeting Cookies,banner,OneTrust,rmuid,linksynergy.com,,,,365 days,,,,,"Declared, not set",linksynergy.com,"This cookie is generally provided by linsynergy.com and is used for advertising purposes.
+"
+Targeting Cookies,banner,OneTrust,__attentive_dv,cdn.gladly.com,,,,0 days,,,,,"Declared, not set",cdn.gladly.com,
+Targeting Cookies,banner,OneTrust,__attentive_dv,analytics.tiktok.com,,,,0 days,,,,,"Declared, not set",analytics.tiktok.com,
+Targeting Cookies,banner,OneTrust,SRM_B,c.bing.com,,,,389 days,,,,,"Declared, not set",c.bing.com,This domain is owned by Mircosoft - it is the site for the search engine Bing.
+Targeting Cookies,banner,OneTrust,_routing_id,www.pinterest.com,,,,0 days,,,,,"Declared, not set",www.pinterest.com,This domain is owned by Pinterest. The main business activity is: Social Content Sharing platform
+Targeting Cookies,banner,OneTrust,MSPTC,bing.com,,,,389 days,,,,,"Declared, not set",bing.com,This domain is owned by Microsoft - it is the site for the search engine Bing.
+Targeting Cookies,banner,OneTrust,GCL_AW_P,googleadservices.com,,,,89 days,,,,,"Declared, not set",googleadservices.com,"This domain is owned by Google.
+The main business activity is: Online Advertising"
+Targeting Cookies,banner,OneTrust,brwsr,sjv.io,,,,719 days,,,,,"Declared, not set",sjv.io,
+Targeting Cookies,banner,OneTrust,irtps,sjv.io,,,,0 days,,,,,"Declared, not set",sjv.io,
+Targeting Cookies,banner,OneTrust,JSESSIONID,events.attentivemobile.com,,,,Session,,,,,"Declared, not set",events.attentivemobile.com,"General purpose platform session cookie, used by sites written in JSP. Usually used to maintain an anonymous user session by the server."
+Targeting Cookies,banner,OneTrust,lidid,liadm.com,,,,730 days,,,,,"Declared, not set",liadm.com,
+Targeting Cookies,banner,OneTrust,bounceClientVisitxxxxx,js.narvar.com,,,,0 days,,,,,"Declared, not set",js.narvar.com,
+Targeting Cookies,banner,OneTrust,MUID,clarity.ms,,,,389 days,,,,,"Declared, not set",clarity.ms,"This cookie is widely used my Microsoft as a unique user identifier.  It can be set by embedded microsoft scripts.  Widely believed to sync across many different Microsoft domains, allowing user tracking."
+Targeting Cookies,banner,OneTrust,_sp_ses.xxxx,cdn.shopify.com,,,,0 days,,,,,"Declared, not set",cdn.shopify.com,simplybusiness.co.uk
+Targeting Cookies,banner,OneTrust,bcookie,linkedin.com,,,,731 days,,,,,"Declared, not set",linkedin.com,"This domain is owned by LinkedIn, the business networking platform. It typically acts as a third party host where website owners have placed one of its content sharing buttons in their pages, although its content and services can be embedded in other ways. Although such buttons add functionality to the website they are on, cookies are set regardless of whether or not the visitor has an active Linkedin profile, or agreed to their terms and conditions.  For this reason it is classified as a primarily tracking/targeting domain."
+Targeting Cookies,banner,OneTrust,lang,linkedin.com,,,,Session,,,,,"Declared, not set",linkedin.com,"This domain is owned by LinkedIn, the business networking platform. It typically acts as a third party host where website owners have placed one of its content sharing buttons in their pages, although its content and services can be embedded in other ways. Although such buttons add functionality to the website they are on, cookies are set regardless of whether or not the visitor has an active Linkedin profile, or agreed to their terms and conditions.  For this reason it is classified as a primarily tracking/targeting domain."
+Targeting Cookies,banner,OneTrust,li_gc,linkedin.com,,,,721 days,,,,,"Declared, not set",linkedin.com,"This domain is owned by LinkedIn, the business networking platform. It typically acts as a third party host where website owners have placed one of its content sharing buttons in their pages, although its content and services can be embedded in other ways. Although such buttons add functionality to the website they are on, cookies are set regardless of whether or not the visitor has an active Linkedin profile, or agreed to their terms and conditions.  For this reason it is classified as a primarily tracking/targeting domain."
+Targeting Cookies,banner,OneTrust,UserMatchHistory,linkedin.com,,,,30 days,,,,,"Declared, not set",linkedin.com,"This domain is owned by LinkedIn, the business networking platform. It typically acts as a third party host where website owners have placed one of its content sharing buttons in their pages, although its content and services can be embedded in other ways. Although such buttons add functionality to the website they are on, cookies are set regardless of whether or not the visitor has an active Linkedin profile, or agreed to their terms and conditions.  For this reason it is classified as a primarily tracking/targeting domain."
+Targeting Cookies,banner,OneTrust,ATN,atdmt.com,,,,730 days,,,,,"Declared, not set",atdmt.com,"This domain is owned by Atlas Solutions which is in turn owned by Facebook. Atlas is an online advertising business, targeting users through tracking their web activity. From September 2014 the company re-launched under the ownership of Facebook, promising the ability to reach known users and target adverts based on profiles generated using Facebook's user data."
+Targeting Cookies,banner,OneTrust,lm_ct,i.loopme.me,,,,0 days,,,,,"Declared, not set",i.loopme.me,
+Targeting Cookies,banner,OneTrust,irclickid,utt.impactcdn.com,,,,29 days,,,,,"Declared, not set",utt.impactcdn.com,
+Targeting Cookies,banner,OneTrust,_ep,p.alocdn.com,,,,0 days,,,,,"Declared, not set",p.alocdn.com,
+Targeting Cookies,banner,OneTrust,__PT1CID,pix.cdnwidget.com,,,,0 days,,,,,"Declared, not set",pix.cdnwidget.com,
+Targeting Cookies,banner,OneTrust,__PT1DID,pix.cdnwidget.com,,,,0 days,,,,,"Declared, not set",pix.cdnwidget.com,
+Targeting Cookies,banner,OneTrust,API,pix.cdnwidget.com,,,,0 days,,,,,"Declared, not set",pix.cdnwidget.com,
+Targeting Cookies,banner,OneTrust,BXDID,pix.cdnwidget.com,,,,0 days,,,,,"Declared, not set",pix.cdnwidget.com,
+Targeting Cookies,banner,OneTrust,BXVID,pix.cdnwidget.com,,,,0 days,,,,,"Declared, not set",pix.cdnwidget.com,
+Targeting Cookies,banner,OneTrust,BXWID,pix.cdnwidget.com,,,,0 days,,,,,"Declared, not set",pix.cdnwidget.com,
+Targeting Cookies,banner,OneTrust,iv,pix.cdnwidget.com,,,,0 days,,,,,"Declared, not set",pix.cdnwidget.com,
+Targeting Cookies,banner,OneTrust,v,pix.cdnwidget.com,,,,0 days,,,,,"Declared, not set",pix.cdnwidget.com,Marketo tracking code. Tracks all individuals who visit and run automated marketing campaigns.
+Targeting Cookies,banner,OneTrust,ar_debug,pinterest.com,,,,364 days,,,,,"Declared, not set",pinterest.com,This domain is owned by Pinterest. The main business activity is: Social Content Sharing platform
+Targeting Cookies,banner,OneTrust,pt,ispot.tv,,,,729 days,,,,,"Declared, not set",ispot.tv,
+Targeting Cookies,banner,OneTrust,bounceClientVisit4183c,rothys.com,,,,1 days,,,,,"Declared, not set",rothys.com,WunderKind Session ID
+Targeting Cookies,banner,OneTrust,__pdst,cdn.pdst.fm,,,,365 days,,,,,"Declared, not set",cdn.pdst.fm,Podsights cookie used to track Hubspots podcast advertising results.
+Targeting Cookies,banner,OneTrust,ANONCHK,c.clarity.ms,,,,0 days,,,,,"Declared, not set",c.clarity.ms,This cookie carries out information about how the end user uses the website and any advertising that the end user may have seen before visiting the said website.
+Targeting Cookies,banner,OneTrust,SM,c.clarity.ms,,,,Session,,,,,"Declared, not set",c.clarity.ms,This is a Microsoft MSN 1st party cookie which we use to measure the use of the website for internal analytics.
+Targeting Cookies,banner,OneTrust,,www.facebook.com,,,,Session,,,,,"Declared, not set",www.facebook.com,"This domain is owned by Facebook, which is the world's largest social networking service.  As a third party host provider, it mostly collects data on the interests of users via widgets such as the 'Like' button found on many websites.  This is used to serve targeted advertising to its users when logged into its services.  In 2014 it also started serving up behaviourally targeted advertising on other websites, similar to most dedicated online marketing companies."
+Targeting Cookies,banner,OneTrust,wfivefivec,w55c.net,,,,395 days,,,,,"Declared, not set",w55c.net,This domain is owned by Dataxu. The main business activity is: Advertising
+Targeting Cookies,banner,OneTrust,viewer_token,tk0x1.com,,,,89 days,,,,,"Declared, not set",tk0x1.com,Tracks ad traffic
+Targeting Cookies,banner,OneTrust,__3idcontext,cdnwidget.com,,,,396 days,,,,,"Declared, not set",cdnwidget.com,
+Targeting Cookies,banner,OneTrust,__wknd_4183e,api.bounceexchange.com,,,,0 days,,,,,"Declared, not set",api.bounceexchange.com,
+Targeting Cookies,banner,OneTrust,bounceClientVisitxxxxx,api.bounceexchange.com,,,,0 days,,,,,"Declared, not set",api.bounceexchange.com,
+Targeting Cookies,banner,OneTrust,dgzsdl08v4,api.bounceexchange.com,,,,0 days,,,,,"Declared, not set",api.bounceexchange.com,
+Targeting Cookies,banner,OneTrust,_uetvid,segment.com,,,,365 days,,,,,"Declared, not set",segment.com,Bing
+Targeting Cookies,banner,OneTrust,lang,ads.linkedin.com,,,,Session,,,,,"Declared, not set",ads.linkedin.com,"This domain is owned by LinkedIn, the business networking platform. This sub-domain is connected with LinkedIn's marketing services that enable website owners to gain insight into types of users on their site based on LinkedIn profile data, to improve targetng."
+Targeting Cookies,banner,OneTrust,tatari-cookie-test,d2hrivdxn8ekm8.cloudfront.net,,,,3560 days,,,,,"Declared, not set",d2hrivdxn8ekm8.cloudfront.net,
+Targeting Cookies,banner,OneTrust,bounceClientVisitxxxxx,bounceexchange.com,,,,0 days,,,,,"Declared, not set",bounceexchange.com,
+Targeting Cookies,banner,OneTrust,test,bounceexchange.com,,,,364 days,,,,,"Declared, not set",bounceexchange.com,"This domain is associated with Bounce Exchange, a technology company that provides behavioral automation software and analytics."
+Targeting Cookies,banner,OneTrust,wdid4183,bounceexchange.com,,,,89 days,,,,,"Declared, not set",bounceexchange.com,"This domain is associated with Bounce Exchange, a technology company that provides behavioral automation software and analytics."
+Targeting Cookies,banner,OneTrust,ar_debug,doubleclick.net,,,,29 days,,,,,"Declared, not set",doubleclick.net,This domain is owned by Doubleclick (Google). The main business activity is: Doubleclick is Googles real time bidding advertising exchange
+Targeting Cookies,banner,OneTrust,receive-cookie-deprecation,doubleclick.net,,,,179 days,,,,,"Declared, not set",doubleclick.net,This domain is owned by Doubleclick (Google). The main business activity is: Doubleclick is Googles real time bidding advertising exchange
+Targeting Cookies,banner,OneTrust,test_cookie,doubleclick.net,,,,0 days,,,,,"Declared, not set",doubleclick.net,This domain is owned by Doubleclick (Google). The main business activity is: Doubleclick is Googles real time bidding advertising exchange
+Targeting Cookies,banner,OneTrust,_uetvid,shopify.com,,,,365 days,,,,,"Declared, not set",shopify.com,Bing
